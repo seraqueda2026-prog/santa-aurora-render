@@ -1,0 +1,6700 @@
+[
+ {
+  "id": "s001",
+  "take": "s001",
+  "block": 0,
+  "start": 0.0,
+  "end": 0.78,
+  "set": "RASO",
+  "subject": [
+   "set:RASO",
+   "nado",
+   "lia"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não solta.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s002",
+  "take": "s002",
+  "block": 0,
+  "start": 0.78,
+  "end": 3.14,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Se soltar agora, você se afoga.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s003",
+  "take": "s003",
+  "block": 1,
+  "start": 3.14,
+  "end": 4.9,
+  "set": "RASO",
+  "subject": [
+   "nado"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lívia, eu tô sem ar!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s004",
+  "take": "s004",
+  "block": 1,
+  "start": 4.9,
+  "end": 6.42,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Me leva pra cima!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s005",
+  "take": "s005",
+  "block": 2,
+  "start": 6.42,
+  "end": 8.95,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lá em cima não tem o que eu preciso te mostrar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s006",
+  "take": "s006",
+  "block": 3,
+  "start": 8.95,
+  "end": 11.2,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você falou que era só um mergulho!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s007",
+  "take": "s007",
+  "block": 4,
+  "start": 11.2,
+  "end": 12.38,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E é. O mais",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s008",
+  "take": "s008",
+  "block": 4,
+  "start": 12.38,
+  "end": 13.99,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "fundo da sua vida.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s009",
+  "take": "s009",
+  "block": 5,
+  "start": 13.99,
+  "end": 15.59,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Para de prender a respiração.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s010",
+  "take": "s010",
+  "block": 5,
+  "start": 15.59,
+  "end": 16.525,
+  "set": "RASO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Puxa.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s011",
+  "take": "s011",
+  "block": 6,
+  "start": 16.525,
+  "end": 18.525,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Puxar o quê? Água?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s012",
+  "take": "s011",
+  "block": 7,
+  "start": 18.525,
+  "end": 19.765,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Confia em mim. Puxa",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s013",
+  "take": "s013",
+  "block": 7,
+  "start": 19.765,
+  "end": 20.715,
+  "set": "RASO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "agora!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s014",
+  "take": "s014",
+  "block": 8,
+  "start": 20.715,
+  "end": 22.535,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu... tô respirando.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s016",
+  "take": "s016",
+  "block": 8,
+  "start": 22.535,
+  "end": 24.895,
+  "set": "RASO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu tô respirando no fundo do mar!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s017",
+  "take": "s017",
+  "block": 9,
+  "start": 24.895,
+  "end": 26.935,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Enquanto segurar a minha mão. E enquanto",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s018",
+  "take": "s018",
+  "block": 9,
+  "start": 26.935,
+  "end": 27.865,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "pagar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s019",
+  "take": "s019",
+  "block": 10,
+  "start": 27.865,
+  "end": 28.745,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Pagar?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s020",
+  "take": "s019",
+  "block": 10,
+  "start": 28.745,
+  "end": 30.545,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu tô de bermuda, Lívia.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s021",
+  "take": "s021",
+  "block": 11,
+  "start": 30.545,
+  "end": 31.405,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Já pagou.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s022",
+  "take": "s022",
+  "block": 11,
+  "start": 31.405,
+  "end": 33.195,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "senha",
+  "characters": [],
+  "words": "Qual é a senha do seu celular?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s023",
+  "take": "s023",
+  "block": 12,
+  "start": 33.195,
+  "end": 34.475,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Fácil.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s024",
+  "take": "s024",
+  "block": 12,
+  "start": 34.475,
+  "end": 36.075,
+  "set": "RASO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É... é...",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s025",
+  "take": "s025",
+  "block": 12,
+  "start": 36.075,
+  "end": 37.635,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Como assim eu esqueci?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s026",
+  "take": "s026",
+  "block": 13,
+  "start": 37.635,
+  "end": 39.815,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Cada descida custa uma lembrança.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s027",
+  "take": "s027",
+  "block": 13,
+  "start": 39.815,
+  "end": 40.975,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quer voltar, ou quer",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s028",
+  "take": "s028",
+  "block": 13,
+  "start": 40.975,
+  "end": 42.645,
+  "set": "RASO",
+  "subject": [
+   "set:RASO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "ver o que ninguém nunca viu?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s029",
+  "take": "s029",
+  "block": 14,
+  "start": 42.645,
+  "end": 45.035,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E se eu voltar agora, eu lembro a senha?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s030",
+  "take": "s030",
+  "block": 15,
+  "start": 45.035,
+  "end": 45.735,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s031",
+  "take": "s030",
+  "block": 15,
+  "start": 45.735,
+  "end": 47.735,
+  "set": "RASO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "O que o mar pega, fica com o mar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s032",
+  "take": "s032",
+  "block": 15,
+  "start": 47.735,
+  "end": 51.23,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Só existe um jeito de recuperar, e é lá no fundo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s033",
+  "take": "s033",
+  "block": 16,
+  "start": 51.23,
+  "end": 52.66,
+  "set": "RASO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Isso é chantagem.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s034",
+  "take": "s034",
+  "block": 17,
+  "start": 52.66,
+  "end": 55.32,
+  "set": "RASO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É a regra. Eu não inventei.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s035",
+  "take": "s035",
+  "block": 18,
+  "start": 55.32,
+  "end": 56.4,
+  "set": "JARDIM",
+  "subject": [
+   "set:JARDIM",
+   "nado",
+   "lia"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tá, isso é a",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s036",
+  "take": "s036",
+  "block": 18,
+  "start": 56.4,
+  "end": 58.66,
+  "set": "JARDIM",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "coisa mais linda que eu já vi.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s037",
+  "take": "s037",
+  "block": 18,
+  "start": 58.66,
+  "end": 59.72,
+  "set": "JARDIM",
+  "subject": [
+   "prop:tartaruga",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Aquela tartaruga tá",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s038",
+  "take": "s038",
+  "block": 18,
+  "start": 59.72,
+  "end": 61.03,
+  "set": "JARDIM",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "olhando pra mim?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s039",
+  "take": "s039",
+  "block": 19,
+  "start": 61.03,
+  "end": 62.42,
+  "set": "JARDIM",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ela tá conferindo se você é",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s040",
+  "take": "s040",
+  "block": 19,
+  "start": 62.42,
+  "end": 63.345,
+  "set": "JARDIM",
+  "subject": [
+   "prop:casco",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "novo aqui.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s041",
+  "take": "s041",
+  "block": 20,
+  "start": 63.345,
+  "end": 64.675,
+  "set": "JARDIM",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E eu sou, né?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s042",
+  "take": "s042",
+  "block": 21,
+  "start": 64.675,
+  "end": 65.945,
+  "set": "JARDIM",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ela que sabe.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s043",
+  "take": "s043",
+  "block": 22,
+  "start": 65.945,
+  "end": 67.285,
+  "set": "JARDIM",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tem um D riscado no",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s044",
+  "take": "s044",
+  "block": 22,
+  "start": 67.285,
+  "end": 68.045,
+  "set": "JARDIM",
+  "subject": [
+   "prop:casco"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "casco dela.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s045",
+  "take": "s045",
+  "block": 22,
+  "start": 68.045,
+  "end": 70.575,
+  "set": "JARDIM",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Igualzinho ao D que eu faço.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s046",
+  "take": "s046",
+  "block": 23,
+  "start": 70.575,
+  "end": 72.245,
+  "set": "JARDIM",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Muita coisa começa com D.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s047",
+  "take": "s047",
+  "block": 23,
+  "start": 72.245,
+  "end": 73.405,
+  "set": "JARDIM",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Desce.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s048",
+  "take": "s048",
+  "block": 24,
+  "start": 73.405,
+  "end": 74.305,
+  "set": "ATALHO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Segura firme.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s049",
+  "take": "s049",
+  "block": 24,
+  "start": 74.305,
+  "end": 75.984,
+  "set": "ATALHO",
+  "subject": [
+   "prop:atalho",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ela conhece o atalho.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s050",
+  "take": "s050",
+  "block": 25,
+  "start": 75.984,
+  "end": 77.424,
+  "set": "ATALHO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Isso é muito melhor que",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s051",
+  "take": "s051",
+  "block": 25,
+  "start": 77.424,
+  "end": 79.024,
+  "set": "ATALHO",
+  "subject": [
+   "set:ATALHO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "montanha-russa! A gente tá",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s052",
+  "take": "s052",
+  "block": 25,
+  "start": 79.024,
+  "end": 80.124,
+  "set": "ATALHO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "voando!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s053",
+  "take": "s053",
+  "block": 26,
+  "start": 80.124,
+  "end": 80.924,
+  "set": "ATALHO",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Aproveita.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s054",
+  "take": "s054",
+  "block": 26,
+  "start": 80.924,
+  "end": 83.159,
+  "set": "ATALHO",
+  "subject": [
+   "set:ATALHO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lá pra baixo não tem mais cor.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s055",
+  "take": "s055",
+  "block": 27,
+  "start": 83.159,
+  "end": 84.729,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Olha aquelas baleias lá longe,",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s057",
+  "take": "s057",
+  "block": 27,
+  "start": 84.729,
+  "end": 85.939,
+  "set": "BALEIA",
+  "subject": [
+   "set:BALEIA",
+   "nado",
+   "lia"
+  ],
+  "size": "WS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "cantando!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s058",
+  "take": "s058",
+  "block": 28,
+  "start": 85.939,
+  "end": 88.449,
+  "set": "BALEIA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É uma só. E ela não tá cantando. Tá",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s060",
+  "take": "s060",
+  "block": 28,
+  "start": 88.449,
+  "end": 89.414,
+  "set": "BALEIA",
+  "subject": [
+   "prop:baleia",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "chamando.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s061",
+  "take": "s061",
+  "block": 29,
+  "start": 89.414,
+  "end": 90.624,
+  "set": "BALEIA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Chamando quem?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s062",
+  "take": "s062",
+  "block": 30,
+  "start": 90.624,
+  "end": 92.014,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quem ainda tem alguma coisa pra",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s063",
+  "take": "s063",
+  "block": 30,
+  "start": 92.014,
+  "end": 92.739,
+  "set": "BALEIA",
+  "subject": [
+   "set:BALEIA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "pagar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s064",
+  "take": "s064",
+  "block": 31,
+  "start": 92.739,
+  "end": 93.529,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Peraí!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s065",
+  "take": "s064",
+  "block": 31,
+  "start": 93.529,
+  "end": 94.559,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Essa era o quê?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s066",
+  "take": "s066",
+  "block": 32,
+  "start": 94.559,
+  "end": 95.509,
+  "set": "BALEIA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Me diz o gosto do",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s067",
+  "take": "s067",
+  "block": 32,
+  "start": 95.509,
+  "end": 100.299,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "pudim",
+  "characters": [],
+  "words": "pudim da sua mãe. Pudim é... doce? Eu sei que eu amava.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s068",
+  "take": "s068",
+  "block": 33,
+  "start": 100.299,
+  "end": 101.869,
+  "set": "BALEIA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Só não sei mais por quê.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s069",
+  "take": "s069",
+  "block": 34,
+  "start": 101.869,
+  "end": 103.219,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Então era essa.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s070",
+  "take": "s070",
+  "block": 35,
+  "start": 103.219,
+  "end": 104.459,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você tá guardando as minhas",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s071",
+  "take": "s071",
+  "block": 35,
+  "start": 104.459,
+  "end": 106.109,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "colar",
+  "characters": [],
+  "words": "lembranças num colar?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s072",
+  "take": "s072",
+  "block": 36,
+  "start": 106.109,
+  "end": 107.869,
+  "set": "BALEIA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Alguém precisa guardar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s073",
+  "take": "s073",
+  "block": 37,
+  "start": 107.869,
+  "end": 109.029,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Então devolve uma.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s074",
+  "take": "s073",
+  "block": 37,
+  "start": 109.029,
+  "end": 111.559,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Só uma, pra eu ver se você não tá mentindo.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s075",
+  "take": "s075",
+  "block": 38,
+  "start": 111.559,
+  "end": 113.769,
+  "set": "BALEIA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Se uma pérola quebrar antes da hora, a",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s076",
+  "take": "s076",
+  "block": 38,
+  "start": 113.769,
+  "end": 114.689,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "mae_perola",
+  "characters": [],
+  "words": "lembrança se dissolve.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s077",
+  "take": "s077",
+  "block": 38,
+  "start": 114.689,
+  "end": 116.419,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quer arriscar a sua mãe?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s078",
+  "take": "s078",
+  "block": 39,
+  "start": 116.419,
+  "end": 117.799,
+  "set": "BALEIA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não. Deixa aí.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s079",
+  "take": "s079",
+  "block": 39,
+  "start": 117.799,
+  "end": 120.779,
+  "set": "BALEIA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Mas não perde esse colar por nada.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s080",
+  "take": "s080",
+  "block": 40,
+  "start": 120.779,
+  "end": 122.179,
+  "set": "LADRAO",
+  "subject": [
+   "nado",
+   "prop:polvo",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ei! Devolve!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s082",
+  "take": "s082",
+  "block": 40,
+  "start": 122.179,
+  "end": 123.429,
+  "set": "LADRAO",
+  "subject": [
+   "prop:polvo",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Isso é meu!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s083",
+  "take": "s083",
+  "block": 41,
+  "start": 123.429,
+  "end": 124.149,
+  "set": "LADRAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não puxa o",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s084",
+  "take": "s084",
+  "block": 41,
+  "start": 124.149,
+  "end": 125.144,
+  "set": "LADRAO",
+  "subject": [
+   "set:LADRAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "tentáculo!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s085",
+  "take": "s085",
+  "block": 42,
+  "start": 125.144,
+  "end": 125.864,
+  "set": "LADRAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ele levou uma",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s086",
+  "take": "s085",
+  "block": 42,
+  "start": 125.864,
+  "end": 127.114,
+  "set": "LADRAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "parte de mim!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s087",
+  "take": "s087",
+  "block": 43,
+  "start": 127.114,
+  "end": 128.594,
+  "set": "ABISMO",
+  "subject": [
+   "prop:cao",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Que cachorro fofo.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s088",
+  "take": "s088",
+  "block": 43,
+  "start": 128.594,
+  "end": 129.624,
+  "set": "ABISMO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "De quem é?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s089",
+  "take": "s089",
+  "block": 44,
+  "start": 129.624,
+  "end": 130.914,
+  "set": "ABISMO",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É seu, Davi. É o",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s090",
+  "take": "s090",
+  "block": 44,
+  "start": 130.914,
+  "end": 131.894,
+  "set": "ABISMO",
+  "subject": [
+   "prop:cao"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Paçoca.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s091",
+  "take": "s091",
+  "block": 45,
+  "start": 131.894,
+  "end": 133.264,
+  "set": "ABISMO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu não tenho cachorro.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s092",
+  "take": "s092",
+  "block": 46,
+  "start": 133.264,
+  "end": 134.524,
+  "set": "ABISMO",
+  "subject": [
+   "set:ABISMO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Por que ele tá apontando pro",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s094",
+  "take": "s094",
+  "block": 46,
+  "start": 134.524,
+  "end": 135.394,
+  "set": "ABISMO",
+  "subject": [
+   "prop:abismo",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "abismo?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s095",
+  "take": "s095",
+  "block": 47,
+  "start": 135.394,
+  "end": 137.144,
+  "set": "ABISMO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Porque lá embaixo tem um baú.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s096",
+  "take": "s096",
+  "block": 47,
+  "start": 137.144,
+  "end": 139.704,
+  "set": "ABISMO",
+  "subject": [
+   "prop:abismo"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quem abre o baú pode recuperar tudo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s097",
+  "take": "s097",
+  "block": 48,
+  "start": 139.704,
+  "end": 140.684,
+  "set": "ABISMO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tudo mesmo?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s098",
+  "take": "s097",
+  "block": 48,
+  "start": 140.684,
+  "end": 142.584,
+  "set": "ABISMO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Então o que a gente tá esperando?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s099",
+  "take": "s099",
+  "block": 49,
+  "start": 142.584,
+  "end": 144.034,
+  "set": "ABISMO",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você não tá com medo?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s100",
+  "take": "s100",
+  "block": 50,
+  "start": 144.034,
+  "end": 144.774,
+  "set": "ABISMO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Muito.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s101",
+  "take": "s101",
+  "block": 50,
+  "start": 144.774,
+  "end": 147.074,
+  "set": "ABISMO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Mas prefiro descer com medo do que subir",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s102",
+  "take": "s102",
+  "block": 50,
+  "start": 147.074,
+  "end": 148.404,
+  "set": "ABISMO",
+  "subject": [
+   "set:ABISMO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "faltando pedaço.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s103",
+  "take": "s103",
+  "block": 51,
+  "start": 148.404,
+  "end": 149.284,
+  "set": "ESTRADA",
+  "subject": [
+   "set:ESTRADA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Esses bichos tão",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s104",
+  "take": "s104",
+  "block": 51,
+  "start": 149.284,
+  "end": 150.544,
+  "set": "ESTRADA",
+  "subject": [
+   "prop:luzes",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "iluminando a estrada pra",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s105",
+  "take": "s105",
+  "block": 51,
+  "start": 150.544,
+  "end": 151.414,
+  "set": "ESTRADA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "gente?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s106",
+  "take": "s106",
+  "block": 52,
+  "start": 151.414,
+  "end": 152.464,
+  "set": "ESTRADA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Pra gente, não.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s107",
+  "take": "s107",
+  "block": 52,
+  "start": 152.464,
+  "end": 154.409,
+  "set": "ESTRADA",
+  "subject": [
+   "set:ESTRADA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Pro que vem atrás.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s108",
+  "take": "s108",
+  "block": 53,
+  "start": 154.409,
+  "end": 156.589,
+  "set": "CIDADE",
+  "subject": [
+   "set:CIDADE",
+   "nado",
+   "lia"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tem uma cidade inteira aqui! Tem",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s110",
+  "take": "s110",
+  "block": 53,
+  "start": 156.589,
+  "end": 159.249,
+  "set": "CIDADE",
+  "subject": [
+   "set:CIDADE",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "rua, praça, padaria...",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s111",
+  "take": "s111",
+  "block": 54,
+  "start": 159.249,
+  "end": 160.109,
+  "set": "CIDADE",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Fala baixo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s112",
+  "take": "s112",
+  "block": 54,
+  "start": 160.109,
+  "end": 161.799,
+  "set": "CIDADE",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eles não gostam de barulho.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s113",
+  "take": "s113",
+  "block": 55,
+  "start": 161.799,
+  "end": 162.779,
+  "set": "PRACA",
+  "subject": [
+   "set:PRACA",
+   "nado",
+   "lia",
+   "t1",
+   "t2"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "t1",
+   "t2"
+  ],
+  "words": "Por que todos os",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s114",
+  "take": "s114",
+  "block": 55,
+  "start": 162.779,
+  "end": 164.989,
+  "set": "PRACA",
+  "subject": [
+   "prop:relogios",
+   "nado",
+   "lia",
+   "t1",
+   "t2"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "t1",
+   "t2"
+  ],
+  "words": "relógios marcaram a mesma hora?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s115",
+  "take": "s115",
+  "block": 56,
+  "start": 164.989,
+  "end": 167.189,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "lia",
+   "t1",
+   "t2"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "t1",
+   "t2"
+  ],
+  "words": "Porque aqui ninguém lembra do ontem.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s116",
+  "take": "s116",
+  "block": 56,
+  "start": 167.189,
+  "end": 169.319,
+  "set": "PRACA",
+  "subject": [
+   "prop:relogios",
+   "nado",
+   "lia",
+   "t1",
+   "t2"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "t1",
+   "t2"
+  ],
+  "words": "Aí o amanhã nunca chega.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s118",
+  "take": "s118",
+  "block": 57,
+  "start": 169.319,
+  "end": 170.199,
+  "set": "CIDADE",
+  "subject": [
+   "nado",
+   "t3",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "t3"
+  ],
+  "words": "Moço, como",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s119",
+  "take": "s119",
+  "block": 57,
+  "start": 170.199,
+  "end": 171.799,
+  "set": "CIDADE",
+  "subject": [
+   "t3"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "t3"
+  ],
+  "words": "é que sai daqui? Moço?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s120",
+  "take": "s120",
+  "block": 57,
+  "start": 171.799,
+  "end": 173.029,
+  "set": "CIDADE",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "t3"
+  ],
+  "words": "Qual é o seu nome?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s121",
+  "take": "s121",
+  "block": 58,
+  "start": 173.029,
+  "end": 174.989,
+  "set": "PRACA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Você voltou, menino.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s122",
+  "take": "s122",
+  "block": 59,
+  "start": 174.989,
+  "end": 176.049,
+  "set": "PRACA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Voltei? Eu",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s123",
+  "take": "s123",
+  "block": 59,
+  "start": 176.049,
+  "end": 177.349,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "senhora",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "nunca estive aqui.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s124",
+  "take": "s124",
+  "block": 60,
+  "start": 177.349,
+  "end": 179.149,
+  "set": "PRACA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Todo mundo aqui diz isso.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s125",
+  "take": "s125",
+  "block": 60,
+  "start": 179.149,
+  "end": 180.709,
+  "set": "PRACA",
+  "subject": [
+   "set:PRACA",
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Quem gasta a última lembrança",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s126",
+  "take": "s126",
+  "block": 60,
+  "start": 180.709,
+  "end": 182.259,
+  "set": "PRACA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "não sobe mais.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s127",
+  "take": "s127",
+  "block": 61,
+  "start": 182.259,
+  "end": 184.719,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "senhora",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Senhora, quando foi que a senhora chegou?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s128",
+  "take": "s128",
+  "block": 62,
+  "start": 184.719,
+  "end": 185.649,
+  "set": "PRACA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Cheguei?",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s129",
+  "take": "s128",
+  "block": 62,
+  "start": 185.649,
+  "end": 187.709,
+  "set": "PRACA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Eu acho que sempre fui daqui.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s130",
+  "take": "s130",
+  "block": 62,
+  "start": 187.709,
+  "end": 188.449,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "senhora",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Mas tenho uma",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s131",
+  "take": "s131",
+  "block": 62,
+  "start": 188.449,
+  "end": 194.629,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "foto",
+  "characters": [],
+  "words": "foto de uma praia. Não sei quem é a mulher nela. É a senhora. É? Que bom.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s132",
+  "take": "s132",
+  "block": 64,
+  "start": 194.629,
+  "end": 196.179,
+  "set": "PRACA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Ela parecia feliz.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s133",
+  "take": "s133",
+  "block": 65,
+  "start": 196.179,
+  "end": 197.779,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Lívia, essa gente toda...",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s134",
+  "take": "s134",
+  "block": 65,
+  "start": 197.779,
+  "end": 199.809,
+  "set": "PRACA",
+  "subject": [
+   "set:PRACA",
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "pagou pra respirar?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s135",
+  "take": "s135",
+  "block": 66,
+  "start": 199.809,
+  "end": 200.698,
+  "set": "PRACA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Pagou.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s136",
+  "take": "s136",
+  "block": 67,
+  "start": 200.698,
+  "end": 202.528,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "E você? O que você paga?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s137",
+  "take": "s137",
+  "block": 67,
+  "start": 202.528,
+  "end": 205.348,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Eu nunca vi sair uma pérola de você.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s138",
+  "take": "s138",
+  "block": 68,
+  "start": 205.348,
+  "end": 208.498,
+  "set": "PRACA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Ela não paga porque não tem mais com o que pagar.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s140",
+  "take": "s140",
+  "block": 69,
+  "start": 208.498,
+  "end": 210.788,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Então como ela lembra o meu nome?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s141",
+  "take": "s141",
+  "block": 70,
+  "start": 210.788,
+  "end": 212.848,
+  "set": "PRACA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Porque é a única coisa que eu não gastei.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s142",
+  "take": "s142",
+  "block": 70,
+  "start": 212.848,
+  "end": 214.593,
+  "set": "PRACA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Agora vem!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s143",
+  "take": "s143",
+  "block": 71,
+  "start": 214.593,
+  "end": 215.373,
+  "set": "TUBARAO",
+  "subject": [
+   "set:TUBARAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Aquilo é o que",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s144",
+  "take": "s144",
+  "block": 71,
+  "start": 215.373,
+  "end": 216.723,
+  "set": "TUBARAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "eu tô pensando?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s145",
+  "take": "s145",
+  "block": 72,
+  "start": 216.723,
+  "end": 218.463,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Se você tá pensando em tubarão, é",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s146",
+  "take": "s146",
+  "block": 72,
+  "start": 218.463,
+  "end": 219.403,
+  "set": "TUBARAO",
+  "subject": [
+   "prop:tubarao",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "pior. Esse",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s147",
+  "take": "s147",
+  "block": 72,
+  "start": 219.403,
+  "end": 221.048,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "só come o que não volta.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s148",
+  "take": "s148",
+  "block": 73,
+  "start": 221.048,
+  "end": 223.128,
+  "set": "TUBARAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ele sente cheiro de lembrança solta.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s149",
+  "take": "s149",
+  "block": 73,
+  "start": 223.128,
+  "end": 224.388,
+  "set": "TUBARAO",
+  "subject": [
+   "set:TUBARAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não se mexe.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s150",
+  "take": "s150",
+  "block": 74,
+  "start": 224.388,
+  "end": 226.548,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E o que acontece se ele comer uma?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s151",
+  "take": "s151",
+  "block": 75,
+  "start": 226.548,
+  "end": 228.523,
+  "set": "TUBARAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Aí nem o baú traz de volta.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s152",
+  "take": "s152",
+  "block": 76,
+  "start": 228.523,
+  "end": 230.343,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "O seu colar tá brilhando!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s153",
+  "take": "s153",
+  "block": 77,
+  "start": 230.343,
+  "end": 231.113,
+  "set": "TUBARAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lívia!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s154",
+  "take": "s153",
+  "block": 77,
+  "start": 231.113,
+  "end": 233.393,
+  "set": "TUBARAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não consigo... respirar...",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s155",
+  "take": "s155",
+  "block": 78,
+  "start": 233.393,
+  "end": 234.303,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Nada até mim!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s156",
+  "take": "s155",
+  "block": 78,
+  "start": 234.303,
+  "end": 235.318,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Rápido!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s157",
+  "take": "s157",
+  "block": 79,
+  "start": 235.318,
+  "end": 236.128,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "O colar!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s158",
+  "take": "s158",
+  "block": 79,
+  "start": 236.128,
+  "end": 237.883,
+  "set": "TUBARAO",
+  "subject": [
+   "set:TUBARAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ele vai comer o colar!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s159",
+  "take": "s159",
+  "block": 80,
+  "start": 237.883,
+  "end": 238.843,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Esquece o colar!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s160",
+  "take": "s160",
+  "block": 80,
+  "start": 238.843,
+  "end": 240.183,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Pega a minha mão!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s162",
+  "take": "s162",
+  "block": 81,
+  "start": 240.183,
+  "end": 243.023,
+  "set": "TUBARAO",
+  "subject": [
+   "set:TUBARAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Se eu esquecer o colar, eu esqueço de mim!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s163",
+  "take": "s163",
+  "block": 82,
+  "start": 243.023,
+  "end": 244.403,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Respira. Respira",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s164",
+  "take": "s164",
+  "block": 82,
+  "start": 244.403,
+  "end": 246.023,
+  "set": "TUBARAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "comigo. Pronto.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s166",
+  "take": "s166",
+  "block": 83,
+  "start": 246.023,
+  "end": 247.963,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Três segundos sem a sua mão e eu",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s167",
+  "take": "s166",
+  "block": 83,
+  "start": 247.963,
+  "end": 249.193,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "quase morri.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s168",
+  "take": "s168",
+  "block": 84,
+  "start": 249.193,
+  "end": 253.053,
+  "set": "TUBARAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Então não solta de novo. Na próxima, eu posso não alcançar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s170",
+  "take": "s170",
+  "block": 85,
+  "start": 253.053,
+  "end": 254.473,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "O que ele engoliu?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s173",
+  "take": "s173",
+  "block": 86,
+  "start": 254.473,
+  "end": 258.103,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "bicicleta",
+  "characters": [],
+  "words": "O dia em que seu pai soltou a bicicleta e você pedalou sozinho.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s174",
+  "take": "s174",
+  "block": 87,
+  "start": 258.103,
+  "end": 260.143,
+  "set": "TUBARAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu sei andar de bicicleta?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s175",
+  "take": "s175",
+  "block": 88,
+  "start": 260.143,
+  "end": 261.003,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Sabia.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s176",
+  "take": "s175",
+  "block": 88,
+  "start": 261.003,
+  "end": 263.133,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Essa não volta nunca mais.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s177",
+  "take": "s177",
+  "block": 89,
+  "start": 263.133,
+  "end": 264.873,
+  "set": "TUBARAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você podia ter deixado ele levar o",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s178",
+  "take": "s178",
+  "block": 89,
+  "start": 264.873,
+  "end": 266.273,
+  "set": "TUBARAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "colar e se salvar.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s179",
+  "take": "s179",
+  "block": 90,
+  "start": 266.273,
+  "end": 267.313,
+  "set": "TUBARAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Podia.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s180",
+  "take": "s180",
+  "block": 91,
+  "start": 267.313,
+  "end": 270.313,
+  "set": "TUBARAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Então por que quase chorou quando ele chegou perto?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s181",
+  "take": "s181",
+  "block": 92,
+  "start": 270.313,
+  "end": 272.013,
+  "set": "TUBARAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Porque eu sei como é ficar sem.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s182",
+  "take": "s182",
+  "block": 92,
+  "start": 272.013,
+  "end": 274.523,
+  "set": "TUBARAO",
+  "subject": [
+   "set:TUBARAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Anda. O navio tá logo ali.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s183",
+  "take": "s183",
+  "block": 93,
+  "start": 274.523,
+  "end": 275.823,
+  "set": "ISCA",
+  "subject": [
+   "nado",
+   "maef",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Tem uma mulher ali.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s184",
+  "take": "s184",
+  "block": 93,
+  "start": 275.823,
+  "end": 277.823,
+  "set": "ISCA",
+  "subject": [
+   "maef"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Ela tá me chamando de filho!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s185",
+  "take": "s185",
+  "block": 94,
+  "start": 277.823,
+  "end": 278.623,
+  "set": "ISCA",
+  "subject": [
+   "nado",
+   "lia",
+   "maef"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Não vai!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s186",
+  "take": "s186",
+  "block": 94,
+  "start": 278.623,
+  "end": 280.123,
+  "set": "ISCA",
+  "subject": [
+   "set:ISCA",
+   "nado",
+   "lia",
+   "maef"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Olha atrás da luz.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s187",
+  "take": "s187",
+  "block": 95,
+  "start": 280.123,
+  "end": 282.083,
+  "set": "ISCA",
+  "subject": [
+   "maef"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Ela tá com uma xícara de café...",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s188",
+  "take": "s188",
+  "block": 95,
+  "start": 282.083,
+  "end": 283.903,
+  "set": "ISCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "eu conheço essa voz!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s189",
+  "take": "s189",
+  "block": 96,
+  "start": 283.903,
+  "end": 284.643,
+  "set": "ISCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Ele pesca",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s190",
+  "take": "s190",
+  "block": 96,
+  "start": 284.643,
+  "end": 286.718,
+  "set": "ISCA",
+  "subject": [
+   "prop:peixao",
+   "nado",
+   "lia",
+   "maef"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "com o que você mais sente falta.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s191",
+  "take": "s191",
+  "block": 97,
+  "start": 286.718,
+  "end": 288.078,
+  "set": "ISCA",
+  "subject": [
+   "nado",
+   "lia",
+   "maef"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Era a minha mãe?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s192",
+  "take": "s192",
+  "block": 98,
+  "start": 288.078,
+  "end": 289.078,
+  "set": "ISCA",
+  "subject": [
+   "nado",
+   "lia",
+   "maef"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "Era o que sobrou dela",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s193",
+  "take": "s193",
+  "block": 98,
+  "start": 289.078,
+  "end": 289.778,
+  "set": "ISCA",
+  "subject": [
+   "maef"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "maef",
+   "nado"
+  ],
+  "words": "em você.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s194",
+  "take": "s194",
+  "block": 98,
+  "start": 289.778,
+  "end": 291.628,
+  "set": "ISCA",
+  "subject": [
+   "set:ISCA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Nada! Agora!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s195",
+  "take": "s195",
+  "block": 99,
+  "start": 291.628,
+  "end": 293.408,
+  "set": "ISCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu ia entrar ali sorrindo.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s196",
+  "take": "s196",
+  "block": 99,
+  "start": 293.408,
+  "end": 294.913,
+  "set": "ISCA",
+  "subject": [
+   "set:ISCA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quantos já entraram?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s197",
+  "take": "s197",
+  "block": 100,
+  "start": 294.913,
+  "end": 297.783,
+  "set": "ISCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Muitos. E todos sorrindo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s199",
+  "take": "s199",
+  "block": 101,
+  "start": 297.783,
+  "end": 298.803,
+  "set": "NAVIO",
+  "subject": [
+   "set:NAVIO",
+   "nado",
+   "lia"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "O navio tem o seu",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s200",
+  "take": "s200",
+  "block": 101,
+  "start": 298.803,
+  "end": 299.633,
+  "set": "NAVIO",
+  "subject": [
+   "prop:nome",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "nome.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s201",
+  "take": "s201",
+  "block": 102,
+  "start": 299.633,
+  "end": 301.293,
+  "set": "NAVIO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não tinha nome quando afundou.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s202",
+  "take": "s202",
+  "block": 102,
+  "start": 301.293,
+  "end": 302.033,
+  "set": "NAVIO",
+  "subject": [
+   "prop:nome"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu escrevi,",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s203",
+  "take": "s203",
+  "block": 102,
+  "start": 302.033,
+  "end": 304.118,
+  "set": "NAVIO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "pra não esquecer como me chamava.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s204",
+  "take": "s204",
+  "block": 103,
+  "start": 304.118,
+  "end": 305.138,
+  "set": "PORAO",
+  "subject": [
+   "set:PORAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Desce pelo mastro.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s205",
+  "take": "s205",
+  "block": 103,
+  "start": 305.138,
+  "end": 306.983,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E não olha pras paredes.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s206",
+  "take": "s206",
+  "block": 104,
+  "start": 306.983,
+  "end": 308.543,
+  "set": "PORAO",
+  "subject": [
+   "prop:paredes",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tá escrito em todo canto:",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s207",
+  "take": "s207",
+  "block": 104,
+  "start": 308.543,
+  "end": 310.963,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "ele tem que lembrar. Ele quem?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s209",
+  "take": "s209",
+  "block": 105,
+  "start": 310.963,
+  "end": 312.463,
+  "set": "PORAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu escrevia todo dia.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s210",
+  "take": "s210",
+  "block": 105,
+  "start": 312.463,
+  "end": 314.898,
+  "set": "PORAO",
+  "subject": [
+   "set:PORAO",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Sempre que acordava sem saber o motivo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s211",
+  "take": "s211",
+  "block": 106,
+  "start": 314.898,
+  "end": 316.788,
+  "set": "PORAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Há quanto tempo você tá aqui?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s213",
+  "take": "s213",
+  "block": 107,
+  "start": 316.788,
+  "end": 318.583,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "dez",
+  "characters": [],
+  "words": "Dez anos.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s214",
+  "take": "s214",
+  "block": 108,
+  "start": 318.583,
+  "end": 319.303,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Impossível.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s215",
+  "take": "s214",
+  "block": 108,
+  "start": 319.303,
+  "end": 321.938,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você entrou na minha turma semana passada!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s216",
+  "take": "s216",
+  "block": 109,
+  "start": 321.938,
+  "end": 325.398,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "dias",
+  "characters": [],
+  "words": "A maré me deixou subir por sete dias. Só sete.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s217",
+  "take": "s217",
+  "block": 109,
+  "start": 325.398,
+  "end": 326.583,
+  "set": "PORAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Hoje é o último.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s218",
+  "take": "s218",
+  "block": 110,
+  "start": 326.583,
+  "end": 327.683,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Por isso você não tinha",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s219",
+  "take": "s219",
+  "block": 110,
+  "start": 327.683,
+  "end": 331.603,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "turma",
+  "characters": [],
+  "words": "celular, nem caderno, e chegava sempre com o cabelo molhado?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s220",
+  "take": "s220",
+  "block": 111,
+  "start": 331.603,
+  "end": 333.243,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E por isso eu ficava te olhando.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s221",
+  "take": "s221",
+  "block": 111,
+  "start": 333.243,
+  "end": 335.753,
+  "set": "PORAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Precisava ter certeza de que era você.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s222",
+  "take": "s222",
+  "block": 112,
+  "start": 335.753,
+  "end": 336.893,
+  "set": "PORAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Certeza de quê?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s223",
+  "take": "s223",
+  "block": 112,
+  "start": 336.893,
+  "end": 338.583,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lívia, de quê?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s224",
+  "take": "s224",
+  "block": 113,
+  "start": 338.583,
+  "end": 340.503,
+  "set": "PORAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Como é o rosto da minha mãe?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s225",
+  "take": "s224",
+  "block": 113,
+  "start": 340.503,
+  "end": 343.313,
+  "set": "PORAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lívia, eu não consigo ver o rosto dela!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s226",
+  "take": "s226",
+  "block": 114,
+  "start": 343.313,
+  "end": 345.173,
+  "set": "PORAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu sei. Me desculpa.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s227",
+  "take": "s227",
+  "block": 115,
+  "start": 345.173,
+  "end": 346.493,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ela é alta? Ela",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s228",
+  "take": "s227",
+  "block": 115,
+  "start": 346.493,
+  "end": 347.533,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "canta? Ela",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s229",
+  "take": "s229",
+  "block": 115,
+  "start": 347.533,
+  "end": 349.313,
+  "set": "PORAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "briga quando eu chego tarde?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s231",
+  "take": "s231",
+  "block": 116,
+  "start": 349.313,
+  "end": 351.573,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cafe",
+  "characters": [],
+  "words": "Canta enquanto faz café. Desafinada.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s232",
+  "take": "s232",
+  "block": 116,
+  "start": 351.573,
+  "end": 353.288,
+  "set": "PORAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tá na terceira pérola.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s233",
+  "take": "s233",
+  "block": 117,
+  "start": 353.288,
+  "end": 355.327,
+  "set": "PORAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você viu as minhas lembranças?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s235",
+  "take": "s235",
+  "block": 118,
+  "start": 355.327,
+  "end": 359.227,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "colar",
+  "characters": [],
+  "words": "Cada uma. Foram as melhores coisas que eu vi em muito tempo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s236",
+  "take": "s236",
+  "block": 119,
+  "start": 359.227,
+  "end": 360.127,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Foi pra isso que",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s237",
+  "take": "s237",
+  "block": 119,
+  "start": 360.127,
+  "end": 363.207,
+  "set": "PORAO",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "você me trouxe? Você me trouxe aqui pra me esvaziar, né?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s238",
+  "take": "s238",
+  "block": 119,
+  "start": 363.207,
+  "end": 365.507,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Pra eu virar mais um daquela cidade!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s239",
+  "take": "s239",
+  "block": 120,
+  "start": 365.507,
+  "end": 366.227,
+  "set": "PORAO",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Abre o baú.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s240",
+  "take": "s240",
+  "block": 120,
+  "start": 366.227,
+  "end": 368.917,
+  "set": "PORAO",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Depois você decide se me odeia.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s241",
+  "take": "s241",
+  "block": 121,
+  "start": 368.917,
+  "end": 370.127,
+  "set": "BAU",
+  "subject": [
+   "set:BAU",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Cadê o tesouro?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s242",
+  "take": "s242",
+  "block": 121,
+  "start": 370.127,
+  "end": 371.347,
+  "set": "BAU",
+  "subject": [
+   "prop:bau",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Só tem isso?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s243",
+  "take": "s243",
+  "block": 122,
+  "start": 371.347,
+  "end": 374.287,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É a coisa mais valiosa que existe aqui embaixo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s244",
+  "take": "s244",
+  "block": 123,
+  "start": 374.287,
+  "end": 377.167,
+  "set": "BAU",
+  "subject": [
+   "nado"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você falou que quem abrisse recuperava tudo!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s245",
+  "take": "s245",
+  "block": 124,
+  "start": 377.167,
+  "end": 377.967,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Recupera o que",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s246",
+  "take": "s246",
+  "block": 124,
+  "start": 377.967,
+  "end": 379.197,
+  "set": "BAU",
+  "subject": [
+   "prop:bau"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "começou tudo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s247",
+  "take": "s247",
+  "block": 125,
+  "start": 379.197,
+  "end": 380.657,
+  "set": "BAU",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tá escrito...",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s248",
+  "take": "s248",
+  "block": 125,
+  "start": 380.657,
+  "end": 382.677,
+  "set": "BAU",
+  "subject": [
+   "prop:bau",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Davi, oito anos.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s249",
+  "take": "s249",
+  "block": 126,
+  "start": 382.677,
+  "end": 384.037,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Encosta nela.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s251",
+  "take": "s251",
+  "block": 127,
+  "start": 384.037,
+  "end": 388.332,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "afogando",
+  "characters": [],
+  "words": "Sou eu. Eu tô me afogando. Tem uma menina segurando a minha mão...",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s252",
+  "take": "s252",
+  "block": 128,
+  "start": 388.332,
+  "end": 389.702,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Continua olhando.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s253",
+  "take": "s253",
+  "block": 129,
+  "start": 389.702,
+  "end": 398.242,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "oferta",
+  "characters": [],
+  "words": "Ela tá pedindo pro mar deixar eu subir. Ela tá oferecendo tudo. A casa, a mãe, o nome, a vida inteira lá em cima.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s254",
+  "take": "s254",
+  "block": 130,
+  "start": 398.242,
+  "end": 399.372,
+  "set": "BAU",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Era você.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s255",
+  "take": "s255",
+  "block": 131,
+  "start": 399.372,
+  "end": 400.382,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Era eu.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s256",
+  "take": "s256",
+  "block": 132,
+  "start": 400.382,
+  "end": 401.262,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu passei anos",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s257",
+  "take": "s257",
+  "block": 132,
+  "start": 401.262,
+  "end": 405.132,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "sonho",
+  "characters": [],
+  "words": "sonhando com uma mão na água. Achei que era só um pesadelo.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s258",
+  "take": "s258",
+  "block": 133,
+  "start": 405.132,
+  "end": 407.772,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "A sua lembrança ficou aqui, como pagamento.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s259",
+  "take": "s258",
+  "block": 133,
+  "start": 407.772,
+  "end": 409.792,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Por isso sobrou só o sonho.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s260",
+  "take": "s260",
+  "block": 134,
+  "start": 409.792,
+  "end": 412.622,
+  "set": "BAU",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você não me trouxe pra roubar as minhas lembranças.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s261",
+  "take": "s261",
+  "block": 135,
+  "start": 412.622,
+  "end": 414.582,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu trouxe pra devolver essa. Eu tô",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s262",
+  "take": "s262",
+  "block": 135,
+  "start": 414.582,
+  "end": 415.862,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "esquecendo, Davi.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s263",
+  "take": "s263",
+  "block": 135,
+  "start": 415.862,
+  "end": 418.202,
+  "set": "BAU",
+  "subject": [
+   "set:BAU",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Amanhã eu ia ser igual a eles. Eu só",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s264",
+  "take": "s264",
+  "block": 135,
+  "start": 418.202,
+  "end": 421.022,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "queria que uma pessoa lembrasse que eu existi.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s265",
+  "take": "s265",
+  "block": 136,
+  "start": 421.022,
+  "end": 422.112,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E o colar?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s266",
+  "take": "s266",
+  "block": 137,
+  "start": 422.112,
+  "end": 422.932,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É seu.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s267",
+  "take": "s266",
+  "block": 137,
+  "start": 422.932,
+  "end": 424.452,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Guardei cada pérola.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s268",
+  "take": "s268",
+  "block": 137,
+  "start": 424.452,
+  "end": 428.042,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Coloca no pescoço, sobe, e vai tudo voltar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s269",
+  "take": "s269",
+  "block": 138,
+  "start": 428.042,
+  "end": 429.552,
+  "set": "BAU",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tudo? A senha, o",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s270",
+  "take": "s270",
+  "block": 138,
+  "start": 429.552,
+  "end": 431.672,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "pudim, o rosto da minha mãe?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s271",
+  "take": "s271",
+  "block": 139,
+  "start": 431.672,
+  "end": 433.612,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Tudo. Menos o que o tubarão comeu.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s273",
+  "take": "s273",
+  "block": 139,
+  "start": 433.612,
+  "end": 437.197,
+  "set": "BAU",
+  "subject": [
+   "set:BAU",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você vai acordar na areia achando que mergulhou por cinco minutos.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s274",
+  "take": "s274",
+  "block": 140,
+  "start": 437.197,
+  "end": 438.847,
+  "set": "BAU",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E vou lembrar de você?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s275",
+  "take": "s275",
+  "block": 141,
+  "start": 438.847,
+  "end": 441.562,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Vai. É só isso que eu queria levar comigo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s276",
+  "take": "s276",
+  "block": 142,
+  "start": 441.562,
+  "end": 442.602,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E você?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s277",
+  "take": "s277",
+  "block": 143,
+  "start": 442.602,
+  "end": 443.777,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu fico.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s278",
+  "take": "s278",
+  "block": 144,
+  "start": 443.777,
+  "end": 445.457,
+  "set": "PRACA",
+  "subject": [
+   "set:PRACA",
+   "lia",
+   "t1",
+   "t4"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "t1",
+   "t4"
+  ],
+  "words": "Fica e vira o quê? Uma pessoa",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s279",
+  "take": "s279",
+  "block": 144,
+  "start": 445.457,
+  "end": 447.517,
+  "set": "PRACA",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "t1",
+   "t4"
+  ],
+  "words": "varrendo pedra até o fim do mundo?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s280",
+  "take": "s280",
+  "block": 145,
+  "start": 447.517,
+  "end": 449.057,
+  "set": "BAU",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Uma pessoa que foi lembrada.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s281",
+  "take": "s281",
+  "block": 145,
+  "start": 449.057,
+  "end": 450.992,
+  "set": "BAU",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Pra mim, já basta.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s282",
+  "take": "s282",
+  "block": 146,
+  "start": 450.992,
+  "end": 453.102,
+  "set": "BAU",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não basta nada!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s283",
+  "take": "s283",
+  "block": 147,
+  "start": 453.102,
+  "end": 454.282,
+  "set": "COBRANCA",
+  "subject": [
+   "set:COBRANCA",
+   "nado",
+   "lia"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "O que ela quer?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s285",
+  "take": "s285",
+  "block": 148,
+  "start": 454.282,
+  "end": 455.622,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ela ouviu o baú abrir.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s286",
+  "take": "s286",
+  "block": 148,
+  "start": 455.622,
+  "end": 457.437,
+  "set": "COBRANCA",
+  "subject": [
+   "prop:leviata",
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Veio buscar o pagamento.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s287",
+  "take": "s287",
+  "block": 149,
+  "start": 457.437,
+  "end": 458.537,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Que pagamento?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s288",
+  "take": "s287",
+  "block": 149,
+  "start": 458.537,
+  "end": 460.647,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu já paguei o caminho inteiro!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s289",
+  "take": "s289",
+  "block": 150,
+  "start": 460.647,
+  "end": 463.827,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você pagou pra descer. Subir é outro preço.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s290",
+  "take": "s290",
+  "block": 151,
+  "start": 463.827,
+  "end": 466.557,
+  "set": "COBRANCA",
+  "subject": [
+   "prop:olho"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É ela quem cobra. E é ela quem leva pra cima.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s292",
+  "take": "s292",
+  "block": 151,
+  "start": 466.557,
+  "end": 468.317,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Uma pessoa só.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s293",
+  "take": "s293",
+  "block": 152,
+  "start": 468.317,
+  "end": 470.097,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quanto custa levar você?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s294",
+  "take": "s294",
+  "block": 153,
+  "start": 470.097,
+  "end": 471.632,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não pergunta isso.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s295",
+  "take": "s295",
+  "block": 154,
+  "start": 471.632,
+  "end": 473.282,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quanto custa, Lívia?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s296",
+  "take": "s296",
+  "block": 155,
+  "start": 473.282,
+  "end": 475.722,
+  "set": "COBRANCA",
+  "subject": [
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Uma vida inteira de lembranças. A",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s297",
+  "take": "s297",
+  "block": 155,
+  "start": 475.722,
+  "end": 477.082,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "dela já foi. A",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s298",
+  "take": "s298",
+  "block": 155,
+  "start": 477.082,
+  "end": 479.702,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "sua tá quase toda nesse colar.",
+  "speaker": "SENHORA"
+ },
+ {
+  "id": "s299",
+  "take": "s299",
+  "block": 156,
+  "start": 479.702,
+  "end": 480.722,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Não escuta!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s300",
+  "take": "s300",
+  "block": 156,
+  "start": 480.722,
+  "end": 482.462,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Você tem mãe, tem pai, tem o",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s301",
+  "take": "s301",
+  "block": 156,
+  "start": 482.462,
+  "end": 484.312,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "casa",
+  "characters": [],
+  "words": "Paçoca esperando na porta!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s302",
+  "take": "s302",
+  "block": 157,
+  "start": 484.312,
+  "end": 485.872,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Eu não lembro deles.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s303",
+  "take": "s303",
+  "block": 158,
+  "start": 485.872,
+  "end": 487.652,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Então acredita em mim! Eu",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s304",
+  "take": "s304",
+  "block": 158,
+  "start": 487.652,
+  "end": 489.752,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "varanda",
+  "characters": [],
+  "words": "vi sua mãe deixando a luz da varanda acesa.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s305",
+  "take": "s305",
+  "block": 158,
+  "start": 489.752,
+  "end": 492.122,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "garagem",
+  "characters": [],
+  "words": "Seu pai guardando a bicicleta.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s306",
+  "take": "s306",
+  "block": 159,
+  "start": 492.122,
+  "end": 493.672,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Você ficou esse tempo todo",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s307",
+  "take": "s306",
+  "block": 159,
+  "start": 493.672,
+  "end": 495.202,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "olhando a minha casa?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s308",
+  "take": "s308",
+  "block": 160,
+  "start": 495.202,
+  "end": 498.232,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Fiquei. Queria ter certeza de que valeu a pena.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s309",
+  "take": "s309",
+  "block": 161,
+  "start": 498.232,
+  "end": 499.902,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Mas eles lembram de você!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s310",
+  "take": "s310",
+  "block": 161,
+  "start": 499.902,
+  "end": 501.282,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia",
+   "senhora"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado",
+   "senhora"
+  ],
+  "words": "Bota o colar!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s311",
+  "take": "s311",
+  "block": 162,
+  "start": 501.282,
+  "end": 502.952,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "E quem lembra de você?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s312",
+  "take": "s312",
+  "block": 163,
+  "start": 502.952,
+  "end": 503.712,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ninguém.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s313",
+  "take": "s313",
+  "block": 163,
+  "start": 503.712,
+  "end": 504.972,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Faz dez anos.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s314",
+  "take": "s314",
+  "block": 163,
+  "start": 504.972,
+  "end": 506.852,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "dez",
+  "characters": [],
+  "words": "Minha mãe já parou de procurar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s315",
+  "take": "s315",
+  "block": 164,
+  "start": 506.852,
+  "end": 508.892,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Ela parou porque não tem como achar.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s316",
+  "take": "s316",
+  "block": 164,
+  "start": 508.892,
+  "end": 511.342,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "porta",
+  "characters": [],
+  "words": "Você precisa voltar e bater na porta.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s317",
+  "take": "s317",
+  "block": 165,
+  "start": 511.342,
+  "end": 516.251,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Se eu colocar, eu volto a ser eu. E deixo aqui a menina que me fez existir.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s319",
+  "take": "s319",
+  "block": 166,
+  "start": 516.251,
+  "end": 517.701,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Eu escolhi isso.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s320",
+  "take": "s320",
+  "block": 167,
+  "start": 517.701,
+  "end": 519.021,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Com oito anos.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s321",
+  "take": "s321",
+  "block": 167,
+  "start": 519.021,
+  "end": 521.621,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Agora é a minha vez de escolher.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s322",
+  "take": "s322",
+  "block": 168,
+  "start": 521.621,
+  "end": 523.401,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Davi, se entregar esse colar,",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s323",
+  "take": "s323",
+  "block": 168,
+  "start": 523.401,
+  "end": 525.831,
+  "set": "COBRANCA",
+  "subject": [
+   "set:COBRANCA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "você não vai saber nem por que fez isso.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s324",
+  "take": "s324",
+  "block": 169,
+  "start": 525.831,
+  "end": 527.691,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Vou saber que a minha mão ficou aberta.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s325",
+  "take": "s325",
+  "block": 169,
+  "start": 527.691,
+  "end": 529.481,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Talvez isso baste.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s326",
+  "take": "s326",
+  "block": 170,
+  "start": 529.481,
+  "end": 532.101,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Você não me deve nada. Nunca deveu.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s327",
+  "take": "s327",
+  "block": 171,
+  "start": 532.101,
+  "end": 533.471,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não é dívida. É que",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s328",
+  "take": "s328",
+  "block": 171,
+  "start": 533.471,
+  "end": 535.301,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "nome",
+  "characters": [],
+  "words": "agora eu sei o seu nome.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s329",
+  "take": "s329",
+  "block": 172,
+  "start": 535.301,
+  "end": 536.961,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Então me promete uma coisa.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s330",
+  "take": "s330",
+  "block": 172,
+  "start": 536.961,
+  "end": 538.261,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lembra por mim.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s331",
+  "take": "s331",
+  "block": 173,
+  "start": 538.261,
+  "end": 539.511,
+  "set": "COBRANCA",
+  "subject": [
+   "lia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Lembrar o quê?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s332",
+  "take": "s332",
+  "block": 174,
+  "start": 539.511,
+  "end": 547.111,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "promessa",
+  "characters": [],
+  "words": "Que eu tinha um cachorro chamado Paçoca. Que minha mãe canta desafinada. E que, uma vez, eu consegui te agradecer.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s333",
+  "take": "s333",
+  "block": 175,
+  "start": 547.111,
+  "end": 548.751,
+  "set": "COBRANCA",
+  "subject": [
+   "set:COBRANCA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Não! Me dá a mão!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s335",
+  "take": "s335",
+  "block": 175,
+  "start": 548.751,
+  "end": 550.691,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Davi, me dá a mão!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s336",
+  "take": "s336",
+  "block": 176,
+  "start": 550.691,
+  "end": 551.921,
+  "set": "COBRANCA",
+  "subject": [
+   "nado"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Quem é Davi?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s337",
+  "take": "s337",
+  "block": 177,
+  "start": 551.921,
+  "end": 553.041,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "É você! Você",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s338",
+  "take": "s338",
+  "block": 177,
+  "start": 553.041,
+  "end": 554.121,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "pudim",
+  "characters": [],
+  "words": "gosta de pudim!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s339",
+  "take": "s339",
+  "block": 177,
+  "start": 554.121,
+  "end": 556.401,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cafe",
+  "characters": [],
+  "words": "Sua mãe canta fazendo café!",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s340",
+  "take": "s340",
+  "block": 178,
+  "start": 556.401,
+  "end": 558.141,
+  "set": "COBRANCA",
+  "subject": [
+   "nado",
+   "lia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "Que legal. Ele parece ser um",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s341",
+  "take": "s341",
+  "block": 178,
+  "start": 558.141,
+  "end": 559.241,
+  "set": "COBRANCA",
+  "subject": [
+   "set:COBRANCA",
+   "nado",
+   "lia"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lia",
+   "nado"
+  ],
+  "words": "cara de sorte.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s342",
+  "take": "s342",
+  "block": 179,
+  "start": 559.241,
+  "end": 561.041,
+  "set": "PRAIA",
+  "subject": [
+   "set:PRAIA",
+   "nado"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "nado"
+  ],
+  "words": "Eu não sei quem era aquela garota.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s344",
+  "take": "s344",
+  "block": 179,
+  "start": 561.041,
+  "end": 562.021,
+  "set": "PRAIA",
+  "subject": [
+   "nado"
+  ],
+  "size": "MS",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "nado"
+  ],
+  "words": "Só sei que a minha",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s345",
+  "take": "s345",
+  "block": 179,
+  "start": 562.021,
+  "end": 563.781,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "mao_aberta",
+  "characters": [],
+  "words": "mão não quer fechar.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s346",
+  "take": "s346",
+  "block": 180,
+  "start": 563.781,
+  "end": 567.311,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "inscreva",
+  "characters": [],
+  "words": "Se inscreve no canal pra ver o próximo “e se”. E",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s347",
+  "take": "s347",
+  "block": 180,
+  "start": 567.311,
+  "end": 568.831,
+  "set": "PRAIA",
+  "subject": [
+   "nado"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "nado"
+  ],
+  "words": "você, no meu lugar:",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s348",
+  "take": "s348",
+  "block": 180,
+  "start": 568.831,
+  "end": 575.911,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cta",
+  "characters": [],
+  "words": "SUBIA com todas as suas lembranças, ou FICAVA no fundo pra ela subir? Comenta SUBIA ou FICAVA.",
+  "speaker": "DAVI"
+ }
+]
