@@ -1,0 +1,9471 @@
+{
+ "duracao": 499.34,
+ "palavras": [
+  {
+   "text": "Dia",
+   "start": 0.0,
+   "end": 0.267,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "cinco.",
+   "start": 0.32,
+   "end": 0.88,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "A",
+   "start": 0.96,
+   "end": 1.48,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "garota",
+   "start": 1.52,
+   "end": 1.84,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "de",
+   "start": 1.92,
+   "end": 1.96,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "quem",
+   "start": 2.0,
+   "end": 2.08,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "eu",
+   "start": 2.16,
+   "end": 2.24,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "gosto",
+   "start": 2.32,
+   "end": 2.72,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "está",
+   "start": 2.8,
+   "end": 2.96,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "num",
+   "start": 3.04,
+   "end": 3.12,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "cartório,",
+   "start": 3.28,
+   "end": 4.0,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "usando",
+   "start": 4.08,
+   "end": 4.32,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "uma",
+   "start": 4.4,
+   "end": 4.48,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "jaqueta",
+   "start": 4.56,
+   "end": 4.96,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "igual",
+   "start": 5.08,
+   "end": 5.36,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "à",
+   "start": 5.44,
+   "end": 5.48,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "minha,",
+   "start": 5.52,
+   "end": 6.08,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "com",
+   "start": 6.16,
+   "end": 6.24,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "o",
+   "start": 6.28,
+   "end": 6.32,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "meu",
+   "start": 6.48,
+   "end": 6.64,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "corte",
+   "start": 6.8,
+   "end": 7.04,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "de",
+   "start": 7.12,
+   "end": 7.2,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "cabelo,",
+   "start": 7.28,
+   "end": 8.0,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "assinando",
+   "start": 8.16,
+   "end": 8.56,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "o",
+   "start": 8.613,
+   "end": 8.667,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "meu",
+   "start": 8.72,
+   "end": 8.96,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "nome.",
+   "start": 9.04,
+   "end": 9.44,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "E",
+   "start": 9.84,
+   "end": 9.92,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "o",
+   "start": 9.96,
+   "end": 10.0,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "funcionário",
+   "start": 10.12,
+   "end": 10.56,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "acaba",
+   "start": 10.64,
+   "end": 11.04,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "de",
+   "start": 11.12,
+   "end": 11.2,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "dizer",
+   "start": 11.24,
+   "end": 11.6,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "que",
+   "start": 11.64,
+   "end": 11.68,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "a",
+   "start": 11.72,
+   "end": 11.76,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "assinatura",
+   "start": 11.88,
+   "end": 12.32,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "é",
+   "start": 12.4,
+   "end": 12.48,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "autêntica.",
+   "start": 12.64,
+   "end": 13.28,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "Eu",
+   "start": 13.76,
+   "end": 13.84,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "estou",
+   "start": 13.92,
+   "end": 14.16,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "parado",
+   "start": 14.24,
+   "end": 14.48,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "na",
+   "start": 14.56,
+   "end": 14.64,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "porta,",
+   "start": 14.8,
+   "end": 15.28,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "sem",
+   "start": 15.4,
+   "end": 15.52,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "conseguir",
+   "start": 15.6,
+   "end": 16.0,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "respirar.",
+   "start": 16.12,
+   "end": 16.64,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "Meia",
+   "start": 17.12,
+   "end": 17.36,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "hora",
+   "start": 17.44,
+   "end": 17.68,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "antes,",
+   "start": 17.76,
+   "end": 18.32,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "ela",
+   "start": 18.4,
+   "end": 18.48,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "me",
+   "start": 18.52,
+   "end": 18.56,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "mandou",
+   "start": 18.64,
+   "end": 18.88,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "vir",
+   "start": 18.96,
+   "end": 19.12,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "sozinho.",
+   "start": 19.24,
+   "end": 19.88,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "Eu",
+   "start": 20.08,
+   "end": 20.24,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "passei",
+   "start": 20.32,
+   "end": 20.52,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "até",
+   "start": 20.56,
+   "end": 20.72,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "perfume,",
+   "start": 20.8,
+   "end": 21.4,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "achando",
+   "start": 21.44,
+   "end": 21.76,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "que",
+   "start": 21.84,
+   "end": 21.92,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "ia",
+   "start": 21.96,
+   "end": 22.0,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "ouvir",
+   "start": 22.08,
+   "end": 22.32,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "uma",
+   "start": 22.36,
+   "end": 22.4,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "declaração.",
+   "start": 22.48,
+   "end": 23.44,
+   "voz": "Will",
+   "bloco": 0
+  },
+  {
+   "text": "Confere",
+   "start": 23.58,
+   "end": 24.06,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "certinho,",
+   "start": 24.14,
+   "end": 24.78,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "seu",
+   "start": 24.82,
+   "end": 24.94,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "Davi.",
+   "start": 25.047,
+   "end": 25.34,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "O",
+   "start": 25.66,
+   "end": 25.74,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "senhor",
+   "start": 25.82,
+   "end": 26.14,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "até",
+   "start": 26.22,
+   "end": 26.46,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "ri",
+   "start": 26.54,
+   "end": 26.7,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "do",
+   "start": 26.78,
+   "end": 26.86,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "mesmo",
+   "start": 26.94,
+   "end": 27.26,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "jeito.",
+   "start": 27.34,
+   "end": 27.98,
+   "voz": "Func",
+   "bloco": 1
+  },
+  {
+   "text": "Fechou,",
+   "start": 28.12,
+   "end": 28.68,
+   "voz": "Livia",
+   "bloco": 2
+  },
+  {
+   "text": "então.",
+   "start": 28.76,
+   "end": 29.24,
+   "voz": "Livia",
+   "bloco": 2
+  },
+  {
+   "text": "Ela",
+   "start": 29.38,
+   "end": 29.54,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "coça",
+   "start": 29.7,
+   "end": 30.02,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "a",
+   "start": 30.1,
+   "end": 30.18,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "orelha,",
+   "start": 30.26,
+   "end": 30.82,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "puxa",
+   "start": 30.9,
+   "end": 31.087,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "a",
+   "start": 31.113,
+   "end": 31.14,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "manga",
+   "start": 31.22,
+   "end": 31.54,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "e",
+   "start": 31.86,
+   "end": 31.94,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "empurra",
+   "start": 32.1,
+   "end": 32.42,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "para",
+   "start": 32.5,
+   "end": 32.58,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "o",
+   "start": 32.62,
+   "end": 32.66,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "balcão",
+   "start": 32.78,
+   "end": 33.14,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "um",
+   "start": 33.22,
+   "end": 33.3,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "papel",
+   "start": 33.34,
+   "end": 33.78,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "com",
+   "start": 33.82,
+   "end": 33.86,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "o",
+   "start": 33.94,
+   "end": 33.98,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "endereço",
+   "start": 34.02,
+   "end": 34.58,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "da",
+   "start": 34.62,
+   "end": 34.66,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "casa",
+   "start": 34.82,
+   "end": 35.06,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "da",
+   "start": 35.1,
+   "end": 35.14,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "minha",
+   "start": 35.22,
+   "end": 35.38,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "mãe.",
+   "start": 35.46,
+   "end": 36.1,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "A",
+   "start": 36.14,
+   "end": 36.18,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "casa",
+   "start": 36.26,
+   "end": 36.58,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "que",
+   "start": 36.66,
+   "end": 36.74,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "meu",
+   "start": 36.78,
+   "end": 36.9,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "pai",
+   "start": 36.98,
+   "end": 37.06,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "levantou",
+   "start": 37.3,
+   "end": 37.7,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "e",
+   "start": 37.86,
+   "end": 37.94,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "deixou",
+   "start": 38.02,
+   "end": 38.42,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "no",
+   "start": 38.5,
+   "end": 38.58,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "meu",
+   "start": 38.66,
+   "end": 38.82,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "nome.",
+   "start": 38.98,
+   "end": 39.62,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "Meu",
+   "start": 39.7,
+   "end": 39.82,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "estômago",
+   "start": 39.86,
+   "end": 40.5,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "vira.",
+   "start": 40.58,
+   "end": 41.1,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "O",
+   "start": 41.3,
+   "end": 41.38,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "cartório",
+   "start": 41.46,
+   "end": 41.86,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "inteiro",
+   "start": 41.94,
+   "end": 42.58,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "para",
+   "start": 42.66,
+   "end": 42.9,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "quando",
+   "start": 42.98,
+   "end": 43.14,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "eu",
+   "start": 43.18,
+   "end": 43.22,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "grito.",
+   "start": 43.3,
+   "end": 43.94,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "Essa",
+   "start": 44.02,
+   "end": 44.18,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "mulher",
+   "start": 44.26,
+   "end": 44.58,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "não",
+   "start": 44.66,
+   "end": 44.82,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "é",
+   "start": 44.9,
+   "end": 44.98,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "o",
+   "start": 45.02,
+   "end": 45.06,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "Davi.",
+   "start": 45.1,
+   "end": 45.78,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "Davi",
+   "start": 45.82,
+   "end": 46.18,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "sou",
+   "start": 46.22,
+   "end": 46.42,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "eu!",
+   "start": 46.5,
+   "end": 47.06,
+   "voz": "Will",
+   "bloco": 3
+  },
+  {
+   "text": "Segurança!",
+   "start": 47.2,
+   "end": 48.0,
+   "voz": "Func",
+   "bloco": 4
+  },
+  {
+   "text": "Chama",
+   "start": 48.32,
+   "end": 48.56,
+   "voz": "Func",
+   "bloco": 4
+  },
+  {
+   "text": "a",
+   "start": 48.587,
+   "end": 48.613,
+   "voz": "Func",
+   "bloco": 4
+  },
+  {
+   "text": "polícia.",
+   "start": 48.64,
+   "end": 49.6,
+   "voz": "Func",
+   "bloco": 4
+  },
+  {
+   "text": "Ela",
+   "start": 49.82,
+   "end": 49.98,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "não",
+   "start": 50.06,
+   "end": 50.14,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "tenta",
+   "start": 50.3,
+   "end": 50.54,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "fugir.",
+   "start": 50.62,
+   "end": 51.3,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "Não",
+   "start": 51.5,
+   "end": 51.66,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "pede",
+   "start": 51.74,
+   "end": 51.9,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "desculpa.",
+   "start": 52.06,
+   "end": 52.78,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "Nem",
+   "start": 53.02,
+   "end": 53.26,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "solta",
+   "start": 53.34,
+   "end": 53.66,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "a",
+   "start": 53.687,
+   "end": 53.713,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "caneta.",
+   "start": 53.74,
+   "end": 54.54,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "Lívia,",
+   "start": 54.86,
+   "end": 55.66,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "o",
+   "start": 55.7,
+   "end": 55.74,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "que",
+   "start": 55.82,
+   "end": 55.9,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "você",
+   "start": 55.98,
+   "end": 56.3,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "fez",
+   "start": 56.38,
+   "end": 56.62,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "comigo?",
+   "start": 56.7,
+   "end": 57.5,
+   "voz": "Will",
+   "bloco": 5
+  },
+  {
+   "text": "Agora",
+   "start": 57.64,
+   "end": 57.96,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "sobe.",
+   "start": 58.12,
+   "end": 58.68,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "Segunda",
+   "start": 58.84,
+   "end": 59.16,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "porta,",
+   "start": 59.32,
+   "end": 59.84,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "e",
+   "start": 59.96,
+   "end": 60.12,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "vê",
+   "start": 60.2,
+   "end": 60.36,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "quem",
+   "start": 60.52,
+   "end": 60.76,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "é",
+   "start": 60.84,
+   "end": 60.92,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "você.",
+   "start": 60.96,
+   "end": 61.64,
+   "voz": "Livia",
+   "bloco": 6
+  },
+  {
+   "text": "Dia",
+   "start": 62.11,
+   "end": 62.377,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "quatro.",
+   "start": 62.43,
+   "end": 62.91,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "A",
+   "start": 62.99,
+   "end": 63.51,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "gente",
+   "start": 63.55,
+   "end": 63.71,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "está",
+   "start": 63.79,
+   "end": 63.95,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "numa",
+   "start": 64.03,
+   "end": 64.15,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "mesa",
+   "start": 64.19,
+   "end": 64.51,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "de",
+   "start": 64.55,
+   "end": 64.59,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "calçada,",
+   "start": 64.67,
+   "end": 65.55,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "eu,",
+   "start": 65.63,
+   "end": 66.11,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "Lívia",
+   "start": 66.19,
+   "end": 66.59,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "e",
+   "start": 66.75,
+   "end": 66.79,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "o",
+   "start": 66.83,
+   "end": 66.91,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "Caio,",
+   "start": 66.99,
+   "end": 67.47,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "meu",
+   "start": 67.51,
+   "end": 67.63,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "melhor",
+   "start": 67.71,
+   "end": 67.87,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "amigo,",
+   "start": 67.95,
+   "end": 68.43,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "que",
+   "start": 68.47,
+   "end": 68.51,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "mora",
+   "start": 68.59,
+   "end": 68.75,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "comigo",
+   "start": 68.83,
+   "end": 69.07,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "há",
+   "start": 69.11,
+   "end": 69.31,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "três",
+   "start": 69.39,
+   "end": 69.63,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "anos.",
+   "start": 69.71,
+   "end": 70.23,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "Ela",
+   "start": 70.43,
+   "end": 70.59,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "veio",
+   "start": 70.67,
+   "end": 70.83,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "de",
+   "start": 70.91,
+   "end": 70.99,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "camisa",
+   "start": 71.07,
+   "end": 71.31,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "xadrez",
+   "start": 71.39,
+   "end": 71.87,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "igual",
+   "start": 71.99,
+   "end": 72.27,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "à",
+   "start": 72.35,
+   "end": 72.43,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "minha",
+   "start": 72.51,
+   "end": 72.75,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "e",
+   "start": 72.91,
+   "end": 72.99,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "pediu",
+   "start": 73.07,
+   "end": 73.31,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "pastel",
+   "start": 73.47,
+   "end": 73.87,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "sem",
+   "start": 73.95,
+   "end": 74.11,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "azeitona.",
+   "start": 74.23,
+   "end": 74.95,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "Riu",
+   "start": 75.15,
+   "end": 75.39,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "pelo",
+   "start": 75.43,
+   "end": 75.63,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "nariz,",
+   "start": 75.75,
+   "end": 76.27,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "igual",
+   "start": 76.35,
+   "end": 76.67,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "a",
+   "start": 76.71,
+   "end": 76.75,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "mim.",
+   "start": 76.83,
+   "end": 77.19,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "Passou",
+   "start": 77.39,
+   "end": 77.63,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "a",
+   "start": 77.71,
+   "end": 77.83,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "tarde",
+   "start": 77.95,
+   "end": 78.27,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "inteira",
+   "start": 78.47,
+   "end": 78.83,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "sentada",
+   "start": 78.91,
+   "end": 79.39,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "do",
+   "start": 79.43,
+   "end": 79.47,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "meu",
+   "start": 79.55,
+   "end": 79.71,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "jeito,",
+   "start": 79.79,
+   "end": 80.35,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "meio",
+   "start": 80.43,
+   "end": 80.67,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "torta,",
+   "start": 80.75,
+   "end": 81.31,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "com",
+   "start": 81.35,
+   "end": 81.39,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "o",
+   "start": 81.47,
+   "end": 81.55,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "pé",
+   "start": 81.63,
+   "end": 81.71,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "na",
+   "start": 81.75,
+   "end": 81.79,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "cadeira.",
+   "start": 81.87,
+   "end": 82.59,
+   "voz": "Will",
+   "bloco": 7
+  },
+  {
+   "text": "Dois",
+   "start": 82.73,
+   "end": 83.13,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "Davis",
+   "start": 83.21,
+   "end": 83.61,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "na",
+   "start": 83.69,
+   "end": 83.85,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "mesma",
+   "start": 83.93,
+   "end": 84.25,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "mesa.",
+   "start": 84.33,
+   "end": 84.97,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "Um",
+   "start": 85.21,
+   "end": 85.37,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "já",
+   "start": 85.45,
+   "end": 85.61,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "dava",
+   "start": 85.69,
+   "end": 85.85,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "trabalho.",
+   "start": 85.89,
+   "end": 86.73,
+   "voz": "Caio",
+   "bloco": 8
+  },
+  {
+   "text": "Dá",
+   "start": 86.87,
+   "end": 87.03,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "trabalho",
+   "start": 87.07,
+   "end": 87.51,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "nada.",
+   "start": 87.59,
+   "end": 88.19,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "Ele",
+   "start": 88.31,
+   "end": 88.39,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "é",
+   "start": 88.47,
+   "end": 88.55,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "fácil",
+   "start": 88.63,
+   "end": 88.95,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "de",
+   "start": 88.99,
+   "end": 89.03,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "aprender.",
+   "start": 89.07,
+   "end": 89.83,
+   "voz": "Livia",
+   "bloco": 9
+  },
+  {
+   "text": "Fácil?",
+   "start": 89.97,
+   "end": 90.73,
+   "voz": "Will",
+   "bloco": 10
+  },
+  {
+   "text": "Eu",
+   "start": 90.93,
+   "end": 91.09,
+   "voz": "Will",
+   "bloco": 10
+  },
+  {
+   "text": "sou",
+   "start": 91.17,
+   "end": 91.25,
+   "voz": "Will",
+   "bloco": 10
+  },
+  {
+   "text": "um",
+   "start": 91.33,
+   "end": 91.41,
+   "voz": "Will",
+   "bloco": 10
+  },
+  {
+   "text": "mistério.",
+   "start": 91.57,
+   "end": 92.37,
+   "voz": "Will",
+   "bloco": 10
+  },
+  {
+   "text": "Você",
+   "start": 92.51,
+   "end": 92.83,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "morde",
+   "start": 92.91,
+   "end": 93.23,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "a",
+   "start": 93.31,
+   "end": 93.39,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "tampa",
+   "start": 93.47,
+   "end": 93.79,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "quando",
+   "start": 93.83,
+   "end": 94.03,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "mente.",
+   "start": 94.27,
+   "end": 94.67,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "Igual",
+   "start": 94.83,
+   "end": 95.07,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "agora.",
+   "start": 95.15,
+   "end": 95.87,
+   "voz": "Livia",
+   "bloco": 11
+  },
+  {
+   "text": "O",
+   "start": 96.01,
+   "end": 96.09,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "garçom",
+   "start": 96.21,
+   "end": 96.57,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "traz",
+   "start": 96.61,
+   "end": 96.81,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "um",
+   "start": 96.85,
+   "end": 96.89,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "papel",
+   "start": 96.97,
+   "end": 97.37,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "para",
+   "start": 97.45,
+   "end": 97.53,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "anotar",
+   "start": 97.61,
+   "end": 97.93,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "o",
+   "start": 97.97,
+   "end": 98.01,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "fiado.",
+   "start": 98.09,
+   "end": 98.73,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "Lívia",
+   "start": 98.97,
+   "end": 99.37,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "bate",
+   "start": 99.49,
+   "end": 99.61,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "a",
+   "start": 99.637,
+   "end": 99.663,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "caneta",
+   "start": 99.69,
+   "end": 100.17,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "três",
+   "start": 100.25,
+   "end": 100.57,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "vezes",
+   "start": 100.65,
+   "end": 100.97,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "na",
+   "start": 101.01,
+   "end": 101.05,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "mesa,",
+   "start": 101.13,
+   "end": 101.77,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "toc,",
+   "start": 101.93,
+   "end": 102.25,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "toc,",
+   "start": 102.41,
+   "end": 102.73,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "toc,",
+   "start": 102.89,
+   "end": 103.21,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "e",
+   "start": 103.37,
+   "end": 103.45,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "escreve",
+   "start": 103.53,
+   "end": 104.01,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "Davi",
+   "start": 104.33,
+   "end": 104.81,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "Moreira.",
+   "start": 104.89,
+   "end": 105.53,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "Com",
+   "start": 105.69,
+   "end": 105.85,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "o",
+   "start": 105.89,
+   "end": 105.93,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "meu",
+   "start": 106.01,
+   "end": 106.13,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "D",
+   "start": 106.17,
+   "end": 106.41,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "torto",
+   "start": 106.49,
+   "end": 106.89,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "e",
+   "start": 106.97,
+   "end": 107.05,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "o",
+   "start": 107.09,
+   "end": 107.13,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "rabinho",
+   "start": 107.17,
+   "end": 107.53,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "no",
+   "start": 107.61,
+   "end": 107.69,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "último",
+   "start": 107.77,
+   "end": 108.09,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "a,",
+   "start": 108.17,
+   "end": 108.49,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "que",
+   "start": 108.57,
+   "end": 108.65,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "aprendi",
+   "start": 108.69,
+   "end": 109.05,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "com",
+   "start": 109.09,
+   "end": 109.13,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "meu",
+   "start": 109.21,
+   "end": 109.33,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "pai.",
+   "start": 109.37,
+   "end": 109.93,
+   "voz": "Will",
+   "bloco": 12
+  },
+  {
+   "text": "Você",
+   "start": 110.07,
+   "end": 110.31,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "sempre",
+   "start": 110.47,
+   "end": 110.87,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "bate",
+   "start": 111.03,
+   "end": 111.19,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "assim",
+   "start": 111.31,
+   "end": 111.59,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "antes",
+   "start": 111.71,
+   "end": 111.83,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "de",
+   "start": 111.87,
+   "end": 111.91,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "assinar.",
+   "start": 111.99,
+   "end": 112.47,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "Né,",
+   "start": 112.71,
+   "end": 112.923,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "amor?",
+   "start": 112.977,
+   "end": 113.43,
+   "voz": "Livia",
+   "bloco": 13
+  },
+  {
+   "text": "Eu",
+   "start": 113.65,
+   "end": 113.89,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "nunca",
+   "start": 114.05,
+   "end": 114.37,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "fiz",
+   "start": 114.45,
+   "end": 114.69,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "isso",
+   "start": 114.77,
+   "end": 114.93,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "na",
+   "start": 115.01,
+   "end": 115.09,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "vida.",
+   "start": 115.25,
+   "end": 115.89,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Mas",
+   "start": 116.13,
+   "end": 116.29,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "ela",
+   "start": 116.37,
+   "end": 116.45,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "me",
+   "start": 116.53,
+   "end": 116.61,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "chamou",
+   "start": 116.65,
+   "end": 116.93,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "de",
+   "start": 116.97,
+   "end": 117.01,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "amor",
+   "start": 117.09,
+   "end": 117.49,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "e",
+   "start": 117.73,
+   "end": 117.81,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "apertou",
+   "start": 117.89,
+   "end": 118.29,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "meu",
+   "start": 118.37,
+   "end": 118.49,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "joelho.",
+   "start": 118.53,
+   "end": 119.21,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Eu",
+   "start": 119.41,
+   "end": 119.49,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "assinaria",
+   "start": 119.57,
+   "end": 120.05,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "até",
+   "start": 120.17,
+   "end": 120.37,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "confissão.",
+   "start": 120.45,
+   "end": 121.33,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Sempre.",
+   "start": 121.57,
+   "end": 122.05,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "É",
+   "start": 122.37,
+   "end": 122.45,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "o",
+   "start": 122.477,
+   "end": 122.503,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "meu",
+   "start": 122.53,
+   "end": 122.69,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "charme.",
+   "start": 122.81,
+   "end": 123.37,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "O",
+   "start": 123.65,
+   "end": 123.73,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Caio",
+   "start": 123.81,
+   "end": 124.13,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "não",
+   "start": 124.29,
+   "end": 124.45,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "ri.",
+   "start": 124.53,
+   "end": 124.89,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Olha",
+   "start": 125.09,
+   "end": 125.33,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "para",
+   "start": 125.41,
+   "end": 125.49,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "a",
+   "start": 125.517,
+   "end": 125.543,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "caneta",
+   "start": 125.57,
+   "end": 126.05,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "e",
+   "start": 126.29,
+   "end": 126.37,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "repete",
+   "start": 126.49,
+   "end": 126.85,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "o",
+   "start": 126.89,
+   "end": 126.93,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "movimento",
+   "start": 127.01,
+   "end": 127.57,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "com",
+   "start": 127.65,
+   "end": 127.73,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "o",
+   "start": 127.77,
+   "end": 127.81,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "dedo",
+   "start": 127.89,
+   "end": 128.13,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "no",
+   "start": 128.21,
+   "end": 128.29,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "copo.",
+   "start": 128.45,
+   "end": 128.89,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Toc,",
+   "start": 129.09,
+   "end": 129.65,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "toc,",
+   "start": 129.81,
+   "end": 130.21,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "toc.",
+   "start": 130.41,
+   "end": 130.89,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Na",
+   "start": 131.17,
+   "end": 131.25,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "volta",
+   "start": 131.33,
+   "end": 131.49,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "para",
+   "start": 131.57,
+   "end": 131.73,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "casa,",
+   "start": 131.81,
+   "end": 132.37,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "ele",
+   "start": 132.49,
+   "end": 132.61,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "não",
+   "start": 132.77,
+   "end": 132.93,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "muda",
+   "start": 133.01,
+   "end": 133.25,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "de",
+   "start": 133.29,
+   "end": 133.33,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "assunto.",
+   "start": 133.45,
+   "end": 134.13,
+   "voz": "Will",
+   "bloco": 14
+  },
+  {
+   "text": "Essa",
+   "start": 134.27,
+   "end": 134.55,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "menina",
+   "start": 134.59,
+   "end": 134.91,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "é",
+   "start": 134.99,
+   "end": 135.07,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "doida,",
+   "start": 135.15,
+   "end": 135.79,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "bloqueia",
+   "start": 135.91,
+   "end": 136.35,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "ela.",
+   "start": 136.51,
+   "end": 136.91,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "E",
+   "start": 137.15,
+   "end": 137.23,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "desde",
+   "start": 137.39,
+   "end": 137.71,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "quando",
+   "start": 137.79,
+   "end": 138.03,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "você",
+   "start": 138.11,
+   "end": 138.27,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "tem",
+   "start": 138.35,
+   "end": 138.43,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "essa",
+   "start": 138.51,
+   "end": 138.59,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "mania?",
+   "start": 138.79,
+   "end": 139.31,
+   "voz": "Caio",
+   "bloco": 15
+  },
+  {
+   "text": "Desde",
+   "start": 139.45,
+   "end": 139.77,
+   "voz": "Will",
+   "bloco": 16
+  },
+  {
+   "text": "que",
+   "start": 139.85,
+   "end": 139.93,
+   "voz": "Will",
+   "bloco": 16
+  },
+  {
+   "text": "ela",
+   "start": 140.01,
+   "end": 140.09,
+   "voz": "Will",
+   "bloco": 16
+  },
+  {
+   "text": "apertou",
+   "start": 140.17,
+   "end": 140.49,
+   "voz": "Will",
+   "bloco": 16
+  },
+  {
+   "text": "meu",
+   "start": 140.53,
+   "end": 140.65,
+   "voz": "Will",
+   "bloco": 16
+  },
+  {
+   "text": "joelho.",
+   "start": 140.73,
+   "end": 141.45,
+   "voz": "Will",
+   "bloco": 16
+  },
+  {
+   "text": "Estou",
+   "start": 141.59,
+   "end": 141.83,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "falando",
+   "start": 141.91,
+   "end": 142.15,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "sério.",
+   "start": 142.23,
+   "end": 142.91,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "Ninguém",
+   "start": 143.11,
+   "end": 143.59,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "copia",
+   "start": 143.63,
+   "end": 143.99,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "assim",
+   "start": 144.11,
+   "end": 144.31,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "de",
+   "start": 144.35,
+   "end": 144.39,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "graça.",
+   "start": 144.47,
+   "end": 145.19,
+   "voz": "Caio",
+   "bloco": 17
+  },
+  {
+   "text": "Ciúme",
+   "start": 145.33,
+   "end": 145.89,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "não",
+   "start": 146.05,
+   "end": 146.21,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "combina",
+   "start": 146.29,
+   "end": 146.69,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "com",
+   "start": 146.77,
+   "end": 146.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "você.",
+   "start": 146.93,
+   "end": 147.65,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "Dia",
+   "start": 147.97,
+   "end": 148.13,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "três.",
+   "start": 148.29,
+   "end": 148.77,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "Lívia",
+   "start": 149.25,
+   "end": 149.65,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "esquece",
+   "start": 149.77,
+   "end": 150.13,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "a",
+   "start": 150.17,
+   "end": 150.21,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "bolsa",
+   "start": 150.29,
+   "end": 150.61,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "no",
+   "start": 150.69,
+   "end": 150.77,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "banco",
+   "start": 150.85,
+   "end": 151.01,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "da",
+   "start": 151.09,
+   "end": 151.17,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "praça,",
+   "start": 151.25,
+   "end": 151.77,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "e",
+   "start": 151.89,
+   "end": 151.97,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "o",
+   "start": 152.01,
+   "end": 152.05,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "caderno",
+   "start": 152.17,
+   "end": 152.61,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "dentro",
+   "start": 152.69,
+   "end": 153.01,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "dela",
+   "start": 153.09,
+   "end": 153.41,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "está",
+   "start": 153.57,
+   "end": 153.89,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "aberto.",
+   "start": 153.97,
+   "end": 154.57,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "Tem",
+   "start": 154.77,
+   "end": 154.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "o",
+   "start": 154.89,
+   "end": 154.93,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "meu",
+   "start": 154.97,
+   "end": 155.09,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "jeito",
+   "start": 155.17,
+   "end": 155.41,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "de",
+   "start": 155.45,
+   "end": 155.49,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "andar,",
+   "start": 155.57,
+   "end": 156.21,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "o",
+   "start": 156.29,
+   "end": 156.33,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "desenho",
+   "start": 156.37,
+   "end": 156.77,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "da",
+   "start": 156.81,
+   "end": 156.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "minha",
+   "start": 156.93,
+   "end": 157.05,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "jaqueta,",
+   "start": 157.09,
+   "end": 157.97,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "a",
+   "start": 158.05,
+   "end": 158.13,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "frase",
+   "start": 158.29,
+   "end": 158.61,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "que",
+   "start": 158.65,
+   "end": 158.69,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "eu",
+   "start": 158.77,
+   "end": 158.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "solto",
+   "start": 158.93,
+   "end": 159.25,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "quando",
+   "start": 159.29,
+   "end": 159.49,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "minto.",
+   "start": 159.53,
+   "end": 160.09,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "E",
+   "start": 160.29,
+   "end": 160.37,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "uma",
+   "start": 160.45,
+   "end": 160.53,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "página",
+   "start": 160.69,
+   "end": 161.09,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "com",
+   "start": 161.17,
+   "end": 161.25,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "a",
+   "start": 161.29,
+   "end": 161.33,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "minha",
+   "start": 161.41,
+   "end": 161.57,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "assinatura",
+   "start": 161.69,
+   "end": 162.21,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "repetida",
+   "start": 162.29,
+   "end": 162.77,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "sessenta",
+   "start": 162.85,
+   "end": 163.49,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "vezes,",
+   "start": 163.57,
+   "end": 164.21,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "cada",
+   "start": 164.37,
+   "end": 164.61,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "uma",
+   "start": 164.69,
+   "end": 164.93,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "mais",
+   "start": 165.09,
+   "end": 165.41,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "perfeita.",
+   "start": 165.53,
+   "end": 166.25,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "As",
+   "start": 166.45,
+   "end": 166.61,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "primeiras",
+   "start": 166.77,
+   "end": 167.17,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "parecem",
+   "start": 167.25,
+   "end": 167.65,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "letra",
+   "start": 167.73,
+   "end": 167.97,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "de",
+   "start": 168.05,
+   "end": 168.09,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "criança.",
+   "start": 168.13,
+   "end": 168.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "As",
+   "start": 169.01,
+   "end": 169.25,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "últimas",
+   "start": 169.29,
+   "end": 169.89,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "nem",
+   "start": 169.97,
+   "end": 170.21,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "eu",
+   "start": 170.29,
+   "end": 170.45,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "saberia",
+   "start": 170.49,
+   "end": 170.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "dizer",
+   "start": 170.89,
+   "end": 171.25,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "que",
+   "start": 171.29,
+   "end": 171.33,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "não",
+   "start": 171.41,
+   "end": 171.49,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "são",
+   "start": 171.57,
+   "end": 171.73,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "minhas.",
+   "start": 171.81,
+   "end": 172.37,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "No",
+   "start": 172.61,
+   "end": 172.69,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "rodapé,",
+   "start": 172.77,
+   "end": 173.37,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "sublinhado:",
+   "start": 173.49,
+   "end": 174.33,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "se",
+   "start": 174.53,
+   "end": 174.61,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "eu",
+   "start": 174.69,
+   "end": 174.77,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "consigo",
+   "start": 174.85,
+   "end": 175.25,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "em",
+   "start": 175.33,
+   "end": 175.49,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "cinco",
+   "start": 175.57,
+   "end": 175.81,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "dias,",
+   "start": 175.97,
+   "end": 176.53,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "imagina",
+   "start": 176.61,
+   "end": 177.09,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "quem",
+   "start": 177.17,
+   "end": 177.25,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "tem",
+   "start": 177.33,
+   "end": 177.57,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "três",
+   "start": 177.65,
+   "end": 177.89,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "anos.",
+   "start": 177.97,
+   "end": 178.53,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "Meu",
+   "start": 178.77,
+   "end": 179.01,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "cérebro",
+   "start": 179.09,
+   "end": 179.41,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "apaixonado",
+   "start": 179.53,
+   "end": 180.29,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "entendeu",
+   "start": 180.37,
+   "end": 180.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "cinco",
+   "start": 180.93,
+   "end": 181.17,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "dias",
+   "start": 181.33,
+   "end": 181.57,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "para",
+   "start": 181.65,
+   "end": 181.73,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "me",
+   "start": 181.81,
+   "end": 181.89,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "conquistar",
+   "start": 181.97,
+   "end": 182.53,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "e",
+   "start": 182.77,
+   "end": 183.01,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "três",
+   "start": 183.09,
+   "end": 183.41,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "anos",
+   "start": 183.49,
+   "end": 183.73,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "de",
+   "start": 183.77,
+   "end": 183.81,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "namoro.",
+   "start": 183.89,
+   "end": 184.53,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "Sim,",
+   "start": 184.77,
+   "end": 185.33,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "eu",
+   "start": 185.49,
+   "end": 185.65,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "sou",
+   "start": 185.73,
+   "end": 185.89,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "esse",
+   "start": 186.01,
+   "end": 186.13,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "tipo",
+   "start": 186.21,
+   "end": 186.45,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "de",
+   "start": 186.49,
+   "end": 186.53,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "idiota.",
+   "start": 186.69,
+   "end": 187.49,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "Isso",
+   "start": 187.57,
+   "end": 187.73,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "aqui",
+   "start": 187.81,
+   "end": 188.05,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "é",
+   "start": 188.13,
+   "end": 188.21,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "amor?",
+   "start": 188.33,
+   "end": 188.85,
+   "voz": "Will",
+   "bloco": 18
+  },
+  {
+   "text": "É",
+   "start": 188.99,
+   "end": 189.15,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "cuidado.",
+   "start": 189.23,
+   "end": 189.87,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "Você",
+   "start": 190.19,
+   "end": 190.43,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "conta",
+   "start": 190.51,
+   "end": 190.83,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "tudo",
+   "start": 190.91,
+   "end": 191.15,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "para",
+   "start": 191.23,
+   "end": 191.31,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "o",
+   "start": 191.35,
+   "end": 191.39,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "Caio?",
+   "start": 191.51,
+   "end": 192.11,
+   "voz": "Livia",
+   "bloco": 19
+  },
+  {
+   "text": "Tudo.",
+   "start": 192.25,
+   "end": 192.85,
+   "voz": "Will",
+   "bloco": 20
+  },
+  {
+   "text": "Ele",
+   "start": 193.05,
+   "end": 193.21,
+   "voz": "Will",
+   "bloco": 20
+  },
+  {
+   "text": "é",
+   "start": 193.25,
+   "end": 193.29,
+   "voz": "Will",
+   "bloco": 20
+  },
+  {
+   "text": "meu",
+   "start": 193.33,
+   "end": 193.45,
+   "voz": "Will",
+   "bloco": 20
+  },
+  {
+   "text": "irmão.",
+   "start": 193.57,
+   "end": 194.17,
+   "voz": "Will",
+   "bloco": 20
+  },
+  {
+   "text": "Então",
+   "start": 194.31,
+   "end": 194.63,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "hoje",
+   "start": 194.71,
+   "end": 195.11,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "eu",
+   "start": 195.27,
+   "end": 195.35,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "não",
+   "start": 195.43,
+   "end": 195.51,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "posso",
+   "start": 195.59,
+   "end": 195.79,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "te",
+   "start": 195.83,
+   "end": 195.91,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "contar",
+   "start": 195.99,
+   "end": 196.31,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "nada.",
+   "start": 196.47,
+   "end": 197.19,
+   "voz": "Livia",
+   "bloco": 21
+  },
+  {
+   "text": "Ela",
+   "start": 197.33,
+   "end": 197.49,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "fecha",
+   "start": 197.65,
+   "end": 197.89,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "o",
+   "start": 197.93,
+   "end": 197.97,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "caderno",
+   "start": 198.09,
+   "end": 198.45,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "devagar",
+   "start": 198.57,
+   "end": 199.09,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "e",
+   "start": 199.33,
+   "end": 199.41,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "vai",
+   "start": 199.49,
+   "end": 199.57,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "embora",
+   "start": 199.69,
+   "end": 200.05,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "sem",
+   "start": 200.21,
+   "end": 200.37,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "olhar",
+   "start": 200.45,
+   "end": 200.69,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "para",
+   "start": 200.77,
+   "end": 200.85,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "trás.",
+   "start": 200.93,
+   "end": 201.61,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "Fico",
+   "start": 201.89,
+   "end": 202.13,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "sozinho",
+   "start": 202.21,
+   "end": 202.61,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "no",
+   "start": 202.69,
+   "end": 202.77,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "banco,",
+   "start": 202.85,
+   "end": 203.41,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "com",
+   "start": 203.45,
+   "end": 203.49,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "a",
+   "start": 203.53,
+   "end": 203.57,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "sensação",
+   "start": 203.65,
+   "end": 204.13,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "de",
+   "start": 204.21,
+   "end": 204.29,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "que",
+   "start": 204.33,
+   "end": 204.37,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "acabei",
+   "start": 204.45,
+   "end": 204.93,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "de",
+   "start": 205.01,
+   "end": 205.09,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "errar",
+   "start": 205.25,
+   "end": 205.41,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "uma",
+   "start": 205.49,
+   "end": 205.57,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "prova.",
+   "start": 205.65,
+   "end": 206.05,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "À",
+   "start": 206.69,
+   "end": 206.77,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "noite,",
+   "start": 206.85,
+   "end": 207.41,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "mostro",
+   "start": 207.57,
+   "end": 207.81,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "ao",
+   "start": 207.85,
+   "end": 207.89,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "Caio",
+   "start": 207.97,
+   "end": 208.29,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "uma",
+   "start": 208.37,
+   "end": 208.45,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "foto",
+   "start": 208.61,
+   "end": 208.85,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "da",
+   "start": 208.89,
+   "end": 208.93,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "página.",
+   "start": 209.09,
+   "end": 209.69,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "O",
+   "start": 209.89,
+   "end": 209.97,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "Caio",
+   "start": 210.05,
+   "end": 210.37,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "amplia",
+   "start": 210.49,
+   "end": 210.85,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "a",
+   "start": 210.89,
+   "end": 210.93,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "assinatura,",
+   "start": 211.01,
+   "end": 211.89,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "demora",
+   "start": 211.97,
+   "end": 212.29,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "demais",
+   "start": 212.37,
+   "end": 212.93,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "olhando",
+   "start": 213.01,
+   "end": 213.41,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "e",
+   "start": 213.73,
+   "end": 213.81,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "apaga",
+   "start": 213.93,
+   "end": 214.29,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "a",
+   "start": 214.33,
+   "end": 214.37,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "foto",
+   "start": 214.45,
+   "end": 214.69,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "do",
+   "start": 214.77,
+   "end": 214.81,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "meu",
+   "start": 214.85,
+   "end": 214.93,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "celular.",
+   "start": 215.01,
+   "end": 215.65,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "Depois",
+   "start": 215.89,
+   "end": 216.37,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "devolve",
+   "start": 216.45,
+   "end": 216.93,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "o",
+   "start": 216.97,
+   "end": 217.01,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "aparelho",
+   "start": 217.09,
+   "end": 217.57,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "como",
+   "start": 217.65,
+   "end": 217.73,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "se",
+   "start": 217.81,
+   "end": 217.97,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "nada",
+   "start": 218.13,
+   "end": 218.37,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "tivesse",
+   "start": 218.45,
+   "end": 218.77,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "acontecido.",
+   "start": 218.85,
+   "end": 219.73,
+   "voz": "Will",
+   "bloco": 22
+  },
+  {
+   "text": "É",
+   "start": 219.87,
+   "end": 220.03,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "para",
+   "start": 220.11,
+   "end": 220.19,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "o",
+   "start": 220.243,
+   "end": 220.297,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "seu",
+   "start": 220.35,
+   "end": 220.51,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "bem.",
+   "start": 220.59,
+   "end": 221.19,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "Essa",
+   "start": 221.39,
+   "end": 221.59,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "garota",
+   "start": 221.63,
+   "end": 222.03,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "quer",
+   "start": 222.11,
+   "end": 222.27,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "alguma",
+   "start": 222.35,
+   "end": 222.67,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "coisa",
+   "start": 222.75,
+   "end": 222.99,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "sua.",
+   "start": 223.15,
+   "end": 223.79,
+   "voz": "Caio",
+   "bloco": 23
+  },
+  {
+   "text": "Tomara.",
+   "start": 223.93,
+   "end": 224.49,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Ele",
+   "start": 224.57,
+   "end": 225.13,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "sabe",
+   "start": 225.29,
+   "end": 225.53,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "a",
+   "start": 225.57,
+   "end": 225.61,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "minha",
+   "start": 225.65,
+   "end": 225.77,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "senha.",
+   "start": 225.85,
+   "end": 226.37,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Sabe",
+   "start": 226.57,
+   "end": 226.81,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "onde",
+   "start": 226.89,
+   "end": 226.97,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "eu",
+   "start": 227.01,
+   "end": 227.05,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "guardo",
+   "start": 227.09,
+   "end": 227.37,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "os",
+   "start": 227.41,
+   "end": 227.45,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "documentos",
+   "start": 227.77,
+   "end": 228.25,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "e",
+   "start": 228.29,
+   "end": 228.33,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "o",
+   "start": 228.37,
+   "end": 228.41,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "contrato",
+   "start": 228.49,
+   "end": 228.89,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "da",
+   "start": 228.93,
+   "end": 228.97,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "casa.",
+   "start": 229.13,
+   "end": 229.73,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Isso",
+   "start": 230.01,
+   "end": 230.25,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "nunca",
+   "start": 230.41,
+   "end": 230.57,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "me",
+   "start": 230.65,
+   "end": 230.69,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "incomodou.",
+   "start": 230.73,
+   "end": 231.29,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Irmão",
+   "start": 231.61,
+   "end": 232.01,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "é",
+   "start": 232.09,
+   "end": 232.17,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "para",
+   "start": 232.21,
+   "end": 232.25,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "essas",
+   "start": 232.33,
+   "end": 232.57,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "coisas.",
+   "start": 232.65,
+   "end": 233.25,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Pelo",
+   "start": 233.45,
+   "end": 233.69,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "menos",
+   "start": 233.77,
+   "end": 234.25,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "era",
+   "start": 234.41,
+   "end": 234.57,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "o",
+   "start": 234.61,
+   "end": 234.65,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "que",
+   "start": 234.677,
+   "end": 234.703,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "eu",
+   "start": 234.73,
+   "end": 234.81,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "achava.",
+   "start": 234.89,
+   "end": 235.77,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Dia",
+   "start": 236.25,
+   "end": 236.41,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "dois.",
+   "start": 236.57,
+   "end": 237.33,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Na",
+   "start": 237.61,
+   "end": 237.69,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "segunda,",
+   "start": 237.77,
+   "end": 238.49,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Lívia",
+   "start": 238.57,
+   "end": 238.89,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "tinha",
+   "start": 238.97,
+   "end": 239.21,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "tranças",
+   "start": 239.29,
+   "end": 239.69,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "até",
+   "start": 239.77,
+   "end": 240.09,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "a",
+   "start": 240.13,
+   "end": 240.17,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "cintura.",
+   "start": 240.25,
+   "end": 241.13,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Na",
+   "start": 241.21,
+   "end": 241.29,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "terça,",
+   "start": 241.37,
+   "end": 241.93,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "aparece",
+   "start": 242.01,
+   "end": 242.49,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "com",
+   "start": 242.53,
+   "end": 242.57,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "o",
+   "start": 242.65,
+   "end": 242.69,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "meu",
+   "start": 242.73,
+   "end": 242.89,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "corte,",
+   "start": 242.97,
+   "end": 243.53,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "o",
+   "start": 243.61,
+   "end": 243.69,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "meu",
+   "start": 243.73,
+   "end": 243.85,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "café",
+   "start": 243.93,
+   "end": 244.49,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "e",
+   "start": 244.57,
+   "end": 244.61,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "um",
+   "start": 244.65,
+   "end": 244.73,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "relógio",
+   "start": 244.85,
+   "end": 245.37,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "igual",
+   "start": 245.53,
+   "end": 245.85,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "ao",
+   "start": 245.93,
+   "end": 246.01,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "que",
+   "start": 246.09,
+   "end": 246.17,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "foi",
+   "start": 246.25,
+   "end": 246.37,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "do",
+   "start": 246.41,
+   "end": 246.49,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "meu",
+   "start": 246.53,
+   "end": 246.65,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "pai.",
+   "start": 246.73,
+   "end": 247.29,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Ela",
+   "start": 247.33,
+   "end": 247.61,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "senta",
+   "start": 247.69,
+   "end": 247.93,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "na",
+   "start": 248.01,
+   "end": 248.05,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "minha",
+   "start": 248.09,
+   "end": 248.33,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "frente",
+   "start": 248.517,
+   "end": 248.89,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "e",
+   "start": 249.01,
+   "end": 249.13,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "vira",
+   "start": 249.183,
+   "end": 249.29,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "meu",
+   "start": 249.37,
+   "end": 249.53,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "espelho.",
+   "start": 249.65,
+   "end": 250.33,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Eu",
+   "start": 250.45,
+   "end": 250.57,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "cruzo",
+   "start": 250.65,
+   "end": 250.89,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "os",
+   "start": 250.97,
+   "end": 251.05,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "braços,",
+   "start": 251.17,
+   "end": 251.93,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "ela",
+   "start": 252.01,
+   "end": 252.25,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "cruza.",
+   "start": 252.29,
+   "end": 252.97,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Eu",
+   "start": 253.09,
+   "end": 253.21,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "mordo",
+   "start": 253.25,
+   "end": 253.53,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "a",
+   "start": 253.61,
+   "end": 253.69,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "tampa",
+   "start": 253.77,
+   "end": 253.93,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "da",
+   "start": 253.97,
+   "end": 254.01,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "caneta,",
+   "start": 254.09,
+   "end": 254.81,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "ela",
+   "start": 254.89,
+   "end": 255.13,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "morde.",
+   "start": 255.17,
+   "end": 255.93,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Hoje",
+   "start": 256.01,
+   "end": 256.33,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "o",
+   "start": 256.41,
+   "end": 256.49,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "dia",
+   "start": 256.61,
+   "end": 256.73,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "vai",
+   "start": 256.81,
+   "end": 256.97,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "ser",
+   "start": 257.05,
+   "end": 257.21,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "puxado.",
+   "start": 257.29,
+   "end": 258.17,
+   "voz": "Will",
+   "bloco": 24
+  },
+  {
+   "text": "Puxado.",
+   "start": 258.31,
+   "end": 259.19,
+   "voz": "Livia",
+   "bloco": 25
+  },
+  {
+   "text": "Daqueles",
+   "start": 259.51,
+   "end": 259.91,
+   "voz": "Livia",
+   "bloco": 25
+  },
+  {
+   "text": "de",
+   "start": 259.95,
+   "end": 259.99,
+   "voz": "Livia",
+   "bloco": 25
+  },
+  {
+   "text": "pedir",
+   "start": 260.07,
+   "end": 260.31,
+   "voz": "Livia",
+   "bloco": 25
+  },
+  {
+   "text": "pizza.",
+   "start": 260.39,
+   "end": 261.19,
+   "voz": "Livia",
+   "bloco": 25
+  },
+  {
+   "text": "Você",
+   "start": 261.33,
+   "end": 261.65,
+   "voz": "Will",
+   "bloco": 26
+  },
+  {
+   "text": "está",
+   "start": 261.73,
+   "end": 262.05,
+   "voz": "Will",
+   "bloco": 26
+  },
+  {
+   "text": "lendo",
+   "start": 262.13,
+   "end": 262.45,
+   "voz": "Will",
+   "bloco": 26
+  },
+  {
+   "text": "a",
+   "start": 262.49,
+   "end": 262.53,
+   "voz": "Will",
+   "bloco": 26
+  },
+  {
+   "text": "minha",
+   "start": 262.57,
+   "end": 262.69,
+   "voz": "Will",
+   "bloco": 26
+  },
+  {
+   "text": "mente?",
+   "start": 262.77,
+   "end": 263.41,
+   "voz": "Will",
+   "bloco": 26
+  },
+  {
+   "text": "Só",
+   "start": 263.63,
+   "end": 263.79,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "a",
+   "start": 263.87,
+   "end": 263.95,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "sua",
+   "start": 264.03,
+   "end": 264.19,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "letra.",
+   "start": 264.27,
+   "end": 264.91,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "Assina",
+   "start": 264.99,
+   "end": 265.15,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "aqui",
+   "start": 265.23,
+   "end": 265.39,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "no",
+   "start": 265.43,
+   "end": 265.47,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "guardanapo.",
+   "start": 265.55,
+   "end": 266.35,
+   "voz": "Livia",
+   "bloco": 27
+  },
+  {
+   "text": "Eu",
+   "start": 266.49,
+   "end": 266.61,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "assino,",
+   "start": 266.65,
+   "end": 267.21,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "todo",
+   "start": 267.45,
+   "end": 267.73,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "metido.",
+   "start": 267.77,
+   "end": 268.41,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "Ela",
+   "start": 268.89,
+   "end": 269.13,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "pede",
+   "start": 269.21,
+   "end": 269.37,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "de",
+   "start": 269.45,
+   "end": 269.53,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "novo,",
+   "start": 269.61,
+   "end": 270.25,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "e",
+   "start": 270.29,
+   "end": 270.33,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "de",
+   "start": 270.41,
+   "end": 270.49,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "novo,",
+   "start": 270.57,
+   "end": 271.29,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "depois",
+   "start": 271.37,
+   "end": 271.77,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "guarda",
+   "start": 271.93,
+   "end": 272.197,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "o",
+   "start": 272.223,
+   "end": 272.25,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "guardanapo",
+   "start": 272.37,
+   "end": 272.81,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "no",
+   "start": 272.89,
+   "end": 272.97,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "bolso",
+   "start": 273.05,
+   "end": 273.37,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "como",
+   "start": 273.45,
+   "end": 273.53,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "se",
+   "start": 273.61,
+   "end": 273.77,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "fosse",
+   "start": 273.85,
+   "end": 274.01,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "uma",
+   "start": 274.13,
+   "end": 274.25,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "prova.",
+   "start": 274.33,
+   "end": 275.13,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "Na",
+   "start": 275.21,
+   "end": 275.29,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "saída,",
+   "start": 275.37,
+   "end": 276.01,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "ainda",
+   "start": 276.09,
+   "end": 276.25,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "imita",
+   "start": 276.45,
+   "end": 276.677,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "o",
+   "start": 276.703,
+   "end": 276.73,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "meu",
+   "start": 276.77,
+   "end": 276.89,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "andar,",
+   "start": 277.01,
+   "end": 277.45,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "puxando",
+   "start": 277.49,
+   "end": 278.01,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "o",
+   "start": 278.037,
+   "end": 278.063,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "pé",
+   "start": 278.09,
+   "end": 278.17,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "direito.",
+   "start": 278.25,
+   "end": 279.05,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "Eu",
+   "start": 279.17,
+   "end": 279.29,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "nem",
+   "start": 279.37,
+   "end": 279.53,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "sabia",
+   "start": 279.637,
+   "end": 279.93,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "que",
+   "start": 280.01,
+   "end": 280.17,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "puxava",
+   "start": 280.25,
+   "end": 280.57,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "o",
+   "start": 280.61,
+   "end": 280.65,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "pé",
+   "start": 280.73,
+   "end": 280.81,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "direito.",
+   "start": 280.89,
+   "end": 281.69,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "Em",
+   "start": 281.77,
+   "end": 281.85,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "casa,",
+   "start": 281.93,
+   "end": 282.41,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "conto",
+   "start": 282.61,
+   "end": 282.81,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "tudo",
+   "start": 282.89,
+   "end": 283.05,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "ao",
+   "start": 283.13,
+   "end": 283.21,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "Caio,",
+   "start": 283.29,
+   "end": 283.69,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "como",
+   "start": 283.81,
+   "end": 283.93,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "sempre,",
+   "start": 284.01,
+   "end": 284.57,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "e",
+   "start": 284.61,
+   "end": 284.65,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "ele",
+   "start": 284.77,
+   "end": 284.89,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "dá",
+   "start": 284.93,
+   "end": 285.01,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "risada.",
+   "start": 285.05,
+   "end": 285.77,
+   "voz": "Will",
+   "bloco": 28
+  },
+  {
+   "text": "Tá",
+   "start": 285.91,
+   "end": 286.03,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "na",
+   "start": 286.07,
+   "end": 286.15,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "sua,",
+   "start": 286.23,
+   "end": 286.55,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "irmão,",
+   "start": 286.63,
+   "end": 287.03,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "para",
+   "start": 287.11,
+   "end": 287.27,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "de",
+   "start": 287.31,
+   "end": 287.35,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "fazer",
+   "start": 287.43,
+   "end": 287.59,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "pergunta.",
+   "start": 287.67,
+   "end": 288.39,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "E",
+   "start": 288.63,
+   "end": 288.87,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "me",
+   "start": 289.11,
+   "end": 289.19,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "empresta",
+   "start": 289.31,
+   "end": 289.59,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "a",
+   "start": 289.63,
+   "end": 289.67,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "jaqueta",
+   "start": 289.75,
+   "end": 290.15,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "na",
+   "start": 290.19,
+   "end": 290.23,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "sexta?",
+   "start": 290.31,
+   "end": 291.03,
+   "voz": "Caio",
+   "bloco": 29
+  },
+  {
+   "text": "Leva.",
+   "start": 291.17,
+   "end": 292.05,
+   "voz": "Will",
+   "bloco": 30
+  },
+  {
+   "text": "Valeu.",
+   "start": 292.19,
+   "end": 292.87,
+   "voz": "Caio",
+   "bloco": 31
+  },
+  {
+   "text": "Vou",
+   "start": 293.07,
+   "end": 293.23,
+   "voz": "Caio",
+   "bloco": 31
+  },
+  {
+   "text": "ficar",
+   "start": 293.31,
+   "end": 293.47,
+   "voz": "Caio",
+   "bloco": 31
+  },
+  {
+   "text": "a",
+   "start": 293.55,
+   "end": 293.63,
+   "voz": "Caio",
+   "bloco": 31
+  },
+  {
+   "text": "sua",
+   "start": 293.71,
+   "end": 293.95,
+   "voz": "Caio",
+   "bloco": 31
+  },
+  {
+   "text": "cara.",
+   "start": 294.03,
+   "end": 294.67,
+   "voz": "Caio",
+   "bloco": 31
+  },
+  {
+   "text": "Dia",
+   "start": 295.14,
+   "end": 295.407,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "um.",
+   "start": 295.46,
+   "end": 295.78,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "Eu",
+   "start": 295.86,
+   "end": 296.34,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "estou",
+   "start": 296.42,
+   "end": 296.66,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "na",
+   "start": 296.74,
+   "end": 296.82,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "padaria,",
+   "start": 296.9,
+   "end": 297.62,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "fingindo",
+   "start": 297.7,
+   "end": 298.18,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "que",
+   "start": 298.26,
+   "end": 298.34,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "não",
+   "start": 298.42,
+   "end": 298.58,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "reparo",
+   "start": 298.7,
+   "end": 299.06,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "nela",
+   "start": 299.22,
+   "end": 299.407,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "há",
+   "start": 299.433,
+   "end": 299.62,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "quatro",
+   "start": 299.66,
+   "end": 299.94,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "meses.",
+   "start": 300.02,
+   "end": 300.74,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "Dessa",
+   "start": 300.98,
+   "end": 301.22,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "vez,",
+   "start": 301.3,
+   "end": 301.86,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "Lívia",
+   "start": 301.94,
+   "end": 302.34,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "vem",
+   "start": 302.38,
+   "end": 302.5,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "até",
+   "start": 302.58,
+   "end": 302.74,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "mim,",
+   "start": 302.82,
+   "end": 303.38,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "pálida,",
+   "start": 303.42,
+   "end": 304.18,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "sem",
+   "start": 304.3,
+   "end": 304.42,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "nem",
+   "start": 304.5,
+   "end": 304.66,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "dar",
+   "start": 304.74,
+   "end": 304.82,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "bom",
+   "start": 304.9,
+   "end": 305.06,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "dia.",
+   "start": 305.14,
+   "end": 305.66,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "Bom",
+   "start": 305.94,
+   "end": 306.02,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "dia",
+   "start": 306.18,
+   "end": 306.34,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "para",
+   "start": 306.42,
+   "end": 306.5,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "você",
+   "start": 306.54,
+   "end": 306.74,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "também.",
+   "start": 306.82,
+   "end": 307.46,
+   "voz": "Will",
+   "bloco": 32
+  },
+  {
+   "text": "Onde",
+   "start": 307.6,
+   "end": 307.84,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "você",
+   "start": 307.92,
+   "end": 308.08,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "estava",
+   "start": 308.16,
+   "end": 308.48,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "ontem,",
+   "start": 308.64,
+   "end": 309.12,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "às",
+   "start": 309.2,
+   "end": 309.32,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "três",
+   "start": 309.36,
+   "end": 309.52,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "da",
+   "start": 309.6,
+   "end": 309.68,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "tarde?",
+   "start": 309.76,
+   "end": 310.4,
+   "voz": "Livia",
+   "bloco": 33
+  },
+  {
+   "text": "No",
+   "start": 310.54,
+   "end": 310.7,
+   "voz": "Will",
+   "bloco": 34
+  },
+  {
+   "text": "trabalho.",
+   "start": 310.78,
+   "end": 311.58,
+   "voz": "Will",
+   "bloco": 34
+  },
+  {
+   "text": "Nem",
+   "start": 311.82,
+   "end": 312.06,
+   "voz": "Will",
+   "bloco": 34
+  },
+  {
+   "text": "saí",
+   "start": 312.14,
+   "end": 312.46,
+   "voz": "Will",
+   "bloco": 34
+  },
+  {
+   "text": "para",
+   "start": 312.54,
+   "end": 312.62,
+   "voz": "Will",
+   "bloco": 34
+  },
+  {
+   "text": "almoçar.",
+   "start": 312.7,
+   "end": 313.58,
+   "voz": "Will",
+   "bloco": 34
+  },
+  {
+   "text": "Você",
+   "start": 313.72,
+   "end": 313.96,
+   "voz": "Livia",
+   "bloco": 35
+  },
+  {
+   "text": "empresta",
+   "start": 314.12,
+   "end": 314.44,
+   "voz": "Livia",
+   "bloco": 35
+  },
+  {
+   "text": "essa",
+   "start": 314.52,
+   "end": 314.6,
+   "voz": "Livia",
+   "bloco": 35
+  },
+  {
+   "text": "jaqueta",
+   "start": 314.68,
+   "end": 315.08,
+   "voz": "Livia",
+   "bloco": 35
+  },
+  {
+   "text": "para",
+   "start": 315.16,
+   "end": 315.24,
+   "voz": "Livia",
+   "bloco": 35
+  },
+  {
+   "text": "alguém?",
+   "start": 315.32,
+   "end": 315.96,
+   "voz": "Livia",
+   "bloco": 35
+  },
+  {
+   "text": "Só",
+   "start": 316.1,
+   "end": 316.42,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "para",
+   "start": 316.5,
+   "end": 316.58,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "o",
+   "start": 316.62,
+   "end": 316.66,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Caio.",
+   "start": 316.78,
+   "end": 317.26,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Por",
+   "start": 317.46,
+   "end": 317.62,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "quê,",
+   "start": 317.66,
+   "end": 317.98,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "quer",
+   "start": 318.1,
+   "end": 318.26,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "entrar",
+   "start": 318.34,
+   "end": 318.5,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "na",
+   "start": 318.58,
+   "end": 318.66,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "fila?",
+   "start": 318.82,
+   "end": 319.22,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Eu",
+   "start": 319.46,
+   "end": 319.62,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "coço",
+   "start": 319.7,
+   "end": 320.02,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 320.047,
+   "end": 320.073,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "orelha.",
+   "start": 320.1,
+   "end": 320.7,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Ela",
+   "start": 320.9,
+   "end": 321.06,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "fica",
+   "start": 321.14,
+   "end": 321.3,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "olhando,",
+   "start": 321.38,
+   "end": 322.1,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "levanta",
+   "start": 322.18,
+   "end": 322.58,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 322.62,
+   "end": 322.66,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "mão",
+   "start": 322.7,
+   "end": 322.82,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "devagar",
+   "start": 322.9,
+   "end": 323.7,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "e",
+   "start": 323.94,
+   "end": 324.1,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "coça",
+   "start": 324.22,
+   "end": 324.42,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 324.5,
+   "end": 324.58,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "dela.",
+   "start": 324.687,
+   "end": 325.1,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Achei",
+   "start": 325.3,
+   "end": 325.66,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 325.7,
+   "end": 325.78,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "coisa",
+   "start": 325.82,
+   "end": 326.1,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "mais",
+   "start": 326.26,
+   "end": 326.66,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "fofa",
+   "start": 326.82,
+   "end": 327.14,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "do",
+   "start": 327.22,
+   "end": 327.3,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "mundo.",
+   "start": 327.38,
+   "end": 327.78,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Passei",
+   "start": 328.1,
+   "end": 328.42,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "o",
+   "start": 328.5,
+   "end": 328.58,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "resto",
+   "start": 328.74,
+   "end": 328.98,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "do",
+   "start": 329.06,
+   "end": 329.14,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "dia",
+   "start": 329.26,
+   "end": 329.38,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "sorrindo,",
+   "start": 329.46,
+   "end": 330.26,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "certo",
+   "start": 330.42,
+   "end": 330.82,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "de",
+   "start": 330.86,
+   "end": 330.9,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "que",
+   "start": 330.98,
+   "end": 331.06,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "começava",
+   "start": 331.18,
+   "end": 331.62,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 331.7,
+   "end": 331.78,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "melhor",
+   "start": 331.9,
+   "end": 332.34,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "semana",
+   "start": 332.46,
+   "end": 332.9,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "da",
+   "start": 332.98,
+   "end": 333.06,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "minha",
+   "start": 333.14,
+   "end": 333.38,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "vida.",
+   "start": 333.54,
+   "end": 333.9,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Agora",
+   "start": 334.1,
+   "end": 334.58,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "volta",
+   "start": 334.66,
+   "end": 334.98,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "para",
+   "start": 335.02,
+   "end": 335.06,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "o",
+   "start": 335.1,
+   "end": 335.14,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "cartório.",
+   "start": 335.26,
+   "end": 335.86,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Eu",
+   "start": 336.1,
+   "end": 336.26,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "subo",
+   "start": 336.34,
+   "end": 336.527,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 336.553,
+   "end": 336.58,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "escada",
+   "start": 336.7,
+   "end": 337.06,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "com",
+   "start": 337.14,
+   "end": 337.22,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "as",
+   "start": 337.3,
+   "end": 337.38,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "pernas",
+   "start": 337.46,
+   "end": 337.78,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "moles",
+   "start": 337.86,
+   "end": 338.5,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "e",
+   "start": 338.58,
+   "end": 338.66,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "abro",
+   "start": 338.74,
+   "end": 338.9,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 338.98,
+   "end": 339.06,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "segunda",
+   "start": 339.14,
+   "end": 339.46,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "porta.",
+   "start": 339.62,
+   "end": 340.14,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Um",
+   "start": 340.34,
+   "end": 340.5,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "homem",
+   "start": 340.62,
+   "end": 340.82,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "está",
+   "start": 340.94,
+   "end": 341.1,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "de",
+   "start": 341.14,
+   "end": 341.3,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "costas,",
+   "start": 341.5,
+   "end": 342.06,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "de",
+   "start": 342.1,
+   "end": 342.18,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "boné,",
+   "start": 342.34,
+   "end": 342.86,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "com",
+   "start": 342.9,
+   "end": 342.98,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "a",
+   "start": 343.06,
+   "end": 343.14,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "minha",
+   "start": 343.22,
+   "end": 343.38,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "jaqueta.",
+   "start": 343.46,
+   "end": 344.34,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Ao",
+   "start": 344.42,
+   "end": 344.5,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "lado,",
+   "start": 344.58,
+   "end": 345.193,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "um",
+   "start": 345.247,
+   "end": 345.3,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "comprador",
+   "start": 345.38,
+   "end": 345.86,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "segura",
+   "start": 345.94,
+   "end": 346.26,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "uma",
+   "start": 346.38,
+   "end": 346.5,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "pasta.",
+   "start": 346.74,
+   "end": 347.273,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "O",
+   "start": 347.327,
+   "end": 347.38,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "meu",
+   "start": 347.42,
+   "end": 347.54,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "perfume",
+   "start": 347.62,
+   "end": 348.1,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "está",
+   "start": 348.22,
+   "end": 348.38,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "no",
+   "start": 348.42,
+   "end": 348.5,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "ar,",
+   "start": 348.58,
+   "end": 349.1,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "mas",
+   "start": 349.14,
+   "end": 349.62,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "não",
+   "start": 349.66,
+   "end": 349.86,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "vem",
+   "start": 349.913,
+   "end": 350.02,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "de",
+   "start": 350.1,
+   "end": 350.18,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "mim.",
+   "start": 350.233,
+   "end": 350.74,
+   "voz": "Will",
+   "bloco": 36
+  },
+  {
+   "text": "Pode",
+   "start": 350.88,
+   "end": 351.04,
+   "voz": "Comp",
+   "bloco": 37
+  },
+  {
+   "text": "assinar,",
+   "start": 351.12,
+   "end": 351.64,
+   "voz": "Comp",
+   "bloco": 37
+  },
+  {
+   "text": "seu",
+   "start": 351.68,
+   "end": 351.84,
+   "voz": "Comp",
+   "bloco": 37
+  },
+  {
+   "text": "Davi.",
+   "start": 351.973,
+   "end": 352.56,
+   "voz": "Comp",
+   "bloco": 37
+  },
+  {
+   "text": "O",
+   "start": 352.7,
+   "end": 352.78,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "homem",
+   "start": 352.86,
+   "end": 353.18,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "pega",
+   "start": 353.26,
+   "end": 353.5,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "a",
+   "start": 353.54,
+   "end": 353.58,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "caneta.",
+   "start": 353.66,
+   "end": 354.3,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "E",
+   "start": 354.46,
+   "end": 354.54,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "bate",
+   "start": 354.62,
+   "end": 354.94,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "três",
+   "start": 355.1,
+   "end": 355.42,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "vezes",
+   "start": 355.5,
+   "end": 355.82,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "na",
+   "start": 355.9,
+   "end": 355.98,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "mesa.",
+   "start": 356.06,
+   "end": 356.58,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "Toc,",
+   "start": 356.78,
+   "end": 357.18,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "toc,",
+   "start": 357.3,
+   "end": 357.58,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "toc.",
+   "start": 357.74,
+   "end": 357.98,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "Quando",
+   "start": 358.46,
+   "end": 358.62,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "ele",
+   "start": 358.7,
+   "end": 358.78,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "vira",
+   "start": 358.94,
+   "end": 359.1,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "o",
+   "start": 359.14,
+   "end": 359.18,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "rosto,",
+   "start": 359.26,
+   "end": 359.9,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "é",
+   "start": 359.98,
+   "end": 360.06,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "o",
+   "start": 360.1,
+   "end": 360.14,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "Caio.",
+   "start": 360.3,
+   "end": 360.9,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "O",
+   "start": 361.1,
+   "end": 361.18,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "meu",
+   "start": 361.22,
+   "end": 361.34,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "melhor",
+   "start": 361.42,
+   "end": 361.82,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "amigo,",
+   "start": 361.9,
+   "end": 362.54,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "vestido",
+   "start": 362.7,
+   "end": 363.02,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "de",
+   "start": 363.1,
+   "end": 363.18,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "mim,",
+   "start": 363.26,
+   "end": 363.74,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "vendendo",
+   "start": 363.78,
+   "end": 364.3,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "a",
+   "start": 364.34,
+   "end": 364.38,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "casa",
+   "start": 364.54,
+   "end": 364.78,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "da",
+   "start": 364.86,
+   "end": 364.94,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "minha",
+   "start": 365.02,
+   "end": 365.18,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "mãe.",
+   "start": 365.26,
+   "end": 365.82,
+   "voz": "Will",
+   "bloco": 38
+  },
+  {
+   "text": "Irmão,",
+   "start": 365.96,
+   "end": 366.68,
+   "voz": "Caio",
+   "bloco": 39
+  },
+  {
+   "text": "calma.",
+   "start": 366.84,
+   "end": 367.36,
+   "voz": "Caio",
+   "bloco": 39
+  },
+  {
+   "text": "Não",
+   "start": 367.56,
+   "end": 367.72,
+   "voz": "Caio",
+   "bloco": 39
+  },
+  {
+   "text": "é",
+   "start": 367.8,
+   "end": 367.84,
+   "voz": "Caio",
+   "bloco": 39
+  },
+  {
+   "text": "o",
+   "start": 367.88,
+   "end": 367.92,
+   "voz": "Caio",
+   "bloco": 39
+  },
+  {
+   "text": "que",
+   "start": 367.96,
+   "end": 368.04,
+   "voz": "Caio",
+   "bloco": 39
+  },
+  {
+   "text": "parece.",
+   "start": 368.2,
+   "end": 368.92,
+   "voz": "Caio",
+   "bloco": 39
+  },
+  {
+   "text": "Você",
+   "start": 369.06,
+   "end": 369.38,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "está",
+   "start": 369.5,
+   "end": 369.66,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "com",
+   "start": 369.7,
+   "end": 369.78,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "a",
+   "start": 369.86,
+   "end": 369.94,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "minha",
+   "start": 369.98,
+   "end": 370.1,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "identidade",
+   "start": 370.26,
+   "end": 370.98,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "e",
+   "start": 371.06,
+   "end": 371.14,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "o",
+   "start": 371.18,
+   "end": 371.22,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "meu",
+   "start": 371.26,
+   "end": 371.38,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "nome.",
+   "start": 371.46,
+   "end": 372.06,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "Parece",
+   "start": 372.26,
+   "end": 372.66,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "o",
+   "start": 372.74,
+   "end": 372.82,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "quê?",
+   "start": 372.9,
+   "end": 373.38,
+   "voz": "Will",
+   "bloco": 40
+  },
+  {
+   "text": "Você",
+   "start": 373.52,
+   "end": 373.92,
+   "voz": "Caio",
+   "bloco": 41
+  },
+  {
+   "text": "nunca",
+   "start": 374.0,
+   "end": 374.4,
+   "voz": "Caio",
+   "bloco": 41
+  },
+  {
+   "text": "ia",
+   "start": 374.48,
+   "end": 374.56,
+   "voz": "Caio",
+   "bloco": 41
+  },
+  {
+   "text": "usar",
+   "start": 374.64,
+   "end": 374.88,
+   "voz": "Caio",
+   "bloco": 41
+  },
+  {
+   "text": "aquela",
+   "start": 374.96,
+   "end": 375.12,
+   "voz": "Caio",
+   "bloco": 41
+  },
+  {
+   "text": "casa.",
+   "start": 375.2,
+   "end": 375.92,
+   "voz": "Caio",
+   "bloco": 41
+  },
+  {
+   "text": "Minha",
+   "start": 376.06,
+   "end": 376.3,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "mãe",
+   "start": 376.38,
+   "end": 376.54,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "mora",
+   "start": 376.62,
+   "end": 376.86,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "nela.",
+   "start": 376.98,
+   "end": 377.26,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Lá",
+   "start": 377.74,
+   "end": 377.82,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "embaixo,",
+   "start": 377.9,
+   "end": 378.62,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Lívia",
+   "start": 378.7,
+   "end": 379.02,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "explica",
+   "start": 379.14,
+   "end": 379.5,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "tudo",
+   "start": 379.74,
+   "end": 379.98,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "ao",
+   "start": 380.02,
+   "end": 380.06,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "policial,",
+   "start": 380.14,
+   "end": 380.94,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "enquanto",
+   "start": 381.02,
+   "end": 381.34,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "minhas",
+   "start": 381.38,
+   "end": 381.58,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "mãos",
+   "start": 381.66,
+   "end": 381.98,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "ainda",
+   "start": 382.1,
+   "end": 382.38,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "tremem.",
+   "start": 382.46,
+   "end": 383.06,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Ela",
+   "start": 383.26,
+   "end": 383.42,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "trabalha",
+   "start": 383.5,
+   "end": 383.9,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "naquele",
+   "start": 383.98,
+   "end": 384.22,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "cartório.",
+   "start": 384.34,
+   "end": 384.98,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Na",
+   "start": 385.18,
+   "end": 385.34,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "véspera",
+   "start": 385.38,
+   "end": 385.82,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "do",
+   "start": 385.86,
+   "end": 385.9,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "dia",
+   "start": 385.98,
+   "end": 386.14,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "um,",
+   "start": 386.22,
+   "end": 386.62,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "atendeu",
+   "start": 386.7,
+   "end": 387.06,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "um",
+   "start": 387.1,
+   "end": 387.18,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Davi",
+   "start": 387.26,
+   "end": 387.66,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Moreira",
+   "start": 387.82,
+   "end": 388.14,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "de",
+   "start": 388.22,
+   "end": 388.3,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "boné",
+   "start": 388.38,
+   "end": 388.78,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "e",
+   "start": 388.82,
+   "end": 388.86,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "cabeça",
+   "start": 388.94,
+   "end": 389.26,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "baixa,",
+   "start": 389.42,
+   "end": 389.98,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "marcando",
+   "start": 390.06,
+   "end": 390.3,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "a",
+   "start": 390.34,
+   "end": 390.38,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "venda",
+   "start": 390.46,
+   "end": 390.7,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "de",
+   "start": 390.74,
+   "end": 390.78,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "uma",
+   "start": 390.86,
+   "end": 390.94,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "casa.",
+   "start": 391.02,
+   "end": 391.42,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Só",
+   "start": 391.82,
+   "end": 391.94,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "que",
+   "start": 391.98,
+   "end": 392.14,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "ela",
+   "start": 392.22,
+   "end": 392.46,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "conhecia",
+   "start": 392.54,
+   "end": 393.1,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "o",
+   "start": 393.14,
+   "end": 393.18,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "verdadeiro.",
+   "start": 393.26,
+   "end": 393.98,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Fazia",
+   "start": 394.3,
+   "end": 394.7,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "quatro",
+   "start": 394.74,
+   "end": 395.1,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "meses",
+   "start": 395.18,
+   "end": 395.58,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "que",
+   "start": 395.62,
+   "end": 395.66,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "ela",
+   "start": 395.74,
+   "end": 395.82,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "também",
+   "start": 395.9,
+   "end": 396.3,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "fingia",
+   "start": 396.38,
+   "end": 396.86,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "não",
+   "start": 397.02,
+   "end": 397.18,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "reparar",
+   "start": 397.26,
+   "end": 397.66,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "em",
+   "start": 397.7,
+   "end": 397.74,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "mim.",
+   "start": 397.82,
+   "end": 398.3,
+   "voz": "Will",
+   "bloco": 42
+  },
+  {
+   "text": "Ele",
+   "start": 398.44,
+   "end": 398.6,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "coçava",
+   "start": 398.68,
+   "end": 399.08,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "a",
+   "start": 399.107,
+   "end": 399.133,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "orelha",
+   "start": 399.16,
+   "end": 399.64,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "igualzinho.",
+   "start": 399.8,
+   "end": 400.76,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "Mas",
+   "start": 401.08,
+   "end": 401.24,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "não",
+   "start": 401.32,
+   "end": 401.4,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "olhava",
+   "start": 401.48,
+   "end": 401.8,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "para",
+   "start": 401.88,
+   "end": 401.96,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "mim.",
+   "start": 402.04,
+   "end": 402.52,
+   "voz": "Livia",
+   "bloco": 43
+  },
+  {
+   "text": "E",
+   "start": 402.66,
+   "end": 402.82,
+   "voz": "Pol",
+   "bloco": 44
+  },
+  {
+   "text": "por",
+   "start": 402.9,
+   "end": 402.98,
+   "voz": "Pol",
+   "bloco": 44
+  },
+  {
+   "text": "que",
+   "start": 403.06,
+   "end": 403.14,
+   "voz": "Pol",
+   "bloco": 44
+  },
+  {
+   "text": "não",
+   "start": 403.193,
+   "end": 403.3,
+   "voz": "Pol",
+   "bloco": 44
+  },
+  {
+   "text": "avisou",
+   "start": 403.46,
+   "end": 403.7,
+   "voz": "Pol",
+   "bloco": 44
+  },
+  {
+   "text": "o",
+   "start": 403.74,
+   "end": 403.78,
+   "voz": "Pol",
+   "bloco": 44
+  },
+  {
+   "text": "rapaz?",
+   "start": 403.9,
+   "end": 404.74,
+   "voz": "Pol",
+   "bloco": 44
+  },
+  {
+   "text": "Porque",
+   "start": 404.88,
+   "end": 405.12,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "ele",
+   "start": 405.2,
+   "end": 405.28,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "ia",
+   "start": 405.36,
+   "end": 405.44,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "contar",
+   "start": 405.6,
+   "end": 405.92,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "ao",
+   "start": 406.0,
+   "end": 406.08,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "Caio.",
+   "start": 406.2,
+   "end": 406.8,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "E",
+   "start": 406.84,
+   "end": 406.88,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "era",
+   "start": 406.96,
+   "end": 407.04,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "a",
+   "start": 407.08,
+   "end": 407.12,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "minha",
+   "start": 407.2,
+   "end": 407.44,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "palavra",
+   "start": 407.52,
+   "end": 408.0,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "contra",
+   "start": 408.08,
+   "end": 408.32,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "um",
+   "start": 408.36,
+   "end": 408.4,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "documento.",
+   "start": 408.72,
+   "end": 409.36,
+   "voz": "Livia",
+   "bloco": 45
+  },
+  {
+   "text": "Então",
+   "start": 409.5,
+   "end": 409.98,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "ela",
+   "start": 410.14,
+   "end": 410.3,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "me",
+   "start": 410.38,
+   "end": 410.46,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "copiou.",
+   "start": 410.54,
+   "end": 411.18,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "Primeiro,",
+   "start": 411.42,
+   "end": 412.06,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "para",
+   "start": 412.14,
+   "end": 412.22,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "provar",
+   "start": 412.3,
+   "end": 412.7,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "que",
+   "start": 412.78,
+   "end": 412.86,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "qualquer",
+   "start": 412.94,
+   "end": 413.42,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "um",
+   "start": 413.5,
+   "end": 413.66,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "aprende",
+   "start": 413.78,
+   "end": 414.14,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "a",
+   "start": 414.167,
+   "end": 414.193,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "ser",
+   "start": 414.22,
+   "end": 414.38,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "outra",
+   "start": 414.46,
+   "end": 414.62,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "pessoa.",
+   "start": 414.7,
+   "end": 415.18,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "Segundo,",
+   "start": 415.58,
+   "end": 416.14,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "para",
+   "start": 416.38,
+   "end": 416.54,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "armar",
+   "start": 416.7,
+   "end": 417.02,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "a",
+   "start": 417.06,
+   "end": 417.1,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "isca.",
+   "start": 417.18,
+   "end": 417.78,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "O",
+   "start": 417.98,
+   "end": 418.02,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "papel",
+   "start": 418.06,
+   "end": 418.38,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "que",
+   "start": 418.42,
+   "end": 418.46,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "ela",
+   "start": 418.54,
+   "end": 418.62,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "assinou",
+   "start": 418.74,
+   "end": 418.94,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "lá",
+   "start": 419.02,
+   "end": 419.1,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "embaixo",
+   "start": 419.18,
+   "end": 419.66,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "era",
+   "start": 419.74,
+   "end": 419.9,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "uma",
+   "start": 419.98,
+   "end": 420.06,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "ficha",
+   "start": 420.14,
+   "end": 420.38,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "de",
+   "start": 420.46,
+   "end": 420.54,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "teste,",
+   "start": 420.62,
+   "end": 421.18,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "sem",
+   "start": 421.26,
+   "end": 421.34,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "valor",
+   "start": 421.42,
+   "end": 421.66,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "nenhum.",
+   "start": 421.74,
+   "end": 422.14,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "Uma",
+   "start": 422.54,
+   "end": 422.7,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "colega",
+   "start": 422.78,
+   "end": 423.18,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "separou",
+   "start": 423.26,
+   "end": 423.66,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "o",
+   "start": 423.74,
+   "end": 423.82,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "teste",
+   "start": 424.02,
+   "end": 424.22,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "para",
+   "start": 424.3,
+   "end": 424.38,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "a",
+   "start": 424.42,
+   "end": 424.46,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "polícia",
+   "start": 424.54,
+   "end": 424.86,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "ver",
+   "start": 424.94,
+   "end": 425.1,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "com",
+   "start": 425.18,
+   "end": 425.26,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "os",
+   "start": 425.38,
+   "end": 425.5,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "próprios",
+   "start": 425.54,
+   "end": 425.98,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "olhos",
+   "start": 426.06,
+   "end": 426.38,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "uma",
+   "start": 426.54,
+   "end": 426.7,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "desconhecida",
+   "start": 426.82,
+   "end": 427.66,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "passar",
+   "start": 427.78,
+   "end": 427.98,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "por",
+   "start": 428.06,
+   "end": 428.14,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "mim.",
+   "start": 428.22,
+   "end": 428.7,
+   "voz": "Will",
+   "bloco": 46
+  },
+  {
+   "text": "As",
+   "start": 428.84,
+   "end": 429.0,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "três",
+   "start": 429.08,
+   "end": 429.24,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "batidinhas",
+   "start": 429.32,
+   "end": 429.96,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "nunca",
+   "start": 430.12,
+   "end": 430.36,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "existiram.",
+   "start": 430.52,
+   "end": 431.16,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "Eu",
+   "start": 431.32,
+   "end": 431.4,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "inventei",
+   "start": 431.48,
+   "end": 432.04,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "e",
+   "start": 432.28,
+   "end": 432.36,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "só",
+   "start": 432.4,
+   "end": 432.52,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "mostrei",
+   "start": 432.68,
+   "end": 433.0,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "para",
+   "start": 433.08,
+   "end": 433.16,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "um",
+   "start": 433.2,
+   "end": 433.24,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "suspeito.",
+   "start": 433.36,
+   "end": 434.12,
+   "voz": "Livia",
+   "bloco": 47
+  },
+  {
+   "text": "O",
+   "start": 434.26,
+   "end": 434.42,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "Caio,",
+   "start": 434.54,
+   "end": 435.06,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "caprichoso,",
+   "start": 435.18,
+   "end": 436.1,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "achou",
+   "start": 436.22,
+   "end": 436.42,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "que",
+   "start": 436.46,
+   "end": 436.5,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "tinha",
+   "start": 436.58,
+   "end": 436.74,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "deixado",
+   "start": 436.82,
+   "end": 437.14,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "escapar",
+   "start": 437.22,
+   "end": 437.62,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "um",
+   "start": 437.7,
+   "end": 437.78,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "detalhe",
+   "start": 437.94,
+   "end": 438.34,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "meu.",
+   "start": 438.42,
+   "end": 438.9,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "E",
+   "start": 439.14,
+   "end": 439.22,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "treinou",
+   "start": 439.3,
+   "end": 439.62,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "uma",
+   "start": 439.7,
+   "end": 439.78,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "mentira",
+   "start": 439.94,
+   "end": 440.26,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "que",
+   "start": 440.34,
+   "end": 440.42,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "só",
+   "start": 440.58,
+   "end": 440.74,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "podia",
+   "start": 440.9,
+   "end": 441.3,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "ter",
+   "start": 441.38,
+   "end": 441.46,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "aprendido",
+   "start": 441.54,
+   "end": 442.02,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "com",
+   "start": 442.1,
+   "end": 442.18,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "ela.",
+   "start": 442.26,
+   "end": 442.58,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "A",
+   "start": 443.06,
+   "end": 443.14,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "câmera",
+   "start": 443.22,
+   "end": 443.5,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "gravou,",
+   "start": 443.54,
+   "end": 444.26,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "o",
+   "start": 444.3,
+   "end": 444.34,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "comprador",
+   "start": 444.42,
+   "end": 444.9,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "confirmou,",
+   "start": 445.14,
+   "end": 445.86,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "e",
+   "start": 445.9,
+   "end": 445.94,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "o",
+   "start": 445.98,
+   "end": 446.02,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "meu",
+   "start": 446.06,
+   "end": 446.18,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "melhor",
+   "start": 446.26,
+   "end": 446.66,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "amigo",
+   "start": 446.74,
+   "end": 447.14,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "saiu",
+   "start": 447.38,
+   "end": 447.7,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "algemado.",
+   "start": 447.78,
+   "end": 448.62,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "Na",
+   "start": 448.9,
+   "end": 449.06,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "porta,",
+   "start": 449.22,
+   "end": 449.7,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "ele",
+   "start": 449.78,
+   "end": 449.86,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "ainda",
+   "start": 449.94,
+   "end": 450.1,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "tentou",
+   "start": 450.18,
+   "end": 450.5,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "sorrir",
+   "start": 450.58,
+   "end": 450.98,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "do",
+   "start": 451.02,
+   "end": 451.06,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "meu",
+   "start": 451.14,
+   "end": 451.3,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "jeito.",
+   "start": 451.38,
+   "end": 452.02,
+   "voz": "Will",
+   "bloco": 48
+  },
+  {
+   "text": "Eu",
+   "start": 452.16,
+   "end": 452.32,
+   "voz": "Caio",
+   "bloco": 49
+  },
+  {
+   "text": "te",
+   "start": 452.4,
+   "end": 452.48,
+   "voz": "Caio",
+   "bloco": 49
+  },
+  {
+   "text": "conheço",
+   "start": 452.56,
+   "end": 452.88,
+   "voz": "Caio",
+   "bloco": 49
+  },
+  {
+   "text": "melhor",
+   "start": 452.96,
+   "end": 453.36,
+   "voz": "Caio",
+   "bloco": 49
+  },
+  {
+   "text": "do",
+   "start": 453.44,
+   "end": 453.52,
+   "voz": "Caio",
+   "bloco": 49
+  },
+  {
+   "text": "que",
+   "start": 453.56,
+   "end": 453.6,
+   "voz": "Caio",
+   "bloco": 49
+  },
+  {
+   "text": "ela.",
+   "start": 453.68,
+   "end": 454.24,
+   "voz": "Caio",
+   "bloco": 49
+  },
+  {
+   "text": "Conhece.",
+   "start": 454.46,
+   "end": 455.26,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "E",
+   "start": 455.42,
+   "end": 455.58,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "olha",
+   "start": 455.66,
+   "end": 455.82,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "o",
+   "start": 455.86,
+   "end": 455.9,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "que",
+   "start": 455.94,
+   "end": 455.98,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "você",
+   "start": 456.02,
+   "end": 456.22,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "fez",
+   "start": 456.38,
+   "end": 456.54,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "com",
+   "start": 456.62,
+   "end": 456.78,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "isso.",
+   "start": 456.86,
+   "end": 457.18,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "Mais",
+   "start": 457.74,
+   "end": 457.98,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "tarde,",
+   "start": 458.06,
+   "end": 458.62,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "Lívia",
+   "start": 458.7,
+   "end": 459.02,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "me",
+   "start": 459.06,
+   "end": 459.1,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "entrega",
+   "start": 459.22,
+   "end": 459.58,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "o",
+   "start": 459.62,
+   "end": 459.66,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "caderno,",
+   "start": 459.78,
+   "end": 460.46,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "aberto",
+   "start": 460.62,
+   "end": 461.02,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "na",
+   "start": 461.1,
+   "end": 461.26,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "última",
+   "start": 461.34,
+   "end": 461.74,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "página.",
+   "start": 461.82,
+   "end": 462.54,
+   "voz": "Will",
+   "bloco": 50
+  },
+  {
+   "text": "Só",
+   "start": 462.68,
+   "end": 462.84,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "teve",
+   "start": 462.88,
+   "end": 463.16,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "uma",
+   "start": 463.24,
+   "end": 463.48,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "coisa",
+   "start": 463.56,
+   "end": 463.96,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "que",
+   "start": 464.04,
+   "end": 464.08,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "eu",
+   "start": 464.12,
+   "end": 464.2,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "não",
+   "start": 464.28,
+   "end": 464.44,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "consegui",
+   "start": 464.52,
+   "end": 464.84,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "copiar.",
+   "start": 464.96,
+   "end": 465.64,
+   "voz": "Livia",
+   "bloco": 51
+  },
+  {
+   "text": "A",
+   "start": 465.78,
+   "end": 465.94,
+   "voz": "Will",
+   "bloco": 52
+  },
+  {
+   "text": "assinatura?",
+   "start": 466.1,
+   "end": 467.06,
+   "voz": "Will",
+   "bloco": 52
+  },
+  {
+   "text": "O",
+   "start": 467.2,
+   "end": 467.28,
+   "voz": "Livia",
+   "bloco": 53
+  },
+  {
+   "text": "jeito",
+   "start": 467.44,
+   "end": 467.68,
+   "voz": "Livia",
+   "bloco": 53
+  },
+  {
+   "text": "que",
+   "start": 467.76,
+   "end": 467.84,
+   "voz": "Livia",
+   "bloco": 53
+  },
+  {
+   "text": "você",
+   "start": 467.92,
+   "end": 468.16,
+   "voz": "Livia",
+   "bloco": 53
+  },
+  {
+   "text": "me",
+   "start": 468.24,
+   "end": 468.32,
+   "voz": "Livia",
+   "bloco": 53
+  },
+  {
+   "text": "olha.",
+   "start": 468.4,
+   "end": 469.12,
+   "voz": "Livia",
+   "bloco": 53
+  },
+  {
+   "text": "Se",
+   "start": 469.26,
+   "end": 469.42,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "essa",
+   "start": 469.5,
+   "end": 469.58,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "história",
+   "start": 469.66,
+   "end": 470.06,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "te",
+   "start": 470.14,
+   "end": 470.22,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "prendeu,",
+   "start": 470.34,
+   "end": 471.02,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "segue",
+   "start": 471.1,
+   "end": 471.34,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "o",
+   "start": 471.38,
+   "end": 471.42,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "canal,",
+   "start": 471.5,
+   "end": 472.06,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "porque",
+   "start": 472.14,
+   "end": 472.3,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "tem",
+   "start": 472.38,
+   "end": 472.54,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "gente",
+   "start": 472.62,
+   "end": 472.94,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "que",
+   "start": 473.02,
+   "end": 473.1,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "merece",
+   "start": 473.18,
+   "end": 473.74,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "ser",
+   "start": 473.82,
+   "end": 473.9,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "notada.",
+   "start": 473.98,
+   "end": 474.78,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "O",
+   "start": 475.1,
+   "end": 475.18,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "Caio",
+   "start": 475.26,
+   "end": 475.58,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "passou",
+   "start": 475.66,
+   "end": 475.98,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "três",
+   "start": 476.06,
+   "end": 476.38,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "anos",
+   "start": 476.46,
+   "end": 476.7,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "me",
+   "start": 476.78,
+   "end": 476.86,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "estudando",
+   "start": 476.94,
+   "end": 477.42,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "para",
+   "start": 477.5,
+   "end": 477.58,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "tomar",
+   "start": 477.66,
+   "end": 478.06,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "o",
+   "start": 478.087,
+   "end": 478.113,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "que",
+   "start": 478.14,
+   "end": 478.22,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "era",
+   "start": 478.3,
+   "end": 478.38,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "meu.",
+   "start": 478.46,
+   "end": 478.7,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "Lívia",
+   "start": 479.1,
+   "end": 479.5,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "passou",
+   "start": 479.62,
+   "end": 479.98,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "cinco",
+   "start": 480.06,
+   "end": 480.38,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "dias",
+   "start": 480.54,
+   "end": 480.86,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "para",
+   "start": 480.98,
+   "end": 481.1,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "ninguém",
+   "start": 481.26,
+   "end": 481.58,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "conseguir.",
+   "start": 481.7,
+   "end": 482.22,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "Os",
+   "start": 482.54,
+   "end": 482.7,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "dois",
+   "start": 482.78,
+   "end": 483.02,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "sabiam",
+   "start": 483.06,
+   "end": 483.5,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "imitar",
+   "start": 483.66,
+   "end": 483.9,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "a",
+   "start": 483.94,
+   "end": 483.98,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "minha",
+   "start": 484.02,
+   "end": 484.14,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "letra.",
+   "start": 484.22,
+   "end": 484.74,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "Só",
+   "start": 484.94,
+   "end": 485.1,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "um",
+   "start": 485.18,
+   "end": 485.42,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "sabia",
+   "start": 485.58,
+   "end": 485.98,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "o",
+   "start": 486.02,
+   "end": 486.06,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "valor",
+   "start": 486.14,
+   "end": 486.54,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "do",
+   "start": 486.62,
+   "end": 486.66,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "meu",
+   "start": 486.7,
+   "end": 486.82,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "nome.",
+   "start": 486.86,
+   "end": 487.18,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "Quem",
+   "start": 487.66,
+   "end": 487.82,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "quer",
+   "start": 487.9,
+   "end": 487.98,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "te",
+   "start": 488.06,
+   "end": 488.14,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "roubar",
+   "start": 488.26,
+   "end": 488.62,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "repara",
+   "start": 488.86,
+   "end": 489.18,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "em",
+   "start": 489.3,
+   "end": 489.42,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "tudo.",
+   "start": 489.46,
+   "end": 490.14,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "Quem",
+   "start": 490.18,
+   "end": 490.3,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "te",
+   "start": 490.38,
+   "end": 490.54,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "ama",
+   "start": 490.62,
+   "end": 490.86,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "também.",
+   "start": 491.1,
+   "end": 491.7,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "A",
+   "start": 491.9,
+   "end": 491.98,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "diferença",
+   "start": 492.02,
+   "end": 492.78,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "é",
+   "start": 492.86,
+   "end": 492.887,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "o",
+   "start": 492.913,
+   "end": 492.94,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "que",
+   "start": 493.02,
+   "end": 493.1,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "faz",
+   "start": 493.18,
+   "end": 493.42,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "depois.",
+   "start": 493.54,
+   "end": 494.26,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "Você",
+   "start": 494.46,
+   "end": 494.7,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "contaria",
+   "start": 494.82,
+   "end": 495.26,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "para",
+   "start": 495.34,
+   "end": 495.42,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "alguém",
+   "start": 495.5,
+   "end": 495.74,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "que",
+   "start": 495.78,
+   "end": 495.82,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "está",
+   "start": 495.9,
+   "end": 496.06,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "te",
+   "start": 496.1,
+   "end": 496.14,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "copiando,",
+   "start": 496.22,
+   "end": 497.02,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "ou",
+   "start": 497.1,
+   "end": 497.18,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "ficaria",
+   "start": 497.26,
+   "end": 497.82,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "até",
+   "start": 497.94,
+   "end": 498.14,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "descobrir",
+   "start": 498.22,
+   "end": 498.7,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "por",
+   "start": 498.78,
+   "end": 498.94,
+   "voz": "Will",
+   "bloco": 54
+  },
+  {
+   "text": "quê?",
+   "start": 499.02,
+   "end": 499.42,
+   "voz": "Will",
+   "bloco": 54
+  }
+ ],
+ "blocos": [
+  {
+   "i": 0,
+   "voz": "Will",
+   "texto": "Dia cinco. A garota de quem eu gosto está num cartório, usando uma jaqueta igual à minha, com o meu corte de cabelo, assinando o meu nome. E o funcionário acaba de dizer que a assinatura é autêntica. Eu estou parado na porta, sem conseguir respirar. Meia hora antes, ela me mandou vir sozinho. Eu passei até perfume, achando que ia ouvir uma declaração.",
+   "inicio": 0.0,
+   "fim": 23.36
+  },
+  {
+   "i": 1,
+   "voz": "Func",
+   "texto": "Confere certinho, seu Davi. O senhor até ri do mesmo jeito.",
+   "inicio": 23.58,
+   "fim": 27.9
+  },
+  {
+   "i": 2,
+   "voz": "Livia",
+   "texto": "Fechou, então.",
+   "inicio": 28.12,
+   "fim": 29.16
+  },
+  {
+   "i": 3,
+   "voz": "Will",
+   "texto": "Ela coça a orelha, puxa a manga e empurra para o balcão um papel com o endereço da casa da minha mãe. A casa que meu pai levantou e deixou no meu nome. Meu estômago vira. O cartório inteiro para quando eu grito.\n\nEssa mulher não é o Davi. Davi sou eu!",
+   "inicio": 29.38,
+   "fim": 46.98
+  },
+  {
+   "i": 4,
+   "voz": "Func",
+   "texto": "Segurança! Chama a polícia.",
+   "inicio": 47.2,
+   "fim": 49.6
+  },
+  {
+   "i": 5,
+   "voz": "Will",
+   "texto": "Ela não tenta fugir. Não pede desculpa. Nem solta a caneta.\n\nLívia, o que você fez comigo?",
+   "inicio": 49.82,
+   "fim": 57.42
+  },
+  {
+   "i": 6,
+   "voz": "Livia",
+   "texto": "Agora sobe. Segunda porta, e vê quem é você.",
+   "inicio": 57.64,
+   "fim": 61.56
+  },
+  {
+   "i": 7,
+   "voz": "Will",
+   "texto": "Dia quatro. A gente está numa mesa de calçada, eu, Lívia e o Caio, meu melhor amigo, que mora comigo há três anos. Ela veio de camisa xadrez igual à minha e pediu pastel sem azeitona. Riu pelo nariz, igual a mim. Passou a tarde inteira sentada do meu jeito, meio torta, com o pé na cadeira.",
+   "inicio": 62.11,
+   "fim": 82.51
+  },
+  {
+   "i": 8,
+   "voz": "Caio",
+   "texto": "Dois Davis na mesma mesa. Um já dava trabalho.",
+   "inicio": 82.73,
+   "fim": 86.65
+  },
+  {
+   "i": 9,
+   "voz": "Livia",
+   "texto": "Dá trabalho nada. Ele é fácil de aprender.",
+   "inicio": 86.87,
+   "fim": 89.75
+  },
+  {
+   "i": 10,
+   "voz": "Will",
+   "texto": "Fácil? Eu sou um mistério.",
+   "inicio": 89.97,
+   "fim": 92.29
+  },
+  {
+   "i": 11,
+   "voz": "Livia",
+   "texto": "Você morde a tampa quando mente. Igual agora.",
+   "inicio": 92.51,
+   "fim": 95.79
+  },
+  {
+   "i": 12,
+   "voz": "Will",
+   "texto": "O garçom traz um papel para anotar o fiado. Lívia bate a caneta três vezes na mesa, toc, toc, toc, e escreve Davi Moreira. Com o meu D torto e o rabinho no último a, que aprendi com meu pai.",
+   "inicio": 96.01,
+   "fim": 109.85
+  },
+  {
+   "i": 13,
+   "voz": "Livia",
+   "texto": "Você sempre bate assim antes de assinar. Né, amor?",
+   "inicio": 110.07,
+   "fim": 113.43
+  },
+  {
+   "i": 14,
+   "voz": "Will",
+   "texto": "Eu nunca fiz isso na vida. Mas ela me chamou de amor e apertou meu joelho. Eu assinaria até confissão.\n\nSempre. É o meu charme.\n\nO Caio não ri. Olha para a caneta e repete o movimento com o dedo no copo. Toc, toc, toc. Na volta para casa, ele não muda de assunto.",
+   "inicio": 113.65,
+   "fim": 134.05
+  },
+  {
+   "i": 15,
+   "voz": "Caio",
+   "texto": "Essa menina é doida, bloqueia ela. E desde quando você tem essa mania?",
+   "inicio": 134.27,
+   "fim": 139.23
+  },
+  {
+   "i": 16,
+   "voz": "Will",
+   "texto": "Desde que ela apertou meu joelho.",
+   "inicio": 139.45,
+   "fim": 141.37
+  },
+  {
+   "i": 17,
+   "voz": "Caio",
+   "texto": "Estou falando sério. Ninguém copia assim de graça.",
+   "inicio": 141.59,
+   "fim": 145.11
+  },
+  {
+   "i": 18,
+   "voz": "Will",
+   "texto": "Ciúme não combina com você.\n\nDia três. Lívia esquece a bolsa no banco da praça, e o caderno dentro dela está aberto. Tem o meu jeito de andar, o desenho da minha jaqueta, a frase que eu solto quando minto. E uma página com a minha assinatura repetida sessenta vezes, cada uma mais perfeita. As primeiras parecem letra de criança. As últimas nem eu saberia dizer que não são minhas. No rodapé, sublinhado: se eu consigo em cinco dias, imagina quem tem três anos. Meu cérebro apaixonado entendeu cinco dias para me conquistar e três anos de namoro. Sim, eu sou esse tipo de idiota.\n\nIsso aqui é amor?",
+   "inicio": 145.33,
+   "fim": 188.77
+  },
+  {
+   "i": 19,
+   "voz": "Livia",
+   "texto": "É cuidado. Você conta tudo para o Caio?",
+   "inicio": 188.99,
+   "fim": 192.03
+  },
+  {
+   "i": 20,
+   "voz": "Will",
+   "texto": "Tudo. Ele é meu irmão.",
+   "inicio": 192.25,
+   "fim": 194.09
+  },
+  {
+   "i": 21,
+   "voz": "Livia",
+   "texto": "Então hoje eu não posso te contar nada.",
+   "inicio": 194.31,
+   "fim": 197.11
+  },
+  {
+   "i": 22,
+   "voz": "Will",
+   "texto": "Ela fecha o caderno devagar e vai embora sem olhar para trás. Fico sozinho no banco, com a sensação de que acabei de errar uma prova. À noite, mostro ao Caio uma foto da página. O Caio amplia a assinatura, demora demais olhando e apaga a foto do meu celular. Depois devolve o aparelho como se nada tivesse acontecido.",
+   "inicio": 197.33,
+   "fim": 219.65
+  },
+  {
+   "i": 23,
+   "voz": "Caio",
+   "texto": "É para o seu bem. Essa garota quer alguma coisa sua.",
+   "inicio": 219.87,
+   "fim": 223.71
+  },
+  {
+   "i": 24,
+   "voz": "Will",
+   "texto": "Tomara.\n\nEle sabe a minha senha. Sabe onde eu guardo os documentos e o contrato da casa. Isso nunca me incomodou. Irmão é para essas coisas. Pelo menos era o que eu achava.\n\nDia dois. Na segunda, Lívia tinha tranças até a cintura. Na terça, aparece com o meu corte, o meu café e um relógio igual ao que foi do meu pai. Ela senta na minha frente e vira meu espelho. Eu cruzo os braços, ela cruza. Eu mordo a tampa da caneta, ela morde.\n\nHoje o dia vai ser puxado.",
+   "inicio": 223.93,
+   "fim": 258.09
+  },
+  {
+   "i": 25,
+   "voz": "Livia",
+   "texto": "Puxado. Daqueles de pedir pizza.",
+   "inicio": 258.31,
+   "fim": 261.11
+  },
+  {
+   "i": 26,
+   "voz": "Will",
+   "texto": "Você está lendo a minha mente?",
+   "inicio": 261.33,
+   "fim": 263.41
+  },
+  {
+   "i": 27,
+   "voz": "Livia",
+   "texto": "Só a sua letra. Assina aqui no guardanapo.",
+   "inicio": 263.63,
+   "fim": 266.27
+  },
+  {
+   "i": 28,
+   "voz": "Will",
+   "texto": "Eu assino, todo metido. Ela pede de novo, e de novo, depois guarda o guardanapo no bolso como se fosse uma prova. Na saída, ainda imita o meu andar, puxando o pé direito. Eu nem sabia que puxava o pé direito. Em casa, conto tudo ao Caio, como sempre, e ele dá risada.",
+   "inicio": 266.49,
+   "fim": 285.69
+  },
+  {
+   "i": 29,
+   "voz": "Caio",
+   "texto": "Tá na sua, irmão, para de fazer pergunta. E me empresta a jaqueta na sexta?",
+   "inicio": 285.91,
+   "fim": 290.95
+  },
+  {
+   "i": 30,
+   "voz": "Will",
+   "texto": "Leva.",
+   "inicio": 291.17,
+   "fim": 291.97
+  },
+  {
+   "i": 31,
+   "voz": "Caio",
+   "texto": "Valeu. Vou ficar a sua cara.",
+   "inicio": 292.19,
+   "fim": 294.59
+  },
+  {
+   "i": 32,
+   "voz": "Will",
+   "texto": "Dia um. Eu estou na padaria, fingindo que não reparo nela há quatro meses. Dessa vez, Lívia vem até mim, pálida, sem nem dar bom dia.\n\nBom dia para você também.",
+   "inicio": 295.14,
+   "fim": 307.38
+  },
+  {
+   "i": 33,
+   "voz": "Livia",
+   "texto": "Onde você estava ontem, às três da tarde?",
+   "inicio": 307.6,
+   "fim": 310.32
+  },
+  {
+   "i": 34,
+   "voz": "Will",
+   "texto": "No trabalho. Nem saí para almoçar.",
+   "inicio": 310.54,
+   "fim": 313.5
+  },
+  {
+   "i": 35,
+   "voz": "Livia",
+   "texto": "Você empresta essa jaqueta para alguém?",
+   "inicio": 313.72,
+   "fim": 315.88
+  },
+  {
+   "i": 36,
+   "voz": "Will",
+   "texto": "Só para o Caio. Por quê, quer entrar na fila?\n\nEu coço a orelha. Ela fica olhando, levanta a mão devagar e coça a dela. Achei a coisa mais fofa do mundo. Passei o resto do dia sorrindo, certo de que começava a melhor semana da minha vida.\n\nAgora volta para o cartório. Eu subo a escada com as pernas moles e abro a segunda porta. Um homem está de costas, de boné, com a minha jaqueta. Ao lado, um comprador segura uma pasta. O meu perfume está no ar, mas não vem de mim.",
+   "inicio": 316.1,
+   "fim": 350.66
+  },
+  {
+   "i": 37,
+   "voz": "Comp",
+   "texto": "Pode assinar, seu Davi.",
+   "inicio": 350.88,
+   "fim": 352.48
+  },
+  {
+   "i": 38,
+   "voz": "Will",
+   "texto": "O homem pega a caneta. E bate três vezes na mesa. Toc, toc, toc. Quando ele vira o rosto, é o Caio. O meu melhor amigo, vestido de mim, vendendo a casa da minha mãe.",
+   "inicio": 352.7,
+   "fim": 365.74
+  },
+  {
+   "i": 39,
+   "voz": "Caio",
+   "texto": "Irmão, calma. Não é o que parece.",
+   "inicio": 365.96,
+   "fim": 368.84
+  },
+  {
+   "i": 40,
+   "voz": "Will",
+   "texto": "Você está com a minha identidade e o meu nome. Parece o quê?",
+   "inicio": 369.06,
+   "fim": 373.3
+  },
+  {
+   "i": 41,
+   "voz": "Caio",
+   "texto": "Você nunca ia usar aquela casa.",
+   "inicio": 373.52,
+   "fim": 375.84
+  },
+  {
+   "i": 42,
+   "voz": "Will",
+   "texto": "Minha mãe mora nela.\n\nLá embaixo, Lívia explica tudo ao policial, enquanto minhas mãos ainda tremem. Ela trabalha naquele cartório. Na véspera do dia um, atendeu um Davi Moreira de boné e cabeça baixa, marcando a venda de uma casa. Só que ela conhecia o verdadeiro. Fazia quatro meses que ela também fingia não reparar em mim.",
+   "inicio": 376.06,
+   "fim": 398.22
+  },
+  {
+   "i": 43,
+   "voz": "Livia",
+   "texto": "Ele coçava a orelha igualzinho. Mas não olhava para mim.",
+   "inicio": 398.44,
+   "fim": 402.44
+  },
+  {
+   "i": 44,
+   "voz": "Pol",
+   "texto": "E por que não avisou o rapaz?",
+   "inicio": 402.66,
+   "fim": 404.66
+  },
+  {
+   "i": 45,
+   "voz": "Livia",
+   "texto": "Porque ele ia contar ao Caio. E era a minha palavra contra um documento.",
+   "inicio": 404.88,
+   "fim": 409.28
+  },
+  {
+   "i": 46,
+   "voz": "Will",
+   "texto": "Então ela me copiou. Primeiro, para provar que qualquer um aprende a ser outra pessoa. Segundo, para armar a isca. O papel que ela assinou lá embaixo era uma ficha de teste, sem valor nenhum. Uma colega separou o teste para a polícia ver com os próprios olhos uma desconhecida passar por mim.",
+   "inicio": 409.5,
+   "fim": 428.62
+  },
+  {
+   "i": 47,
+   "voz": "Livia",
+   "texto": "As três batidinhas nunca existiram. Eu inventei e só mostrei para um suspeito.",
+   "inicio": 428.84,
+   "fim": 434.04
+  },
+  {
+   "i": 48,
+   "voz": "Will",
+   "texto": "O Caio, caprichoso, achou que tinha deixado escapar um detalhe meu. E treinou uma mentira que só podia ter aprendido com ela. A câmera gravou, o comprador confirmou, e o meu melhor amigo saiu algemado. Na porta, ele ainda tentou sorrir do meu jeito.",
+   "inicio": 434.26,
+   "fim": 451.94
+  },
+  {
+   "i": 49,
+   "voz": "Caio",
+   "texto": "Eu te conheço melhor do que ela.",
+   "inicio": 452.16,
+   "fim": 454.24
+  },
+  {
+   "i": 50,
+   "voz": "Will",
+   "texto": "Conhece. E olha o que você fez com isso.\n\nMais tarde, Lívia me entrega o caderno, aberto na última página.",
+   "inicio": 454.46,
+   "fim": 462.46
+  },
+  {
+   "i": 51,
+   "voz": "Livia",
+   "texto": "Só teve uma coisa que eu não consegui copiar.",
+   "inicio": 462.68,
+   "fim": 465.56
+  },
+  {
+   "i": 52,
+   "voz": "Will",
+   "texto": "A assinatura?",
+   "inicio": 465.78,
+   "fim": 466.98
+  },
+  {
+   "i": 53,
+   "voz": "Livia",
+   "texto": "O jeito que você me olha.",
+   "inicio": 467.2,
+   "fim": 469.04
+  },
+  {
+   "i": 54,
+   "voz": "Will",
+   "texto": "Se essa história te prendeu, segue o canal, porque tem gente que merece ser notada. O Caio passou três anos me estudando para tomar o que era meu. Lívia passou cinco dias para ninguém conseguir. Os dois sabiam imitar a minha letra. Só um sabia o valor do meu nome. Quem quer te roubar repara em tudo. Quem te ama também. A diferença é o que faz depois.\n\nVocê contaria para alguém que está te copiando, ou ficaria até descobrir por quê?",
+   "inicio": 469.26,
+   "fim": 499.34
+  }
+ ]
+}

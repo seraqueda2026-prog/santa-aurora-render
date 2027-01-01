@@ -1,0 +1,4256 @@
+[
+ {
+  "id": "s001",
+  "take": "s001",
+  "start": 0.0,
+  "end": 2.2,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "set:CARTORIO"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Dia cinco. A garota de quem eu",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s002",
+  "take": "s002",
+  "start": 2.2,
+  "end": 3.96,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj",
+   "func"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "gosto está num cartório,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s003",
+  "take": "s002",
+  "start": 3.96,
+  "end": 6.36,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MS",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "usando uma jaqueta igual à minha, com o",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s004",
+  "take": "s002",
+  "start": 6.36,
+  "end": 8.04,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "CU",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "meu corte de cabelo,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s005",
+  "take": "s005",
+  "start": 8.04,
+  "end": 9.72,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "assinatura",
+  "characters": [],
+  "words": "assinando o meu nome.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s006",
+  "take": "s006",
+  "start": 9.72,
+  "end": 11.64,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "func"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "E o funcionário acaba de dizer que",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s007",
+  "take": "s007",
+  "start": 11.64,
+  "end": 13.64,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "autentica",
+  "characters": [],
+  "words": "a assinatura é autêntica.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s008",
+  "take": "s008",
+  "start": 13.64,
+  "end": 15.28,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Eu estou parado na porta,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s009",
+  "take": "s008",
+  "start": 15.28,
+  "end": 17.0,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "sem conseguir respirar.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s010",
+  "take": "s010",
+  "start": 17.0,
+  "end": 19.96,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "mensagem",
+  "characters": [],
+  "words": "Meia hora antes, ela me mandou vir sozinho.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s011",
+  "take": "s011",
+  "start": 19.96,
+  "end": 23.46,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davip"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip"
+  ],
+  "words": "Eu passei até perfume, achando que ia ouvir uma declaração.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s012",
+  "take": "s012",
+  "start": 23.46,
+  "end": 25.54,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "func"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Confere certinho, seu Davi.",
+  "speaker": "FUNCIONÁRIO"
+ },
+ {
+  "id": "s013",
+  "take": "s012",
+  "start": 25.54,
+  "end": 28.0,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "func"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "O senhor até ri do mesmo jeito.",
+  "speaker": "FUNCIONÁRIO"
+ },
+ {
+  "id": "s014",
+  "take": "s012",
+  "start": 28.0,
+  "end": 29.26,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Fechou, então.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s015",
+  "take": "s012",
+  "start": 29.26,
+  "end": 30.14,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Ela coça a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s016",
+  "take": "s012",
+  "start": 30.14,
+  "end": 31.1,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "orelha, puxa a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s017",
+  "take": "s012",
+  "start": 31.1,
+  "end": 33.1,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj",
+   "func"
+  ],
+  "size": "MS",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "manga e empurra para o balcão",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s018",
+  "take": "s018",
+  "start": 33.1,
+  "end": 36.06,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "endereco",
+  "characters": [],
+  "words": "um papel com o endereço da casa da minha mãe.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s019",
+  "take": "s019",
+  "start": 36.06,
+  "end": 37.18,
+  "set": "CASAMAE",
+  "tod": "golden",
+  "subject": [
+   "set:CASAMAE"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "mae"
+  ],
+  "words": "A casa que meu pai",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s020",
+  "take": "s020",
+  "start": 37.18,
+  "end": 39.58,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "escritura",
+  "characters": [],
+  "words": "levantou e deixou no meu nome.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s021",
+  "take": "s021",
+  "start": 39.58,
+  "end": 41.18,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Meu estômago vira.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s022",
+  "take": "s022",
+  "start": 41.18,
+  "end": 43.9,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "set:CARTORIO"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "O cartório inteiro para quando eu grito.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s023",
+  "take": "s023",
+  "start": 43.9,
+  "end": 45.74,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Essa mulher não é o Davi.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s024",
+  "take": "s023",
+  "start": 45.74,
+  "end": 47.08,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Davi sou eu!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s025",
+  "take": "s025",
+  "start": 47.08,
+  "end": 48.2,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "func"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Segurança!",
+  "speaker": "FUNCIONÁRIO"
+ },
+ {
+  "id": "s026",
+  "take": "s025",
+  "start": 48.2,
+  "end": 49.7,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "func"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Chama a polícia.",
+  "speaker": "FUNCIONÁRIO"
+ },
+ {
+  "id": "s027",
+  "take": "s027",
+  "start": 49.7,
+  "end": 52.9,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Ela não tenta fugir. Não pede desculpa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s028",
+  "take": "s027",
+  "start": 52.9,
+  "end": 54.74,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Nem solta a caneta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s029",
+  "take": "s029",
+  "start": 54.74,
+  "end": 57.52,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "davip",
+   "liviaj"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Lívia, o que você fez comigo?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s030",
+  "take": "s029",
+  "start": 57.52,
+  "end": 58.72,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Agora sobe.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s031",
+  "take": "s031",
+  "start": 58.72,
+  "end": 60.4,
+  "set": "CORREDOR",
+  "tod": "workshop",
+  "subject": [
+   "set:CORREDOR"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [],
+  "words": "Segunda porta, e vê",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s032",
+  "take": "s032",
+  "start": 60.4,
+  "end": 61.99,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "quem é você.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s033",
+  "take": "s033",
+  "start": 61.99,
+  "end": 62.87,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "set:CALCADA"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Dia quatro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s034",
+  "take": "s033",
+  "start": 62.87,
+  "end": 65.51,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip",
+   "liviap",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "A gente está numa mesa de calçada,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s035",
+  "take": "s033",
+  "start": 65.51,
+  "end": 68.39,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap",
+   "davip"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "eu, Lívia e o Caio, meu melhor amigo,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s036",
+  "take": "s033",
+  "start": 68.39,
+  "end": 70.31,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "que mora comigo há três anos.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s037",
+  "take": "s033",
+  "start": 70.31,
+  "end": 72.23,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Ela veio de camisa xadrez igual",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s038",
+  "take": "s038",
+  "start": 72.23,
+  "end": 75.03,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "pastel",
+  "characters": [],
+  "words": "à minha e pediu pastel sem azeitona.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s039",
+  "take": "s039",
+  "start": 75.03,
+  "end": 77.27,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Riu pelo nariz, igual a mim.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s040",
+  "take": "s039",
+  "start": 77.27,
+  "end": 80.31,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Passou a tarde inteira sentada do meu jeito,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s041",
+  "take": "s039",
+  "start": 80.31,
+  "end": 82.61,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip",
+   "liviap"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "meio torta, com o pé na cadeira.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s042",
+  "take": "s039",
+  "start": 82.61,
+  "end": 85.09,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Dois Davis na mesma mesa.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s043",
+  "take": "s039",
+  "start": 85.09,
+  "end": 86.75,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "caio"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Um já dava trabalho.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s044",
+  "take": "s044",
+  "start": 86.75,
+  "end": 89.85,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Dá trabalho nada. Ele é fácil de aprender.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s045",
+  "take": "s045",
+  "start": 89.85,
+  "end": 92.39,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Fácil? Eu sou um mistério.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s046",
+  "take": "s046",
+  "start": 92.39,
+  "end": 94.71,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Você morde a tampa quando mente.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s047",
+  "take": "s046",
+  "start": 94.71,
+  "end": 95.89,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "liviap"
+  ],
+  "words": "Igual agora.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s048",
+  "take": "s048",
+  "start": 95.89,
+  "end": 98.85,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "garcom",
+   "liviap"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "O garçom traz um papel para anotar o fiado.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s049",
+  "take": "s048",
+  "start": 98.85,
+  "end": 101.81,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "Lívia bate a caneta três vezes na mesa,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s050",
+  "take": "s050",
+  "start": 101.81,
+  "end": 103.25,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "toc",
+  "characters": [],
+  "words": "toc, toc, toc,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s051",
+  "take": "s051",
+  "start": 103.25,
+  "end": 105.57,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "fiado",
+  "characters": [],
+  "words": "e escreve Davi Moreira.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s052",
+  "take": "s052",
+  "start": 105.57,
+  "end": 107.01,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "fiado_d",
+  "characters": [],
+  "words": "Com o meu D torto e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s053",
+  "take": "s053",
+  "start": 107.01,
+  "end": 108.45,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "fiado_a",
+  "characters": [],
+  "words": "o rabinho no último a,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s054",
+  "take": "s054",
+  "start": 108.45,
+  "end": 109.95,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "pai",
+  "characters": [],
+  "words": "que aprendi com meu pai.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s055",
+  "take": "s055",
+  "start": 109.95,
+  "end": 112.59,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "Você sempre bate assim antes de assinar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s056",
+  "take": "s055",
+  "start": 112.59,
+  "end": 113.53,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "liviap"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "Né, amor?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s057",
+  "take": "s057",
+  "start": 113.53,
+  "end": 116.01,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "Eu nunca fiz isso na vida.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s058",
+  "take": "s057",
+  "start": 116.01,
+  "end": 117.77,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip",
+   "liviap"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "Mas ela me chamou de amor e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s059",
+  "take": "s057",
+  "start": 117.77,
+  "end": 119.29,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "apertou meu joelho.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s060",
+  "take": "s057",
+  "start": 119.29,
+  "end": 121.45,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "MCU",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "Eu assinaria até confissão.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s061",
+  "take": "s057",
+  "start": 121.45,
+  "end": 123.53,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "davip"
+  ],
+  "size": "MCU",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "Sempre. É o meu charme.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s062",
+  "take": "s062",
+  "start": 123.53,
+  "end": 126.17,
+  "set": "CALCADA",
+  "tod": "day",
+  "subject": [
+   "caio"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip",
+   "garcom",
+   "liviap"
+  ],
+  "words": "O Caio não ri. Olha para a caneta",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s063",
+  "take": "s063",
+  "start": 126.17,
+  "end": 128.97,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "copo",
+  "characters": [],
+  "words": "e repete o movimento com o dedo no copo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s064",
+  "take": "s064",
+  "start": 128.97,
+  "end": 131.05,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "copo_toc",
+  "characters": [],
+  "words": "Toc, toc, toc.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s065",
+  "take": "s065",
+  "start": 131.05,
+  "end": 132.89,
+  "set": "RUA",
+  "tod": "golden",
+  "subject": [
+   "davip",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip"
+  ],
+  "words": "Na volta para casa, ele não",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s066",
+  "take": "s065",
+  "start": 132.89,
+  "end": 134.15,
+  "set": "RUA",
+  "tod": "golden",
+  "subject": [
+   "davip",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip"
+  ],
+  "words": "muda de assunto.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s067",
+  "take": "s067",
+  "start": 134.15,
+  "end": 139.33,
+  "set": "RUA",
+  "tod": "golden",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip"
+  ],
+  "words": "Essa menina é doida, bloqueia ela. E desde quando você tem essa mania?",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s068",
+  "take": "s067",
+  "start": 139.33,
+  "end": 141.47,
+  "set": "RUA",
+  "tod": "golden",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip"
+  ],
+  "words": "Desde que ela apertou meu joelho.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s069",
+  "take": "s067",
+  "start": 141.47,
+  "end": 142.99,
+  "set": "RUA",
+  "tod": "golden",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip"
+  ],
+  "words": "Estou falando sério.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s070",
+  "take": "s067",
+  "start": 142.99,
+  "end": 147.85,
+  "set": "RUA",
+  "tod": "golden",
+  "subject": [
+   "caio"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davip"
+  ],
+  "words": "Ninguém copia assim de graça. Ciúme não combina com você.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s071",
+  "take": "s071",
+  "start": 147.85,
+  "end": 149.13,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "set:PRACA"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Dia três.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s072",
+  "take": "s072",
+  "start": 149.13,
+  "end": 151.77,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Lívia esquece a bolsa no banco da praça,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s073",
+  "take": "s073",
+  "start": 151.77,
+  "end": 154.65,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "e o caderno dentro dela está aberto.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s074",
+  "take": "s074",
+  "start": 154.65,
+  "end": 156.17,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cad_andar",
+  "characters": [],
+  "words": "Tem o meu jeito de andar,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s075",
+  "take": "s075",
+  "start": 156.17,
+  "end": 157.93,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cad_jaqueta",
+  "characters": [],
+  "words": "o desenho da minha jaqueta,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s076",
+  "take": "s076",
+  "start": 157.93,
+  "end": 160.17,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cad_frase",
+  "characters": [],
+  "words": "a frase que eu solto quando minto.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s077",
+  "take": "s077",
+  "start": 160.17,
+  "end": 166.33,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cad_60",
+  "characters": [],
+  "words": "E uma página com a minha assinatura repetida sessenta vezes, cada uma mais perfeita.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s078",
+  "take": "s078",
+  "start": 166.33,
+  "end": 168.89,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cad_primeiras",
+  "characters": [],
+  "words": "As primeiras parecem letra de criança.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s079",
+  "take": "s079",
+  "start": 168.89,
+  "end": 172.49,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cad_ultimas",
+  "characters": [],
+  "words": "As últimas nem eu saberia dizer que não são minhas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s080",
+  "take": "s080",
+  "start": 172.49,
+  "end": 175.85,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "rodape",
+  "characters": [],
+  "words": "No rodapé, sublinhado: se eu consigo em cinco",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s081",
+  "take": "s081",
+  "start": 175.85,
+  "end": 178.65,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "rodape2",
+  "characters": [],
+  "words": "dias, imagina quem tem três anos.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s082",
+  "take": "s082",
+  "start": 178.65,
+  "end": 180.81,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi"
+  ],
+  "words": "Meu cérebro apaixonado entendeu",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s083",
+  "take": "s083",
+  "start": 180.81,
+  "end": 184.65,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "sonho",
+  "characters": [],
+  "words": "cinco dias para me conquistar e três anos de namoro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s084",
+  "take": "s084",
+  "start": 184.65,
+  "end": 187.45,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi"
+  ],
+  "words": "Sim, eu sou esse tipo de idiota.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s085",
+  "take": "s085",
+  "start": 187.45,
+  "end": 188.87,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Isso aqui é amor?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s086",
+  "take": "s085",
+  "start": 188.87,
+  "end": 192.13,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "É cuidado. Você conta tudo para o Caio?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s087",
+  "take": "s085",
+  "start": 192.13,
+  "end": 194.19,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Tudo. Ele é meu irmão.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s088",
+  "take": "s088",
+  "start": 194.19,
+  "end": 197.21,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Então hoje eu não posso te contar nada.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s089",
+  "take": "s088",
+  "start": 197.21,
+  "end": 199.21,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Ela fecha o caderno devagar",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s090",
+  "take": "s090",
+  "start": 199.21,
+  "end": 201.77,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "e vai embora sem olhar para trás.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s091",
+  "take": "s091",
+  "start": 201.77,
+  "end": 203.53,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Fico sozinho no banco, com a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s092",
+  "take": "s091",
+  "start": 203.53,
+  "end": 206.57,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "sensação de que acabei de errar uma prova.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s093",
+  "take": "s093",
+  "start": 206.57,
+  "end": 208.25,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davi",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "À noite, mostro ao Caio",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s094",
+  "take": "s094",
+  "start": 208.25,
+  "end": 209.77,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "foto",
+  "characters": [],
+  "words": "uma foto da página.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s095",
+  "take": "s095",
+  "start": 209.77,
+  "end": 210.89,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "O Caio amplia a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s096",
+  "take": "s096",
+  "start": 210.89,
+  "end": 213.61,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "foto_zoom",
+  "characters": [],
+  "words": "assinatura, demora demais olhando",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s097",
+  "take": "s097",
+  "start": 213.61,
+  "end": 215.77,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "apagar",
+  "characters": [],
+  "words": "e apaga a foto do meu celular.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s098",
+  "take": "s098",
+  "start": 215.77,
+  "end": 217.53,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davi",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Depois devolve o aparelho",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s099",
+  "take": "s098",
+  "start": 217.53,
+  "end": 219.75,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "como se nada tivesse acontecido.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s100",
+  "take": "s098",
+  "start": 219.75,
+  "end": 223.81,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "É para o seu bem. Essa garota quer alguma coisa sua.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s101",
+  "take": "s101",
+  "start": 223.81,
+  "end": 225.49,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Tomara. Ele sabe",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s102",
+  "take": "s102",
+  "start": 225.49,
+  "end": 226.45,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "senha",
+  "characters": [],
+  "words": "a minha senha.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s103",
+  "take": "s103",
+  "start": 226.45,
+  "end": 229.89,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "gaveta",
+  "characters": [],
+  "words": "Sabe onde eu guardo os documentos e o contrato da casa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s104",
+  "take": "s104",
+  "start": 229.89,
+  "end": 231.49,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davi"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Isso nunca me incomodou.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s105",
+  "take": "s104",
+  "start": 231.49,
+  "end": 233.33,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davi",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Irmão é para essas coisas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s106",
+  "take": "s106",
+  "start": 233.33,
+  "end": 236.13,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "caio"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Pelo menos era o que eu achava.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s107",
+  "take": "s107",
+  "start": 236.13,
+  "end": 237.49,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "set:PRACA"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "livia"
+  ],
+  "words": "Dia dois.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s108",
+  "take": "s108",
+  "start": 237.49,
+  "end": 239.17,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "livia"
+  ],
+  "words": "Na segunda, Lívia tinha",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s109",
+  "take": "s108",
+  "start": 239.17,
+  "end": 241.09,
+  "set": "PRACA",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "livia"
+  ],
+  "words": "tranças até a cintura.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s110",
+  "take": "s110",
+  "start": 241.09,
+  "end": 243.49,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Na terça, aparece com o meu corte,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s111",
+  "take": "s110",
+  "start": 243.49,
+  "end": 244.73,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "o meu café e um",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s112",
+  "take": "s112",
+  "start": 244.73,
+  "end": 247.25,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "relogio",
+  "characters": [],
+  "words": "relógio igual ao que foi do meu pai.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s113",
+  "take": "s113",
+  "start": 247.25,
+  "end": 250.33,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Ela senta na minha frente e vira meu espelho.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s114",
+  "take": "s113",
+  "start": 250.33,
+  "end": 252.97,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Eu cruzo os braços, ela cruza.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s115",
+  "take": "s115",
+  "start": 252.97,
+  "end": 255.89,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Eu mordo a tampa da caneta, ela morde.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s116",
+  "take": "s116",
+  "start": 255.89,
+  "end": 258.19,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Hoje o dia vai ser puxado.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s117",
+  "take": "s116",
+  "start": 258.19,
+  "end": 259.39,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "CU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Puxado.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s118",
+  "take": "s116",
+  "start": 259.39,
+  "end": 261.21,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Daqueles de pedir pizza.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s119",
+  "take": "s119",
+  "start": 261.21,
+  "end": 263.51,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Você está lendo a minha mente?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s120",
+  "take": "s120",
+  "start": 263.51,
+  "end": 264.87,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Só a sua letra.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s121",
+  "take": "s120",
+  "start": 264.87,
+  "end": 266.37,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "liviat",
+   "davi"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Assina aqui no guardanapo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s122",
+  "take": "s122",
+  "start": 266.37,
+  "end": 268.77,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "guardanapo",
+  "characters": [],
+  "words": "Eu assino, todo metido.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s123",
+  "take": "s123",
+  "start": 268.77,
+  "end": 271.25,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "guardanapo3",
+  "characters": [],
+  "words": "Ela pede de novo, e de novo,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s124",
+  "take": "s124",
+  "start": 271.25,
+  "end": 275.09,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "depois guarda o guardanapo no bolso como se fosse uma prova.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s125",
+  "take": "s125",
+  "start": 275.09,
+  "end": 277.41,
+  "set": "RUA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Na saída, ainda imita o meu andar,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s126",
+  "take": "s125",
+  "start": 277.41,
+  "end": 279.05,
+  "set": "RUA",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "FS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "puxando o pé direito.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s127",
+  "take": "s127",
+  "start": 279.05,
+  "end": 281.65,
+  "set": "RUA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Eu nem sabia que puxava o pé direito.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s128",
+  "take": "s128",
+  "start": 281.65,
+  "end": 284.53,
+  "set": "CASA",
+  "tod": "golden",
+  "subject": [
+   "davi",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Em casa, conto tudo ao Caio, como sempre,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s129",
+  "take": "s128",
+  "start": 284.53,
+  "end": 288.51,
+  "set": "CASA",
+  "tod": "golden",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "e ele dá risada. Tá na sua, irmão, para de fazer pergunta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s130",
+  "take": "s128",
+  "start": 288.51,
+  "end": 291.05,
+  "set": "CASA",
+  "tod": "golden",
+  "subject": [
+   "caio"
+  ],
+  "size": "CU",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "E me empresta a jaqueta na sexta?",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s131",
+  "take": "s131",
+  "start": 291.05,
+  "end": 292.95,
+  "set": "CASA",
+  "tod": "golden",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Leva. Valeu.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s132",
+  "take": "s131",
+  "start": 292.95,
+  "end": 295.02,
+  "set": "CASA",
+  "tod": "golden",
+  "subject": [
+   "caio"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "Vou ficar a sua cara.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s133",
+  "take": "s133",
+  "start": 295.02,
+  "end": 298.3,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "set:PADARIA"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Dia um. Eu estou na padaria, fingindo que",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s134",
+  "take": "s134",
+  "start": 298.3,
+  "end": 300.86,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "não reparo nela há quatro meses.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s135",
+  "take": "s135",
+  "start": 300.86,
+  "end": 303.34,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "livia"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Dessa vez, Lívia vem até mim,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s136",
+  "take": "s136",
+  "start": 303.34,
+  "end": 305.82,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "pálida, sem nem dar bom dia.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s137",
+  "take": "s137",
+  "start": 305.82,
+  "end": 307.48,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Bom dia para você também.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s138",
+  "take": "s137",
+  "start": 307.48,
+  "end": 310.42,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Onde você estava ontem, às três da tarde?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s139",
+  "take": "s139",
+  "start": 310.42,
+  "end": 313.6,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "No trabalho. Nem saí para almoçar.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s140",
+  "take": "s140",
+  "start": 313.6,
+  "end": 315.98,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Você empresta essa jaqueta para alguém?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s141",
+  "take": "s141",
+  "start": 315.98,
+  "end": 317.34,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Só para o Caio.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s142",
+  "take": "s141",
+  "start": 317.34,
+  "end": 319.34,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Por quê, quer entrar na fila?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s143",
+  "take": "s141",
+  "start": 319.34,
+  "end": 320.78,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Eu coço a orelha.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s144",
+  "take": "s141",
+  "start": 320.78,
+  "end": 325.18,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi",
+   "livia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Ela fica olhando, levanta a mão devagar e coça a dela.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s145",
+  "take": "s145",
+  "start": 325.18,
+  "end": 327.98,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Achei a coisa mais fofa do mundo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s146",
+  "take": "s146",
+  "start": 327.98,
+  "end": 333.98,
+  "set": "RUA",
+  "tod": "golden",
+  "subject": [
+   "davi"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi"
+  ],
+  "words": "Passei o resto do dia sorrindo, certo de que começava a melhor semana da minha vida.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s147",
+  "take": "s147",
+  "start": 333.98,
+  "end": 335.98,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "set:CARTORIO"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj"
+  ],
+  "words": "Agora volta para o cartório.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s148",
+  "take": "s148",
+  "start": 335.98,
+  "end": 338.62,
+  "set": "ESCADA",
+  "tod": "workshop",
+  "subject": [
+   "davip"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip"
+  ],
+  "words": "Eu subo a escada com as pernas moles e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s149",
+  "take": "s149",
+  "start": 338.62,
+  "end": 340.22,
+  "set": "CORREDOR",
+  "tod": "workshop",
+  "subject": [
+   "davip"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip"
+  ],
+  "words": "abro a segunda porta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s150",
+  "take": "s150",
+  "start": 340.22,
+  "end": 342.82,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "set:SALA"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Um homem está de costas, de boné,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s151",
+  "take": "s151",
+  "start": 342.82,
+  "end": 344.3,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "com a minha jaqueta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s152",
+  "take": "s151",
+  "start": 344.3,
+  "end": 347.233,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "comprador"
+  ],
+  "size": "MS",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Ao lado, um comprador segura uma pasta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s153",
+  "take": "s153",
+  "start": 347.233,
+  "end": 349.06,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "O meu perfume está no ar,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s154",
+  "take": "s153",
+  "start": 349.06,
+  "end": 350.76,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "mas não vem de mim.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s155",
+  "take": "s155",
+  "start": 350.76,
+  "end": 352.58,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "comprador"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Pode assinar, seu Davi.",
+  "speaker": "COMPRADOR"
+ },
+ {
+  "id": "s156",
+  "take": "s156",
+  "start": 352.58,
+  "end": 354.34,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "O homem pega a caneta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s157",
+  "take": "s157",
+  "start": 354.34,
+  "end": 358.34,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "toc",
+  "characters": [],
+  "words": "E bate três vezes na mesa. Toc, toc, toc.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s158",
+  "take": "s158",
+  "start": 358.34,
+  "end": 359.86,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Quando ele vira o rosto,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s159",
+  "take": "s158",
+  "start": 359.86,
+  "end": 362.58,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "é o Caio. O meu melhor amigo,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s160",
+  "take": "s158",
+  "start": 362.58,
+  "end": 363.7,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "FS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "vestido de mim,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s161",
+  "take": "s161",
+  "start": 363.7,
+  "end": 365.84,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "venda",
+  "characters": [],
+  "words": "vendendo a casa da minha mãe.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s162",
+  "take": "s162",
+  "start": 365.84,
+  "end": 368.94,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Irmão, calma. Não é o que parece.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s163",
+  "take": "s163",
+  "start": 368.94,
+  "end": 373.4,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "davip"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Você está com a minha identidade e o meu nome. Parece o quê?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s164",
+  "take": "s164",
+  "start": 373.4,
+  "end": 375.94,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Você nunca ia usar aquela casa.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s165",
+  "take": "s165",
+  "start": 375.94,
+  "end": 377.62,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador",
+   "davip"
+  ],
+  "words": "Minha mãe mora nela.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s166",
+  "take": "s166",
+  "start": 377.62,
+  "end": 380.9,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "liviaj",
+   "policial"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj",
+   "policial"
+  ],
+  "words": "Lá embaixo, Lívia explica tudo ao policial,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s167",
+  "take": "s167",
+  "start": 380.9,
+  "end": 383.14,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "davip"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj",
+   "policial"
+  ],
+  "words": "enquanto minhas mãos ainda tremem.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s168",
+  "take": "s168",
+  "start": 383.14,
+  "end": 385.06,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "livia"
+  ],
+  "words": "Ela trabalha naquele cartório.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s169",
+  "take": "s168",
+  "start": 385.06,
+  "end": 389.3,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "caioc",
+   "livia"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "livia"
+  ],
+  "words": "Na véspera do dia um, atendeu um Davi Moreira de boné e cabeça",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s170",
+  "take": "s170",
+  "start": 389.3,
+  "end": 391.7,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "agenda",
+  "characters": [],
+  "words": "baixa, marcando a venda de uma casa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s171",
+  "take": "s171",
+  "start": 391.7,
+  "end": 394.18,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "livia"
+  ],
+  "words": "Só que ela conhecia o verdadeiro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s172",
+  "take": "s172",
+  "start": 394.18,
+  "end": 396.9,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "livia",
+   "davi"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "Fazia quatro meses que ela também fingia",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s173",
+  "take": "s172",
+  "start": 396.9,
+  "end": 398.32,
+  "set": "PADARIA",
+  "tod": "day",
+  "subject": [
+   "livia"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davi",
+   "livia"
+  ],
+  "words": "não reparar em mim.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s174",
+  "take": "s174",
+  "start": 398.32,
+  "end": 400.96,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj",
+   "policial"
+  ],
+  "words": "Ele coçava a orelha igualzinho.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s175",
+  "take": "s174",
+  "start": 400.96,
+  "end": 402.54,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj",
+   "policial"
+  ],
+  "words": "Mas não olhava para mim.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s176",
+  "take": "s174",
+  "start": 402.54,
+  "end": 404.76,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "policial"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj",
+   "policial"
+  ],
+  "words": "E por que não avisou o rapaz?",
+  "speaker": "POLICIAL"
+ },
+ {
+  "id": "s177",
+  "take": "s174",
+  "start": 404.76,
+  "end": 406.76,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj",
+   "policial"
+  ],
+  "words": "Porque ele ia contar ao Caio.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s178",
+  "take": "s174",
+  "start": 406.76,
+  "end": 409.38,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davip",
+   "func",
+   "liviaj",
+   "policial"
+  ],
+  "words": "E era a minha palavra contra um documento.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s179",
+  "take": "s179",
+  "start": 409.38,
+  "end": 411.3,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "livia",
+   "liviat",
+   "liviaj"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "livia",
+   "liviaj",
+   "liviat"
+  ],
+  "words": "Então ela me copiou.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s180",
+  "take": "s179",
+  "start": 411.3,
+  "end": 414.1,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "livia",
+   "liviaj",
+   "liviat"
+  ],
+  "words": "Primeiro, para provar que qualquer um aprende",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s181",
+  "take": "s179",
+  "start": 414.1,
+  "end": 415.46,
+  "set": "CARTORIO",
+  "tod": "day",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "livia",
+   "liviaj",
+   "liviat"
+  ],
+  "words": "a ser outra pessoa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s182",
+  "take": "s182",
+  "start": 415.46,
+  "end": 417.86,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "isca",
+  "characters": [],
+  "words": "Segundo, para armar a isca.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s183",
+  "take": "s183",
+  "start": 417.86,
+  "end": 421.14,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "ficha",
+  "characters": [],
+  "words": "O papel que ela assinou lá embaixo era uma ficha de teste,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s184",
+  "take": "s184",
+  "start": 421.14,
+  "end": 422.42,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "ficha_sem",
+  "characters": [],
+  "words": "sem valor nenhum.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s185",
+  "take": "s185",
+  "start": 422.42,
+  "end": 424.82,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "professora",
+   "policial"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "liviaj",
+   "policial",
+   "professora"
+  ],
+  "words": "Uma colega separou o teste para a polícia",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s186",
+  "take": "s185",
+  "start": 424.82,
+  "end": 428.72,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "policial"
+  ],
+  "size": "MCU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "liviaj",
+   "policial",
+   "professora"
+  ],
+  "words": "ver com os próprios olhos uma desconhecida passar por mim.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s187",
+  "take": "s187",
+  "start": 428.72,
+  "end": 431.2,
+  "set": "CARTORIO",
+  "tod": "golden",
+  "subject": [
+   "liviaj"
+  ],
+  "size": "CU",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "liviaj",
+   "policial",
+   "professora"
+  ],
+  "words": "As três batidinhas nunca existiram.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s188",
+  "take": "s188",
+  "start": 431.2,
+  "end": 434.14,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "tres",
+  "characters": [],
+  "words": "Eu inventei e só mostrei para um suspeito.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s189",
+  "take": "s189",
+  "start": 434.14,
+  "end": 439.18,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador"
+  ],
+  "words": "O Caio, caprichoso, achou que tinha deixado escapar um detalhe meu. E",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s190",
+  "take": "s189",
+  "start": 439.18,
+  "end": 442.94,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador"
+  ],
+  "words": "treinou uma mentira que só podia ter aprendido com ela.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s191",
+  "take": "s191",
+  "start": 442.94,
+  "end": 444.22,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "camera",
+  "characters": [],
+  "words": "A câmera gravou,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s192",
+  "take": "s192",
+  "start": 444.22,
+  "end": 445.82,
+  "set": "SALA",
+  "tod": "workshop",
+  "subject": [
+   "comprador"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "comprador"
+  ],
+  "words": "o comprador confirmou,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s193",
+  "take": "s193",
+  "start": 445.82,
+  "end": 448.78,
+  "set": "FACHADA",
+  "tod": "golden",
+  "subject": [
+   "caioc",
+   "policial"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "policial"
+  ],
+  "words": "e o meu melhor amigo saiu algemado.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s194",
+  "take": "s193",
+  "start": 448.78,
+  "end": 452.04,
+  "set": "FACHADA",
+  "tod": "golden",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "policial"
+  ],
+  "words": "Na porta, ele ainda tentou sorrir do meu jeito.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s195",
+  "take": "s195",
+  "start": 452.04,
+  "end": 454.34,
+  "set": "FACHADA",
+  "tod": "golden",
+  "subject": [
+   "caioc"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "davip",
+   "policial"
+  ],
+  "words": "Eu te conheço melhor do que ela.",
+  "speaker": "CAIO"
+ },
+ {
+  "id": "s196",
+  "take": "s196",
+  "start": 454.34,
+  "end": 457.62,
+  "set": "FACHADA",
+  "tod": "golden",
+  "subject": [
+   "davip"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caioc",
+   "davip",
+   "policial"
+  ],
+  "words": "Conhece. E olha o que você fez com isso.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s197",
+  "take": "s197",
+  "start": 457.62,
+  "end": 460.5,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Mais tarde, Lívia me entrega o caderno,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s198",
+  "take": "s198",
+  "start": 460.5,
+  "end": 462.56,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "ultima",
+  "characters": [],
+  "words": "aberto na última página.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s199",
+  "take": "s199",
+  "start": 462.56,
+  "end": 465.66,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Só teve uma coisa que eu não consegui copiar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s200",
+  "take": "s199",
+  "start": 465.66,
+  "end": 467.08,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "davi"
+  ],
+  "size": "CU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "A assinatura?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s201",
+  "take": "s199",
+  "start": 467.08,
+  "end": 469.14,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "liviat"
+  ],
+  "size": "CU",
+  "move": "pan",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "O jeito que você me olha.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s202",
+  "take": "s202",
+  "start": 469.14,
+  "end": 472.02,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "set:PRACA"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Se essa história te prendeu, segue o canal,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s203",
+  "take": "s202",
+  "start": 472.02,
+  "end": 474.98,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "dolly",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "porque tem gente que merece ser notada.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s204",
+  "take": "s204",
+  "start": 474.98,
+  "end": 476.82,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "caio"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "O Caio passou três anos me",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s205",
+  "take": "s204",
+  "start": 476.82,
+  "end": 478.98,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "davi",
+   "caio"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "caio",
+   "davi"
+  ],
+  "words": "estudando para tomar o que era meu.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s206",
+  "take": "s206",
+  "start": 478.98,
+  "end": 482.42,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "liviat"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Lívia passou cinco dias para ninguém conseguir.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s207",
+  "take": "s207",
+  "start": 482.42,
+  "end": 484.82,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "duas",
+  "characters": [],
+  "words": "Os dois sabiam imitar a minha letra.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s208",
+  "take": "s208",
+  "start": 484.82,
+  "end": 487.54,
+  "set": "INS",
+  "tod": "day",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "nome",
+  "characters": [],
+  "words": "Só um sabia o valor do meu nome.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s209",
+  "take": "s209",
+  "start": 487.54,
+  "end": 490.1,
+  "set": "CASA",
+  "tod": "workshop",
+  "subject": [
+   "caio"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "caio"
+  ],
+  "words": "Quem quer te roubar repara em tudo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s210",
+  "take": "s210",
+  "start": 490.1,
+  "end": 491.78,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "liviat"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Quem te ama também.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s211",
+  "take": "s210",
+  "start": 491.78,
+  "end": 494.34,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "A diferença é o que faz depois.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s212",
+  "take": "s212",
+  "start": 494.34,
+  "end": 496.98,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "davi"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "Você contaria para alguém que está te copiando,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s213",
+  "take": "s212",
+  "start": 496.98,
+  "end": 499.34,
+  "set": "PRACA",
+  "tod": "golden",
+  "subject": [
+   "davi",
+   "liviat"
+  ],
+  "size": "MS",
+  "move": "pullpush",
+  "insert": null,
+  "characters": [
+   "davi",
+   "liviat"
+  ],
+  "words": "ou ficaria até descobrir por quê?",
+  "speaker": "NARRADOR"
+ }
+]
