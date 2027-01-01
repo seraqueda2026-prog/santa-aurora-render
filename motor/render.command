@@ -9,7 +9,7 @@ VIDS=($(ls -d src/videos/[0-9]*/ | xargs -n1 basename))
 echo "Videos:"; for i in "${!VIDS[@]}"; do echo "  $((i+1))) ${VIDS[$i]}"; done
 if [ ${#VIDS[@]} -eq 1 ]; then n=1; else read -p "Which video? " n; fi
 export VIDEO=${VIDS[$((n-1))]}
-echo "== checks =="; npx tsx --tsconfig src/videos/$VIDEO/tsconfig.json src/engine/check/gates.ts || { echo "CHECKS FAILED - send this window to Claude."; read -p "Press Enter"; exit 1; }
+echo "== checks =="; npx tsx --tsconfig src/videos/$VIDEO/tsconfig.json src/engine/check/gates.ts || { echo "CHECKS FAILED - see the messages above."; read -p "Press Enter"; exit 1; }
 echo "LIGHT:  1) Lite  (soft premium light + colour)   2) Full  (Lite + face shading + brush line weight)   3) Both (to compare)"
 read -p "Choose 1, 2 or 3: " lk
 case "$lk" in 2) LOOKS="full";; 3) LOOKS="lite full";; *) LOOKS="lite";; esac

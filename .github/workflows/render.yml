@@ -15,7 +15,7 @@ jobs:
     env:
       VIDEO: "10_santa_aurora"
       REMOTION_LOOK: "lite"
-      TOTAL: "18225"
+      TOTAL: "18208"
       PARTS: "12"
     steps:
       - uses: actions/checkout@v4
@@ -32,7 +32,7 @@ jobs:
           E=$(( S + SIZE - 1 ))
           if [ $E -ge $TOTAL ]; then E=$((TOTAL-1)); fi
           mkdir -p out
-          npx remotion render src/index.ts Video out/part_${{ matrix.part }}.mp4 --frames=$S-$E --codec=h264 --crf=18 --concurrency=4 --timeout=600000
+          npx remotion render src/index.ts Video out/part_${{ matrix.part }}.mp4 --frames=$S-$E --codec=h264 --crf=18 --gl=swangle --concurrency=4 --timeout=600000
       - uses: actions/upload-artifact@v4
         with:
           name: part-${{ matrix.part }}
