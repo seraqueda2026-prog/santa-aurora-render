@@ -106,7 +106,7 @@ const INS: Record<string, Draw> = {
     const desk = (x: number) => { box(g, x - 130, 545, 260, 34, '#c8945a', 10, 8); for (const sx of [-105, 105]) line(g, [[x + sx, 575], [x + sx, 690]], '#5a3a24', 20); };
     person(g, 430, 660, 1.05, 'davi', {arms: [[-70, -130], [80, -130]]}); person(g, 1120, 660, 1.05, 'lia', {wet: true, arms: [[-50, -130], [50, -130]]}); desk(430); desk(1120);
     box(g, 370, 505, 120, 42, '#6a3a9a', 6, 6);
-    if (p > 0.3) { title(g, 'SEM CELULAR', 480, 40, '#fff', 800); } if (p > 0.55) title(g, 'SEM CADERNO', 550, 40, '#fff', 800); if (p > 0.75) title(g, 'CABELO MOLHADO', 170, 32, '#7fd8ff', 1320); },
+    if (p > 0.3) { title(g, 'SEM CELULAR', 480, 40, '#fff', 800); } if (p > 0.55) title(g, 'SEM CADERNO', 550, 40, '#fff', 800); if (p > 0.75) title(g, 'CABELO MOLHADO', 620, 40, '#7fd8ff'); },
   cafe: (g, t, p, lf) => { g.fillStyle = vgrad(g, H, [[0, '#ffd8a0'], [1, '#e8a878']]); g.fillRect(0, 0, W, H); box(g, 980, 120, 420, 300, '#bfe4ff', 12, 12); line(g, [[1190, 120], [1190, 420]], INK, 10); oval(g, 1100, 210, 46, 46, '#fff3b0', 0); box(g, -20, 560, 1640, 380, '#8a5a3a', 0, 9); box(g, -20, 550, 1640, 40, '#d8b080', 6, 8);
     person(g, 620, 700, 1.5, 'mae', {mouth: lf % 16 < 9, closed: true, arms: [[-80, -110], [150, -180]]});
     box(g, 900, 430, 150, 130, '#c8ced8', 28, 9); line(g, [[1050, 460], [1110, 420]], INK, 24); box(g, 1150, 490, 100, 70, '#fbf7ee', 22, 8);
