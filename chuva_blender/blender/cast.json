@@ -1,0 +1,519 @@
+{
+ "SK": {
+  "T": 0.18,
+  "S": 0.18,
+  "FH": 0.035,
+  "HX": 0.06,
+  "NECK": 0.49,
+  "HC": 0.205,
+  "SX": 0.135,
+  "SY": 0.375,
+  "UA": 0.215,
+  "FA": 0.2,
+  "RX": 0.258,
+  "RY": 0.252,
+  "TOP": 0.56,
+  "BOT": 0.075
+ },
+ "FACE": "#fdf9f6",
+ "cast": {
+  "dv": {
+   "look": {
+    "skin": "#c98e68",
+    "hair": "#1d1512",
+    "hairStyle": "curly",
+    "outfit": "jacket",
+    "main": "#2f8f6a",
+    "second": "#f6d25a",
+    "accent": "#f2b234",
+    "pants": "#35507c",
+    "sleeve": "#2f8f6a",
+    "shoe": "#2a6fc8"
+   },
+   "shape": {
+    "w": 1,
+    "h": 0.99,
+    "jaw": -0.02,
+    "sq": 2.1,
+    "sk": 0.03,
+    "lean": -0.012,
+    "tilt": 0
+   },
+   "sack": {
+    "t": 0.1512,
+    "m": 0.182532,
+    "my": 0.55,
+    "b": 0.151536,
+    "us": 0.32,
+    "ub": 0.2,
+    "hem": 0,
+    "lean": -0.012,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "lv": {
+   "look": {
+    "skin": "#f0c6a0",
+    "hair": "#9c3f1d",
+    "hairStyle": "long",
+    "fem": true,
+    "outfit": "jacket",
+    "main": "#e2a72e",
+    "second": "#fbf6ea",
+    "accent": "#b2512a",
+    "pants": "#3e5c8c",
+    "sleeve": "#e2a72e",
+    "scale": 0.96,
+    "shoe": "#f4ead6"
+   },
+   "shape": {
+    "w": 1,
+    "h": 0.99,
+    "jaw": -0.06,
+    "sq": 2,
+    "sk": -0.03,
+    "lean": 0.014,
+    "tilt": 0
+   },
+   "sack": {
+    "t": 0.1512,
+    "m": 0.182532,
+    "my": 0.55,
+    "b": 0.151536,
+    "us": 0.32,
+    "ub": 0.2,
+    "hem": 0,
+    "lean": 0.014,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "cida": {
+   "look": {
+    "skin": "#c99272",
+    "hair": "#a59a96",
+    "hairStyle": "bun",
+    "fem": true,
+    "outfit": "dress",
+    "main": "#2f7488",
+    "second": "#f6efe0",
+    "accent": "#1f4e5e",
+    "dots": "#8fc0c8",
+    "scale": 0.93,
+    "shoe": "#5a3a2a"
+   },
+   "shape": {
+    "w": 1.02,
+    "h": 0.96,
+    "jaw": 0.12,
+    "sq": 2.05,
+    "sk": -0.02,
+    "lean": 0.018,
+    "tilt": 0
+   },
+   "sack": {
+    "t": 0.133056,
+    "m": 0.214032,
+    "my": 0.97,
+    "b": 0.2184,
+    "us": 0.24,
+    "ub": 0.03,
+    "hem": 0.016,
+    "lean": 0.018,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "cidaj": {
+   "look": {
+    "skin": "#c99272",
+    "hair": "#2a1a14",
+    "hairStyle": "wave",
+    "fem": true,
+    "outfit": "dress",
+    "main": "#2f7488",
+    "second": "#f6efe0",
+    "accent": "#1f4e5e",
+    "dots": "#8fc0c8",
+    "scale": 0.95,
+    "shoe": "#5a3a2a"
+   },
+   "shape": {
+    "w": 1,
+    "h": 0.98,
+    "jaw": -0.04,
+    "sq": 2.05,
+    "sk": -0.02,
+    "lean": 0.012,
+    "tilt": 0
+   },
+   "sack": {
+    "t": 0.133056,
+    "m": 0.214032,
+    "my": 0.97,
+    "b": 0.2184,
+    "us": 0.24,
+    "ub": 0.03,
+    "hem": 0.016,
+    "lean": 0.012,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "corretor": {
+   "look": {
+    "skin": "#f2d0b0",
+    "hair": "#5a4632",
+    "hairStyle": "part",
+    "glasses": true,
+    "outfit": "suit",
+    "main": "#4a4e8a",
+    "second": "#f4f4f8",
+    "accent": "#c8334a",
+    "pants": "#34365a",
+    "shoe": "#1a1618"
+   },
+   "shape": {
+    "w": 0.99,
+    "h": 1,
+    "jaw": -0.03,
+    "sq": 2.25,
+    "sk": 0.02,
+    "lean": 0,
+    "tilt": 0.06
+   },
+   "sack": {
+    "t": 0.1512,
+    "m": 0.179088,
+    "my": 0.6,
+    "b": 0.16358999999999999,
+    "us": 0.2,
+    "ub": 0.07,
+    "hem": 0.006,
+    "lean": 0,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "vendedor": {
+   "look": {
+    "skin": "#a8714e",
+    "hair": "#17100c",
+    "hairStyle": "part",
+    "outfit": "vest",
+    "main": "#3f6fb0",
+    "second": "#f4f0e6",
+    "accent": "#e8c04a",
+    "pants": "#3a3a48",
+    "shoe": "#1a1618",
+    "glasses": true
+   },
+   "shape": {
+    "w": 1.03,
+    "h": 0.98,
+    "jaw": 0.08,
+    "sq": 2.3,
+    "sk": 0,
+    "lean": 0,
+    "tilt": 0
+   },
+   "sack": {
+    "t": 0.148176,
+    "m": 0.175644,
+    "my": 0.58,
+    "b": 0.15498,
+    "us": 0.26,
+    "ub": 0.16,
+    "hem": 0.004,
+    "lean": 0,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "motoqueiro": {
+   "look": {
+    "skin": "#e2b48e",
+    "hair": "#4a2a16",
+    "hairStyle": "slick",
+    "mustache": true,
+    "outfit": "overalls",
+    "main": "#e8e0d0",
+    "second": "#c8432a",
+    "accent": "#f2b234",
+    "hat": "cap",
+    "hatCol": "#2a2a34",
+    "shoe": "#2a1d1a",
+    "wide": 1.1
+   },
+   "shape": {
+    "w": 1.05,
+    "h": 0.97,
+    "jaw": 0.12,
+    "sq": 2.45,
+    "sk": 0.02,
+    "lean": 0,
+    "tilt": -0.1
+   },
+   "sack": {
+    "t": 0.1729728,
+    "m": 0.198891,
+    "my": 0.45,
+    "b": 0.17047800000000002,
+    "us": 0.17,
+    "ub": 0.14,
+    "hem": 0.004,
+    "lean": 0,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "padeiro": {
+   "look": {
+    "skin": "#eab894",
+    "hair": "#c8c0b8",
+    "hairStyle": "part",
+    "mustache": true,
+    "outfit": "pijama",
+    "main": "#8fc4e8",
+    "second": "#f6f4ee",
+    "accent": "#3f6fa8",
+    "pants": "#8fc4e8",
+    "sleeve": "#8fc4e8",
+    "hat": "gorro",
+    "hatCol": "#c8506a",
+    "hatBand": "#f6f4ee",
+    "wide": 1.14,
+    "shoe": "#b86a5a"
+   },
+   "shape": {
+    "w": 1.05,
+    "h": 0.97,
+    "jaw": 0.16,
+    "sq": 2.15,
+    "sk": 0,
+    "lean": 0.01,
+    "tilt": 0.12
+   },
+   "sack": {
+    "t": 0.17236799999999997,
+    "m": 0.20808647999999996,
+    "my": 0.55,
+    "b": 0.17275103999999997,
+    "us": 0.32,
+    "ub": 0.2,
+    "hem": 0,
+    "lean": 0.01,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "joalheira": {
+   "look": {
+    "skin": "#f4d6bc",
+    "hair": "#14101a",
+    "hairStyle": "bob",
+    "fem": true,
+    "outfit": "suit",
+    "main": "#2b2a38",
+    "second": "#f4ead6",
+    "accent": "#c8a24a",
+    "pants": "#24232e",
+    "shoe": "#1a1618",
+    "scale": 0.96
+   },
+   "shape": {
+    "w": 1,
+    "h": 0.98,
+    "jaw": -0.04,
+    "sq": 2.05,
+    "sk": -0.02,
+    "lean": -0.012,
+    "tilt": 0
+   },
+   "sack": {
+    "t": 0.1512,
+    "m": 0.179088,
+    "my": 0.6,
+    "b": 0.16358999999999999,
+    "us": 0.2,
+    "ub": 0.07,
+    "hem": 0.006,
+    "lean": -0.012,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "garcom": {
+   "look": {
+    "skin": "#e2b48e",
+    "hair": "#1e1612",
+    "hairStyle": "part",
+    "mustache": true,
+    "apron": true,
+    "outfit": "suit",
+    "main": "#2b2a33",
+    "second": "#f8f4ea",
+    "accent": "#b2391f",
+    "pants": "#24232a",
+    "shoe": "#1a1618"
+   },
+   "shape": {
+    "w": 1.05,
+    "h": 0.97,
+    "jaw": 0.12,
+    "sq": 2.45,
+    "sk": 0.02,
+    "lean": 0,
+    "tilt": -0.13
+   },
+   "sack": {
+    "t": 0.1512,
+    "m": 0.179088,
+    "my": 0.6,
+    "b": 0.16358999999999999,
+    "us": 0.2,
+    "ub": 0.07,
+    "hem": 0.006,
+    "lean": 0,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "c1": {
+   "look": {
+    "skin": "#e2b48e",
+    "hair": "#2a1f1a",
+    "hairStyle": "part",
+    "outfit": "vest",
+    "main": "#3f7ab8",
+    "second": "#f4ead6",
+    "accent": "#c8432a",
+    "pants": "#4a4038",
+    "shoe": "#2a1d1a"
+   },
+   "shape": {
+    "w": 1.05,
+    "h": 0.97,
+    "jaw": 0.12,
+    "sq": 2.45,
+    "sk": 0.02,
+    "lean": 0,
+    "tilt": -0.13
+   },
+   "sack": {
+    "t": 0.148176,
+    "m": 0.175644,
+    "my": 0.58,
+    "b": 0.15498,
+    "us": 0.26,
+    "ub": 0.16,
+    "hem": 0.004,
+    "lean": 0,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "c2": {
+   "look": {
+    "skin": "#f7dcc4",
+    "hair": "#c8882a",
+    "hairStyle": "bob",
+    "outfit": "dress",
+    "main": "#e8a23a",
+    "second": "#fbf6ea",
+    "accent": "#a86a1a",
+    "shoe": "#4a2418"
+   },
+   "shape": {
+    "w": 1,
+    "h": 0.98,
+    "jaw": -0.04,
+    "sq": 2.05,
+    "sk": -0.03,
+    "lean": -0.014,
+    "tilt": 0.18
+   },
+   "sack": {
+    "t": 0.133056,
+    "m": 0.214032,
+    "my": 0.97,
+    "b": 0.2184,
+    "us": 0.24,
+    "ub": 0.03,
+    "hem": 0.016,
+    "lean": -0.014,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "c3": {
+   "look": {
+    "skin": "#c98e68",
+    "hair": "#1e1612",
+    "hairStyle": "bun",
+    "outfit": "dress",
+    "main": "#2f9a8a",
+    "second": "#fbf6ea",
+    "accent": "#1f6a60",
+    "dots": "#bfe8e0",
+    "shoe": "#2a1d1a"
+   },
+   "shape": {
+    "w": 1,
+    "h": 0.99,
+    "jaw": -0.06,
+    "sq": 2,
+    "sk": -0.03,
+    "lean": 0.018,
+    "tilt": 0
+   },
+   "sack": {
+    "t": 0.133056,
+    "m": 0.214032,
+    "my": 0.97,
+    "b": 0.2184,
+    "us": 0.24,
+    "ub": 0.03,
+    "hem": 0.016,
+    "lean": 0.018,
+    "fr": 0,
+    "bk": 0
+   }
+  },
+  "c7": {
+   "look": {
+    "skin": "#a8714e",
+    "hair": "#17100c",
+    "hairStyle": "part",
+    "outfit": "vest",
+    "main": "#e8c04a",
+    "second": "#fbf6ea",
+    "accent": "#2f6f9a",
+    "pants": "#2c3449",
+    "shoe": "#1a1618"
+   },
+   "shape": {
+    "w": 0.99,
+    "h": 1,
+    "jaw": -0.03,
+    "sq": 2.2,
+    "sk": -0.04,
+    "lean": 0.022,
+    "tilt": -0.08
+   },
+   "sack": {
+    "t": 0.148176,
+    "m": 0.175644,
+    "my": 0.58,
+    "b": 0.15498,
+    "us": 0.26,
+    "ub": 0.16,
+    "hem": 0.004,
+    "lean": 0.022,
+    "fr": 0,
+    "bk": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,4631 @@
+[
+ {
+  "id": "s001",
+  "take": "s001",
+  "block": 0,
+  "start": 0.0,
+  "end": 2.2,
+  "set": "QUARTO",
+  "subject": [
+   "set:QUARTO",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Davi acordou às oito da manhã com o",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s002",
+  "take": "s002",
+  "block": 0,
+  "start": 2.2,
+  "end": 2.96,
+  "set": "QUARTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "próprio quarto",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s003",
+  "take": "s002",
+  "block": 0,
+  "start": 2.96,
+  "end": 4.725,
+  "set": "QUARTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "chovendo dinheiro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s004",
+  "take": "s004",
+  "block": 1,
+  "start": 4.725,
+  "end": 7.765,
+  "set": "QUARTO",
+  "subject": [
+   "set:QUARTO",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Notas desciam do teto e cobriam o chão.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s005",
+  "take": "s005",
+  "block": 1,
+  "start": 7.765,
+  "end": 9.705,
+  "set": "QUARTO",
+  "subject": [
+   "set:QUARTO",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Sobre a cabeça dele, um contador",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s005b",
+  "take": "s005b",
+  "block": 1,
+  "start": 9.705,
+  "end": 11.565,
+  "set": "QUARTO",
+  "subject": [
+   "set:QUARTO",
+   "dv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "brilhava.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s006",
+  "take": "s006",
+  "block": 2,
+  "start": 11.565,
+  "end": 15.895,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam um bilhão de reais. Restam vinte e quatro horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s007",
+  "take": "s007",
+  "block": 3,
+  "start": 15.895,
+  "end": 17.555,
+  "set": "QUARTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Mãe! Corre aqui! Tá",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s008",
+  "take": "s007",
+  "block": 3,
+  "start": 17.555,
+  "end": 19.105,
+  "set": "QUARTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "chovendo dinheiro!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s009",
+  "take": "s009",
+  "block": 4,
+  "start": 19.105,
+  "end": 22.455,
+  "set": "QUARTO",
+  "subject": [
+   "set:QUARTO",
+   "dv",
+   "cida"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Dona Cida, de cinquenta e oito anos, atravessou a chuva",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s010",
+  "take": "s010",
+  "block": 4,
+  "start": 22.455,
+  "end": 24.585,
+  "set": "QUARTO",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "sem olhar para nenhuma nota.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s011",
+  "take": "s010",
+  "block": 5,
+  "start": 24.585,
+  "end": 26.765,
+  "set": "QUARTO",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Chovendo é a sua cueca no chão.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s012",
+  "take": "s012",
+  "block": 5,
+  "start": 26.765,
+  "end": 28.165,
+  "set": "QUARTO",
+  "subject": [
+   "dv",
+   "cida"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Levanta.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s013",
+  "take": "s013",
+  "block": 6,
+  "start": 28.165,
+  "end": 32.625,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "regra",
+  "characters": [],
+  "words": "Uma voz avisou: gaste tudo, sem doar nem destruir.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s014",
+  "take": "s014",
+  "block": 6,
+  "start": 32.625,
+  "end": 36.015,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "apaga",
+  "characters": [],
+  "words": "Cada compra apaga uma lembrança sua em quem você ama.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s015",
+  "take": "s015",
+  "block": 7,
+  "start": 36.015,
+  "end": 42.025,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "perde",
+  "characters": [],
+  "words": "Se sobrar um único real, ele perde tudo o que comprou. E Dona Cida perde a casa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s016",
+  "take": "s016",
+  "block": 8,
+  "start": 42.025,
+  "end": 44.505,
+  "set": "BANCO",
+  "subject": [
+   "set:BANCO",
+   "lv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Lívia, sua namorada de vinte e seis anos,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s017",
+  "take": "s017",
+  "block": 8,
+  "start": 44.505,
+  "end": 46.785,
+  "set": "BANCO",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "também corria o risco de esquecê-lo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s018",
+  "take": "s018",
+  "block": 9,
+  "start": 46.785,
+  "end": 49.045,
+  "set": "QUARTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Davi, de vinte e sete, apertou o",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s019",
+  "take": "s019",
+  "block": 9,
+  "start": 49.045,
+  "end": 52.475,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "chaveiro",
+  "characters": [],
+  "words": "chaveiro com a moeda de um real furada que a mãe lhe deu.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s020",
+  "take": "s020",
+  "block": 10,
+  "start": 52.475,
+  "end": 53.815,
+  "set": "QUARTO",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Essa não se gasta nunca,",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s021",
+  "take": "s021",
+  "block": 10,
+  "start": 53.815,
+  "end": 54.655,
+  "set": "QUARTO",
+  "subject": [
+   "dv",
+   "cida"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "ouviu?",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s022",
+  "take": "s022",
+  "block": 11,
+  "start": 54.655,
+  "end": 56.355,
+  "set": "COZINHA",
+  "subject": [
+   "prop:geladeira"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [],
+  "words": "Na geladeira, uma polaroid",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s023",
+  "take": "s023",
+  "block": 11,
+  "start": 56.355,
+  "end": 60.185,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "mostrava Davi, a mãe e Lívia, rindo apertados.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s024",
+  "take": "s024",
+  "block": 12,
+  "start": 60.185,
+  "end": 63.335,
+  "set": "COZINHA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "No bolso, o caderninho azul de troco da padaria.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s025",
+  "take": "s025",
+  "block": 12,
+  "start": 63.335,
+  "end": 65.775,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "caderno",
+  "characters": [],
+  "words": "Sabia cada preço de cabeça.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s026",
+  "take": "s026",
+  "block": 13,
+  "start": 65.775,
+  "end": 67.765,
+  "set": "COZINHA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Isso só pode ser sonho.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s027",
+  "take": "s027",
+  "block": 13,
+  "start": 67.765,
+  "end": 68.795,
+  "set": "COZINHA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Vou testar.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s028",
+  "take": "s028",
+  "block": 14,
+  "start": 68.795,
+  "end": 71.075,
+  "set": "COZINHA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Na cozinha, ele tocou no celular e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s029",
+  "take": "s029",
+  "block": 14,
+  "start": 71.075,
+  "end": 74.385,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "celular",
+  "characters": [],
+  "words": "comprou um carro esportivo de quinhentos mil reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s030",
+  "take": "s030",
+  "block": 15,
+  "start": 74.385,
+  "end": 76.105,
+  "set": "QUINTAL",
+  "subject": [
+   "set:QUINTAL"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [],
+  "words": "O carro surgiu no quintal e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s031",
+  "take": "s031",
+  "block": 15,
+  "start": 76.105,
+  "end": 77.565,
+  "set": "QUINTAL",
+  "subject": [
+   "prop:carro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [],
+  "words": "esmagou o varal.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s032",
+  "take": "s032",
+  "block": 15,
+  "start": 77.565,
+  "end": 80.615,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Diante da geladeira, a mãe foi chamar o filho. Vem ver",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s034",
+  "take": "s034",
+  "block": 16,
+  "start": 80.615,
+  "end": 83.095,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "isso, mo... mo...",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s035",
+  "take": "s035",
+  "block": 17,
+  "start": 83.095,
+  "end": 84.355,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Ela travou.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s036",
+  "take": "s036",
+  "block": 17,
+  "start": 84.355,
+  "end": 88.545,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "apelido",
+  "characters": [],
+  "words": "Durante vinte e sete anos, tinha chamado Davi de Moedinha.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s037",
+  "take": "s037",
+  "block": 18,
+  "start": 88.545,
+  "end": 90.165,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Vem ver isso, Davi.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s038",
+  "take": "s038",
+  "block": 19,
+  "start": 90.165,
+  "end": 91.645,
+  "set": "COZINHA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Do que a senhora me chamou?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s039",
+  "take": "s039",
+  "block": 20,
+  "start": 91.645,
+  "end": 93.725,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Do seu nome, ué.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s040",
+  "take": "s040",
+  "block": 21,
+  "start": 93.725,
+  "end": 100.215,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam novecentos e noventa e nove milhões e quinhentos mil reais. Restam vinte e duas horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s041",
+  "take": "s041",
+  "block": 22,
+  "start": 100.215,
+  "end": 102.485,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "O primeiro problema foi o dinheiro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s042",
+  "take": "s042",
+  "block": 22,
+  "start": 102.485,
+  "end": 105.635,
+  "set": "SALA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Gastar sem poder dar um centavo é difícil.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s043",
+  "take": "s043",
+  "block": 23,
+  "start": 105.635,
+  "end": 107.305,
+  "set": "PREDIO",
+  "subject": [
+   "dv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Davi correu para o centro e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s044",
+  "take": "s044",
+  "block": 23,
+  "start": 107.305,
+  "end": 109.455,
+  "set": "IMOB",
+  "subject": [
+   "set:IMOB",
+   "dv",
+   "corretor"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "corretor",
+   "dv"
+  ],
+  "words": "entrou numa imobiliária de chinelo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s045",
+  "take": "s045",
+  "block": 24,
+  "start": 109.455,
+  "end": 111.395,
+  "set": "IMOB",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "corretor",
+   "dv"
+  ],
+  "words": "Quanto custa aquela cobertura?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s046",
+  "take": "s046",
+  "block": 25,
+  "start": 111.395,
+  "end": 112.835,
+  "set": "IMOB",
+  "subject": [
+   "corretor"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "corretor",
+   "dv"
+  ],
+  "words": "Mais do que você ganha em",
+  "speaker": "VENDEDOR"
+ },
+ {
+  "id": "s047",
+  "take": "s047",
+  "block": 25,
+  "start": 112.835,
+  "end": 114.775,
+  "set": "IMOB",
+  "subject": [
+   "dv",
+   "corretor"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "corretor",
+   "dv"
+  ],
+  "words": "mil anos, rapaz.",
+  "speaker": "VENDEDOR"
+ },
+ {
+  "id": "s048",
+  "take": "s048",
+  "block": 26,
+  "start": 114.775,
+  "end": 116.995,
+  "set": "IMOB",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "corretor",
+   "dv"
+  ],
+  "words": "Então me vende o prédio inteiro.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s049",
+  "take": "s049",
+  "block": 27,
+  "start": 116.995,
+  "end": 118.495,
+  "set": "IMOB",
+  "subject": [
+   "corretor"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "corretor",
+   "dv"
+  ],
+  "words": "O homem viu o saldo e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s050",
+  "take": "s050",
+  "block": 27,
+  "start": 118.495,
+  "end": 119.885,
+  "set": "IMOB",
+  "subject": [
+   "dv",
+   "corretor"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "corretor",
+   "dv"
+  ],
+  "words": "serviu até bolo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s051",
+  "take": "s051",
+  "block": 28,
+  "start": 119.885,
+  "end": 122.095,
+  "set": "PREDIO",
+  "subject": [
+   "set:PREDIO",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Por cento e vinte milhões de reais,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s051b",
+  "take": "s051b",
+  "block": 28,
+  "start": 122.095,
+  "end": 123.875,
+  "set": "PREDIO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "o prédio era de Davi. Do",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s052",
+  "take": "s052",
+  "block": 28,
+  "start": 123.875,
+  "end": 124.735,
+  "set": "PREDIO",
+  "subject": [
+   "prop:predio"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "elevador à",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s053",
+  "take": "s053",
+  "block": 28,
+  "start": 124.735,
+  "end": 125.615,
+  "set": "PREDIO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "antena.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s054",
+  "take": "s054",
+  "block": 29,
+  "start": 125.615,
+  "end": 127.575,
+  "set": "BANCO",
+  "subject": [
+   "set:BANCO",
+   "lv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Do outro lado da cidade, Lívia",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s055",
+  "take": "s055",
+  "block": 29,
+  "start": 127.575,
+  "end": 128.315,
+  "set": "BANCO",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "esqueceu o",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s056",
+  "take": "s056",
+  "block": 29,
+  "start": 128.315,
+  "end": 130.795,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "conheceram",
+  "characters": [],
+  "words": "dia em que os dois se conheceram.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s057",
+  "take": "s057",
+  "block": 30,
+  "start": 130.795,
+  "end": 137.035,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam oitocentos e setenta e nove milhões e quinhentos mil reais. Restam vinte horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s058",
+  "take": "s058",
+  "block": 31,
+  "start": 137.035,
+  "end": 138.615,
+  "set": "JOALHERIA",
+  "subject": [
+   "set:JOALHERIA",
+   "dv",
+   "joalheira"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "joalheira"
+  ],
+  "words": "Na joalheria, ele levou a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s059",
+  "take": "s059",
+  "block": 31,
+  "start": 138.615,
+  "end": 140.855,
+  "set": "JOALHERIA",
+  "subject": [
+   "prop:relogios"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "joalheira"
+  ],
+  "words": "coleção inteira de relógios de ouro por",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s060",
+  "take": "s060",
+  "block": 31,
+  "start": 140.855,
+  "end": 142.88,
+  "set": "JOALHERIA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "joalheira"
+  ],
+  "words": "oitenta milhões de reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s061",
+  "take": "s061",
+  "block": 32,
+  "start": 142.88,
+  "end": 145.14,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "cida"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Em casa, Dona Cida parou diante da",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s062",
+  "take": "s062",
+  "block": 32,
+  "start": 145.14,
+  "end": 146.81,
+  "set": "SALA",
+  "subject": [
+   "prop:bicicleta"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "velha bicicleta azul.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s063",
+  "take": "s063",
+  "block": 33,
+  "start": 146.81,
+  "end": 148.85,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Engraçado. Quem será que",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s064",
+  "take": "s064",
+  "block": 33,
+  "start": 148.85,
+  "end": 150.61,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "ensinou esse menino a pedalar?",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s065",
+  "take": "s065",
+  "block": 34,
+  "start": 150.61,
+  "end": 155.08,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "bicicleta",
+  "characters": [],
+  "words": "Tinha sido ela, correndo atrás dele até perder o chinelo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s066",
+  "take": "s066",
+  "block": 35,
+  "start": 155.08,
+  "end": 161.48,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam setecentos e noventa e nove milhões e quinhentos mil reais. Restam dezoito horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s067",
+  "take": "s067",
+  "block": 36,
+  "start": 161.48,
+  "end": 162.96,
+  "set": "PORTO",
+  "subject": [
+   "set:PORTO",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "No porto, ele comprou um",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s068",
+  "take": "s068",
+  "block": 36,
+  "start": 162.96,
+  "end": 164.14,
+  "set": "PORTO",
+  "subject": [
+   "prop:iate"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "iate gigante de",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s069",
+  "take": "s069",
+  "block": 36,
+  "start": 164.14,
+  "end": 166.87,
+  "set": "PORTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "duzentos e cinquenta milhões de reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s070",
+  "take": "s070",
+  "block": 37,
+  "start": 166.87,
+  "end": 169.39,
+  "set": "PORTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "O celular tocou no mesmo instante.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s071",
+  "take": "s071",
+  "block": 38,
+  "start": 169.39,
+  "end": 172.05,
+  "set": "BANCO",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Amor, a gente tinha alguma promessa?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s072",
+  "take": "s072",
+  "block": 38,
+  "start": 172.05,
+  "end": 173.82,
+  "set": "BANCO",
+  "subject": [
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Sinto um buraco aqui.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s073",
+  "take": "s073",
+  "block": 39,
+  "start": 173.82,
+  "end": 174.96,
+  "set": "PORTO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Tinha. De",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s074",
+  "take": "s074",
+  "block": 39,
+  "start": 174.96,
+  "end": 177.359,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "promessa",
+  "characters": [],
+  "words": "nunca esconder nada um do outro.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s075",
+  "take": "s075",
+  "block": 40,
+  "start": 177.359,
+  "end": 180.159,
+  "set": "BANCO",
+  "subject": [
+   "lv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Sério? Não lembro disso.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s076",
+  "take": "s076",
+  "block": 41,
+  "start": 180.159,
+  "end": 186.479,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam quinhentos e quarenta e nove milhões e quinhentos mil reais. Restam dezesseis horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s077",
+  "take": "s077",
+  "block": 42,
+  "start": 186.479,
+  "end": 187.439,
+  "set": "NOITE",
+  "subject": [
+   "set:NOITE",
+   "dv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Davi anotou no",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s078",
+  "take": "s078",
+  "block": 42,
+  "start": 187.439,
+  "end": 198.249,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "caderno",
+  "characters": [],
+  "words": "caderninho o que já tinha destruído. O apelido Moedinha. A aula de bicicleta da Dona Cida. O dia em que conheci Lívia Santos. A nossa promessa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s079",
+  "take": "s079",
+  "block": 44,
+  "start": 198.249,
+  "end": 199.239,
+  "set": "NOITE",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Nesse ritmo,",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s080",
+  "take": "s080",
+  "block": 44,
+  "start": 199.239,
+  "end": 201.549,
+  "set": "NOITE",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "minha mãe vai esquecer que eu sou filho dela.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s081",
+  "take": "s081",
+  "block": 45,
+  "start": 201.549,
+  "end": 204.469,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "cida"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Parar significava deixar a mãe sem teto.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s082",
+  "take": "s082",
+  "block": 45,
+  "start": 204.469,
+  "end": 206.329,
+  "set": "NOITE",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Então ele continuou.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s083",
+  "take": "s083",
+  "block": 46,
+  "start": 206.329,
+  "end": 208.909,
+  "set": "REST",
+  "subject": [
+   "set:REST",
+   "dv",
+   "garcom"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "c1",
+   "c2",
+   "dv",
+   "garcom"
+  ],
+  "words": "Fechou uma rede inteira de restaurantes por",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s084",
+  "take": "s084",
+  "block": 46,
+  "start": 208.909,
+  "end": 210.489,
+  "set": "REST",
+  "subject": [
+   "dv",
+   "garcom"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "garcom"
+  ],
+  "words": "sessenta milhões de reais,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s084b",
+  "take": "s084",
+  "block": 46,
+  "start": 210.489,
+  "end": 213.124,
+  "set": "REST",
+  "subject": [
+   "dv",
+   "garcom"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "dv",
+   "garcom"
+  ],
+  "words": "só para a própria festa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s085",
+  "take": "s085",
+  "block": 47,
+  "start": 213.124,
+  "end": 216.144,
+  "set": "REST",
+  "subject": [
+   "garcom"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "garcom"
+  ],
+  "words": "Parabéns, senhor! O que estamos comemorando?",
+  "speaker": "GARÇOM"
+ },
+ {
+  "id": "s086",
+  "take": "s086",
+  "block": 48,
+  "start": 216.144,
+  "end": 218.324,
+  "set": "REST",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "garcom"
+  ],
+  "words": "Nada. Só traz tudo.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s087",
+  "take": "s087",
+  "block": 49,
+  "start": 218.324,
+  "end": 220.104,
+  "set": "REST",
+  "subject": [
+   "set:REST",
+   "dv",
+   "garcom"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "c1",
+   "c2",
+   "dv",
+   "garcom"
+  ],
+  "words": "Enquanto os balões subiam,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s088",
+  "take": "s088",
+  "block": 49,
+  "start": 220.104,
+  "end": 221.104,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Dona Cida olhou a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s089",
+  "take": "s089",
+  "block": 49,
+  "start": 221.104,
+  "end": 222.904,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "foto da formatura do filho e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s090",
+  "take": "s090",
+  "block": 49,
+  "start": 222.904,
+  "end": 225.084,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "não entendeu a beca.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s091",
+  "take": "s091",
+  "block": 50,
+  "start": 225.084,
+  "end": 231.704,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam quatrocentos e oitenta e nove milhões e quinhentos mil reais. Restam quatorze horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s092",
+  "take": "s092",
+  "block": 51,
+  "start": 231.704,
+  "end": 234.184,
+  "set": "JOALHERIA",
+  "subject": [
+   "set:JOALHERIA",
+   "dv",
+   "joalheira"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "joalheira"
+  ],
+  "words": "Depois vieram as joias raras.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s093",
+  "take": "s093",
+  "block": 51,
+  "start": 234.184,
+  "end": 237.284,
+  "set": "JOALHERIA",
+  "subject": [
+   "prop:relogios"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "joalheira"
+  ],
+  "words": "Diamantes, esmeraldas e uma coroa antiga, por",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s094",
+  "take": "s094",
+  "block": 51,
+  "start": 237.284,
+  "end": 239.354,
+  "set": "JOALHERIA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "joalheira"
+  ],
+  "words": "noventa milhões de reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s095",
+  "take": "s095",
+  "block": 52,
+  "start": 239.354,
+  "end": 240.294,
+  "set": "BANCO",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Lívia perdeu a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s096",
+  "take": "s096",
+  "block": 52,
+  "start": 240.294,
+  "end": 245.164,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "onibus",
+  "characters": [],
+  "words": "primeira viagem dos dois, aquela de ônibus quebrado e pastel frio.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s097",
+  "take": "s097",
+  "block": 53,
+  "start": 245.164,
+  "end": 251.484,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam trezentos e noventa e nove milhões e quinhentos mil reais. Restam doze horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s098",
+  "take": "s098",
+  "block": 54,
+  "start": 251.484,
+  "end": 253.584,
+  "set": "TEATRO",
+  "subject": [
+   "set:TEATRO",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Davi comprou um teatro antigo, com",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s099",
+  "take": "s099",
+  "block": 54,
+  "start": 253.584,
+  "end": 255.364,
+  "set": "TEATRO",
+  "subject": [
+   "prop:piano"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "piano de cauda no palco, por",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s100",
+  "take": "s100",
+  "block": 54,
+  "start": 255.364,
+  "end": 257.774,
+  "set": "TEATRO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "quarenta e cinco milhões de reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s101",
+  "take": "s101",
+  "block": 55,
+  "start": 257.774,
+  "end": 259.664,
+  "set": "TEATRO",
+  "subject": [
+   "set:TEATRO",
+   "dv",
+   "cida"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Ela encostou numa tecla e tentou",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s102",
+  "take": "s102",
+  "block": 55,
+  "start": 259.664,
+  "end": 260.484,
+  "set": "TEATRO",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "cantarolar a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s103",
+  "take": "s103",
+  "block": 55,
+  "start": 260.484,
+  "end": 263.284,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "cancao",
+  "characters": [],
+  "words": "canção de ninar. Eu sabia uma canção.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s104",
+  "take": "s104",
+  "block": 56,
+  "start": 263.284,
+  "end": 265.024,
+  "set": "TEATRO",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Pra quem eu cantava?",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s105",
+  "take": "s105",
+  "block": 57,
+  "start": 265.024,
+  "end": 266.154,
+  "set": "TEATRO",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Pra mim, mãe.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s106",
+  "take": "s106",
+  "block": 58,
+  "start": 266.154,
+  "end": 268.134,
+  "set": "TEATRO",
+  "subject": [
+   "cida"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Tem certeza?",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s107",
+  "take": "s107",
+  "block": 59,
+  "start": 268.134,
+  "end": 274.564,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam trezentos e cinquenta e quatro milhões e quinhentos mil reais. Restam dez horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s108",
+  "take": "s108",
+  "block": 60,
+  "start": 274.564,
+  "end": 277.104,
+  "set": "SALA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "O novo problema era confiança.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s109",
+  "take": "s109",
+  "block": 60,
+  "start": 277.104,
+  "end": 278.404,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "dv",
+   "lv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Lívia chegou e viu a",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s110",
+  "take": "s110",
+  "block": 60,
+  "start": 278.404,
+  "end": 280.014,
+  "set": "SALA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "cara de culpa dele.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s111",
+  "take": "s111",
+  "block": 61,
+  "start": 280.014,
+  "end": 282.124,
+  "set": "SALA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "De onde veio esse dinheiro, Davi?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s112",
+  "take": "s112",
+  "block": 62,
+  "start": 282.124,
+  "end": 285.164,
+  "set": "SALA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Cada compra apaga vocês de mim. Se eu",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s113",
+  "take": "s113",
+  "block": 62,
+  "start": 285.164,
+  "end": 287.454,
+  "set": "SALA",
+  "subject": [
+   "dv",
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "parar, minha mãe perde a casa.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s114",
+  "take": "s114",
+  "block": 63,
+  "start": 287.454,
+  "end": 289.314,
+  "set": "SALA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Você acha que eu sou idiota?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s115",
+  "take": "s115",
+  "block": 64,
+  "start": 289.314,
+  "end": 290.614,
+  "set": "HANGAR",
+  "subject": [
+   "set:HANGAR",
+   "dv",
+   "lv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Para provar, pagou um",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s116",
+  "take": "s116",
+  "block": 64,
+  "start": 290.614,
+  "end": 292.894,
+  "set": "HANGAR",
+  "subject": [
+   "prop:jato"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "avião particular e uma volta ao mundo:",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s117",
+  "take": "s117",
+  "block": 64,
+  "start": 292.894,
+  "end": 295.634,
+  "set": "HANGAR",
+  "subject": [
+   "dv",
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "cento e dez milhões de reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s118",
+  "take": "s118",
+  "block": 65,
+  "start": 295.634,
+  "end": 298.384,
+  "set": "HANGAR",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Foi o pior erro. Lívia esqueceu por que",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s119",
+  "take": "s119",
+  "block": 65,
+  "start": 298.384,
+  "end": 299.724,
+  "set": "HANGAR",
+  "subject": [
+   "lv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "confiava nele.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s120",
+  "take": "s120",
+  "block": 66,
+  "start": 299.724,
+  "end": 300.954,
+  "set": "HANGAR",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Não sei se um dia eu",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s121",
+  "take": "s121",
+  "block": 66,
+  "start": 300.954,
+  "end": 302.254,
+  "set": "HANGAR",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "acreditei em você.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s122",
+  "take": "s122",
+  "block": 67,
+  "start": 302.254,
+  "end": 304.294,
+  "set": "SALA",
+  "subject": [
+   "dv",
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Ela deixou a chave sobre a mesa e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s123",
+  "take": "s123",
+  "block": 67,
+  "start": 304.294,
+  "end": 305.844,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "dv",
+   "lv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "foi embora.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s124",
+  "take": "s124",
+  "block": 68,
+  "start": 305.844,
+  "end": 312.094,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam duzentos e quarenta e quatro milhões e quinhentos mil reais. Restam oito horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s125",
+  "take": "s125",
+  "block": 69,
+  "start": 312.094,
+  "end": 313.914,
+  "set": "ESCOLA",
+  "subject": [
+   "set:ESCOLA",
+   "dv",
+   "vendedor"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "vendedor"
+  ],
+  "words": "Lojas fechando. Davi comprou",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s127",
+  "take": "s127",
+  "block": 69,
+  "start": 313.914,
+  "end": 316.994,
+  "set": "ESCOLA",
+  "subject": [
+   "dv",
+   "vendedor"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "vendedor"
+  ],
+  "words": "noventa e cinco milhões de reais em equipamentos",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s127b",
+  "take": "s127",
+  "block": 69,
+  "start": 316.994,
+  "end": 319.384,
+  "set": "ESCOLA",
+  "subject": [
+   "dv",
+   "vendedor"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "dv",
+   "vendedor"
+  ],
+  "words": "para escolas e hospitais do bairro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s128",
+  "take": "s128",
+  "block": 70,
+  "start": 319.384,
+  "end": 320.874,
+  "set": "ESCOLA",
+  "subject": [
+   "vendedor"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "vendedor"
+  ],
+  "words": "Vai tudo em seu nome?",
+  "speaker": "VENDEDOR"
+ },
+ {
+  "id": "s129",
+  "take": "s129",
+  "block": 71,
+  "start": 320.874,
+  "end": 321.994,
+  "set": "ESCOLA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "vendedor"
+  ],
+  "words": "Em meu nome.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s130",
+  "take": "s130",
+  "block": 71,
+  "start": 321.994,
+  "end": 324.164,
+  "set": "ESCOLA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "vendedor"
+  ],
+  "words": "Pelo menos um papel vai lembrar.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s131",
+  "take": "s131",
+  "block": 72,
+  "start": 324.164,
+  "end": 326.544,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "dv",
+   "cida"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Quando voltou para casa, a mãe segurava um",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s132",
+  "take": "s132",
+  "block": 72,
+  "start": 326.544,
+  "end": 328.824,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "retrato",
+  "characters": [],
+  "words": "retrato dele aos cinco anos.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s133",
+  "take": "s133",
+  "block": 73,
+  "start": 328.824,
+  "end": 330.344,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Que criança bonita.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s134",
+  "take": "s134",
+  "block": 73,
+  "start": 330.344,
+  "end": 332.624,
+  "set": "SALA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "É filho de algum vizinho?",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s135",
+  "take": "s135",
+  "block": 74,
+  "start": 332.624,
+  "end": 338.574,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam cento e quarenta e nove milhões e quinhentos mil reais. Restam seis horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s136",
+  "take": "s136",
+  "block": 75,
+  "start": 338.574,
+  "end": 340.594,
+  "set": "SALA",
+  "subject": [
+   "dv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Davi escorregou até o chão.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s137",
+  "take": "s137",
+  "block": 75,
+  "start": 340.594,
+  "end": 342.054,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "dv",
+   "lv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Então a porta abriu.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s138",
+  "take": "s138",
+  "block": 75,
+  "start": 342.054,
+  "end": 344.174,
+  "set": "SALA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Era Lívia, buscando um casaco.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s139",
+  "take": "s139",
+  "block": 76,
+  "start": 344.174,
+  "end": 347.714,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "Na polaroid, o rosto dele estava quase apagado.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s140",
+  "take": "s140",
+  "block": 77,
+  "start": 347.714,
+  "end": 350.124,
+  "set": "COZINHA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Essa foto estava normal de manhã.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s141",
+  "take": "s141",
+  "block": 78,
+  "start": 350.124,
+  "end": 354.084,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "Lívia encostou o dedo no papel. De dentro dele, ouviu a própria",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s142",
+  "take": "s142",
+  "block": 78,
+  "start": 354.084,
+  "end": 356.824,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "onibus",
+  "characters": [],
+  "words": "risada e o barulho do ônibus quebrado.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s143",
+  "take": "s143",
+  "block": 79,
+  "start": 356.824,
+  "end": 358.484,
+  "set": "COZINHA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "Davi, as lembranças não",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s144",
+  "take": "s144",
+  "block": 79,
+  "start": 358.484,
+  "end": 361.564,
+  "set": "COZINHA",
+  "subject": [
+   "lv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "lv"
+  ],
+  "words": "estão sumindo. Elas estão mudando de lugar.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s145",
+  "take": "s145",
+  "block": 80,
+  "start": 361.564,
+  "end": 365.144,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "A foto não estava desbotando. Estava ficando cheia.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s146",
+  "take": "s146",
+  "block": 80,
+  "start": 365.144,
+  "end": 368.564,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "dentro",
+  "characters": [],
+  "words": "Cada memória arrancada ia morar ali.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s147",
+  "take": "s147",
+  "block": 81,
+  "start": 368.564,
+  "end": 374.524,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam cento e quarenta e nove milhões e quinhentos mil reais. Restam cinco horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s148",
+  "take": "s148",
+  "block": 82,
+  "start": 374.524,
+  "end": 378.734,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "Lívia pegou o chaveiro e encostou a moeda furada na polaroid. Uma",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s149",
+  "take": "s149",
+  "block": 82,
+  "start": 378.734,
+  "end": 380.394,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "vozjovem",
+  "characters": [],
+  "words": "voz jovem escapou.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s150",
+  "take": "s150",
+  "block": 83,
+  "start": 380.394,
+  "end": 382.894,
+  "set": "ANTIGO",
+  "subject": [
+   "set:ANTIGO",
+   "cidaj"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cidaj"
+  ],
+  "words": "Era Dona Cida, muito mais nova, com um",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s151",
+  "take": "s151",
+  "block": 83,
+  "start": 382.894,
+  "end": 383.794,
+  "set": "ANTIGO",
+  "subject": [
+   "cidaj"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cidaj"
+  ],
+  "words": "bebê no colo,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s152",
+  "take": "s152",
+  "block": 83,
+  "start": 383.794,
+  "end": 386.554,
+  "set": "ANTIGO",
+  "subject": [
+   "cidaj"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cidaj"
+  ],
+  "words": "gritando num quarto onde chovia dinheiro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s153",
+  "take": "s153",
+  "block": 84,
+  "start": 386.554,
+  "end": 388.934,
+  "set": "ANTIGO",
+  "subject": [
+   "cidaj"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cidaj"
+  ],
+  "words": "Ela já tinha vivido o mesmo desafio.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s154",
+  "take": "s154",
+  "block": 84,
+  "start": 388.934,
+  "end": 391.374,
+  "set": "ANTIGO",
+  "subject": [
+   "set:ANTIGO",
+   "cidaj"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cidaj"
+  ],
+  "words": "Gastou tudo, salvou a casa e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s155",
+  "take": "s155",
+  "block": 84,
+  "start": 391.374,
+  "end": 393.594,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "pai",
+  "characters": [],
+  "words": "perdeu a lembrança do pai de Davi.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s156",
+  "take": "s156",
+  "block": 85,
+  "start": 393.594,
+  "end": 397.424,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "fura",
+  "characters": [],
+  "words": "Antes de esquecer, furou uma moeda e prometeu guardá-la.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s157",
+  "take": "s157",
+  "block": 86,
+  "start": 397.424,
+  "end": 399.804,
+  "set": "QUARTO",
+  "subject": [
+   "set:QUARTO",
+   "cida"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Por isso atravessou a chuva sem olhar.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s158",
+  "take": "s158",
+  "block": 86,
+  "start": 399.804,
+  "end": 403.204,
+  "set": "QUARTO",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida"
+  ],
+  "words": "Alguma parte dela ainda temia aquelas notas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s159",
+  "take": "s159",
+  "block": 87,
+  "start": 403.204,
+  "end": 408.309,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "dentro",
+  "characters": [],
+  "words": "E Moedinha não tinha morrido. O apelido estava ali dentro, esperando.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s160",
+  "take": "s160",
+  "block": 88,
+  "start": 408.309,
+  "end": 411.169,
+  "set": "COZINHA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "Eu ainda não lembro por que confiava em você. Mas",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s161",
+  "take": "s161",
+  "block": 88,
+  "start": 411.169,
+  "end": 412.959,
+  "set": "COZINHA",
+  "subject": [
+   "dv",
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv"
+  ],
+  "words": "estou vendo por que devo.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s162",
+  "take": "s162",
+  "block": 89,
+  "start": 412.959,
+  "end": 415.339,
+  "set": "PADRUA",
+  "subject": [
+   "set:PADRUA",
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "Os dois correram até a padaria. O",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s163",
+  "take": "s163",
+  "block": 89,
+  "start": 415.339,
+  "end": 418.619,
+  "set": "PADRUA",
+  "subject": [
+   "padeiro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "dono abriu a porta de pijama, quase dormindo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s164",
+  "take": "s164",
+  "block": 90,
+  "start": 418.619,
+  "end": 421.584,
+  "set": "PADRUA",
+  "subject": [
+   "padeiro"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "Reforma? A essa hora, menino?",
+  "speaker": "PADEIRO"
+ },
+ {
+  "id": "s165",
+  "take": "s165",
+  "block": 91,
+  "start": 421.584,
+  "end": 424.744,
+  "set": "PADRUA",
+  "subject": [
+   "dv",
+   "padeiro",
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "Davi pagou adiantado setenta milhões de reais pelo",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s166",
+  "take": "s166",
+  "block": 91,
+  "start": 424.744,
+  "end": 427.624,
+  "set": "PADRUA",
+  "subject": [
+   "prop:padaria"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "quarteirão e pela reforma completa.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s167",
+  "take": "s167",
+  "block": 92,
+  "start": 427.624,
+  "end": 430.129,
+  "set": "PADRUA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "Lívia olhou para ele e piscou.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s168",
+  "take": "s167",
+  "block": 93,
+  "start": 430.129,
+  "end": 432.769,
+  "set": "PADRUA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "Desculpa. Qual é mesmo o seu nome?",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s169",
+  "take": "s169",
+  "block": 94,
+  "start": 432.769,
+  "end": 434.149,
+  "set": "PADRUA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "Durou um instante.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s170",
+  "take": "s170",
+  "block": 94,
+  "start": 434.149,
+  "end": 436.419,
+  "set": "PADRUA",
+  "subject": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "lv",
+   "padeiro"
+  ],
+  "words": "Pareceu um ano.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s171",
+  "take": "s171",
+  "block": 95,
+  "start": 436.419,
+  "end": 441.734,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam setenta e nove milhões e quinhentos mil reais. Restam quatro horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s172",
+  "take": "s172",
+  "block": 96,
+  "start": 441.734,
+  "end": 443.024,
+  "set": "GARAGEM",
+  "subject": [
+   "set:GARAGEM",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "Um colecionador vendeu",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s173",
+  "take": "s173",
+  "block": 96,
+  "start": 443.024,
+  "end": 445.264,
+  "set": "GARAGEM",
+  "subject": [
+   "prop:carros"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "carros clássicos e tênis raros por",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s174",
+  "take": "s174",
+  "block": 96,
+  "start": 445.264,
+  "end": 447.294,
+  "set": "GARAGEM",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "quarenta milhões de reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s175",
+  "take": "s175",
+  "block": 97,
+  "start": 447.294,
+  "end": 449.474,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Em casa, a mãe ajeitou o cabelo e",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s176",
+  "take": "s176",
+  "block": 97,
+  "start": 449.474,
+  "end": 450.914,
+  "set": "COZINHA",
+  "subject": [
+   "dv",
+   "cida"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "puxou uma cadeira.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s177",
+  "take": "s177",
+  "block": 98,
+  "start": 450.914,
+  "end": 453.754,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Boa noite, moço. O senhor aceita um café?",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s178",
+  "take": "s178",
+  "block": 99,
+  "start": 453.754,
+  "end": 455.534,
+  "set": "COZINHA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Ela olhava para o filho como para um",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s179",
+  "take": "s179",
+  "block": 99,
+  "start": 455.534,
+  "end": 457.044,
+  "set": "COZINHA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "estranho educado.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s180",
+  "take": "s180",
+  "block": 100,
+  "start": 457.044,
+  "end": 460.114,
+  "set": "COZINHA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv"
+  ],
+  "words": "Aceito, sim. Obrigado, dona.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s181",
+  "take": "s181",
+  "block": 101,
+  "start": 460.114,
+  "end": 465.314,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam trinta e nove milhões e quinhentos mil reais. Restam duas horas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s182",
+  "take": "s182",
+  "block": 102,
+  "start": 465.314,
+  "end": 466.454,
+  "set": "FESTA",
+  "subject": [
+   "set:FESTA",
+   "dv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "c1",
+   "c2",
+   "c3",
+   "c7",
+   "dv"
+  ],
+  "words": "Ele bancou no cartão",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s183",
+  "take": "s183",
+  "block": 102,
+  "start": 466.454,
+  "end": 467.784,
+  "set": "FESTA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "jantar e shows para a rua inteira:",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s185",
+  "take": "s185",
+  "block": 102,
+  "start": 467.784,
+  "end": 470.534,
+  "set": "FESTA",
+  "subject": [
+   "set:FESTA",
+   "dv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "c1",
+   "c2",
+   "c3",
+   "c7",
+   "dv"
+  ],
+  "words": "trinta e nove milhões quatrocentos e cinquenta",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s185b",
+  "take": "s185b",
+  "block": 102,
+  "start": 470.534,
+  "end": 472.439,
+  "set": "FESTA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv"
+  ],
+  "words": "mil reais.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s186",
+  "take": "s186",
+  "block": 103,
+  "start": 472.439,
+  "end": 476.319,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "Na geladeira, a polaroid ficou quase branca.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s187",
+  "take": "s187",
+  "block": 104,
+  "start": 476.319,
+  "end": 479.989,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam cinquenta mil reais. Restam uma hora.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s188",
+  "take": "s188",
+  "block": 105,
+  "start": 479.989,
+  "end": 481.499,
+  "set": "LOJA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "motoqueiro"
+  ],
+  "words": "E veio a precisão.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s189",
+  "take": "s189",
+  "block": 105,
+  "start": 481.499,
+  "end": 484.129,
+  "set": "LOJA",
+  "subject": [
+   "set:LOJA",
+   "dv",
+   "motoqueiro"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "motoqueiro"
+  ],
+  "words": "Nada que ofereciam fechava a conta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s190",
+  "take": "s190",
+  "block": 106,
+  "start": 484.129,
+  "end": 487.499,
+  "set": "LOJA",
+  "subject": [
+   "motoqueiro"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "motoqueiro"
+  ],
+  "words": "Faço essa moto por quarenta e nove mil e novecentos. Não!",
+  "speaker": "VENDEDOR"
+ },
+ {
+  "id": "s192",
+  "take": "s192",
+  "block": 107,
+  "start": 487.499,
+  "end": 490.149,
+  "set": "LOJA",
+  "subject": [
+   "dv",
+   "motoqueiro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "motoqueiro"
+  ],
+  "words": "Vão sobrar cem reais!",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s193",
+  "take": "s193",
+  "block": 108,
+  "start": 490.149,
+  "end": 492.269,
+  "set": "LOJA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "motoqueiro"
+  ],
+  "words": "Davi abriu o caderninho azul.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s194",
+  "take": "s194",
+  "block": 108,
+  "start": 492.269,
+  "end": 495.379,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "caderno",
+  "characters": [],
+  "words": "Letras tortas de criança enchiam as páginas.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s195",
+  "take": "s195",
+  "block": 109,
+  "start": 495.379,
+  "end": 498.869,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "caderno",
+  "characters": [],
+  "words": "Pão francês, leite, sonho. E, no",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s196",
+  "take": "s196",
+  "block": 109,
+  "start": 498.869,
+  "end": 501.829,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "caderno",
+  "characters": [],
+  "words": "canto da primeira folha, o forno antigo.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s197",
+  "take": "s197",
+  "block": 110,
+  "start": 501.829,
+  "end": 503.679,
+  "set": "PADARIA",
+  "subject": [
+   "set:PADARIA",
+   "padeiro"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "padeiro"
+  ],
+  "words": "O padeiro sempre quis vender aquele",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s198",
+  "take": "s198",
+  "block": 110,
+  "start": 503.679,
+  "end": 505.679,
+  "set": "PADARIA",
+  "subject": [
+   "prop:forno"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "padeiro"
+  ],
+  "words": "forno pelo mesmo preço.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s199",
+  "take": "s199",
+  "block": 111,
+  "start": 505.679,
+  "end": 507.579,
+  "set": "PADARIA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "Quarenta e nove mil, novecentos e noventa e nove",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s199b",
+  "take": "s199b",
+  "block": 111,
+  "start": 507.579,
+  "end": 509.339,
+  "set": "PADARIA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "reais.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s200",
+  "take": "s200",
+  "block": 112,
+  "start": 509.339,
+  "end": 511.119,
+  "set": "PADARIA",
+  "subject": [
+   "padeiro"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "Rapaz... só um",
+  "speaker": "PADEIRO"
+ },
+ {
+  "id": "s201",
+  "take": "s201",
+  "block": 112,
+  "start": 511.119,
+  "end": 512.659,
+  "set": "PADARIA",
+  "subject": [
+   "padeiro"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "menino anotou isso.",
+  "speaker": "PADEIRO"
+ },
+ {
+  "id": "s202",
+  "take": "s202",
+  "block": 113,
+  "start": 512.659,
+  "end": 513.738,
+  "set": "PADARIA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "Era eu.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s203",
+  "take": "s203",
+  "block": 114,
+  "start": 513.738,
+  "end": 515.878,
+  "set": "PADARIA",
+  "subject": [
+   "dv",
+   "padeiro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "Ele pagou quarenta e nove mil novecentos",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s203b",
+  "take": "s203",
+  "block": 114,
+  "start": 515.878,
+  "end": 517.938,
+  "set": "PADARIA",
+  "subject": [
+   "dv",
+   "padeiro"
+  ],
+  "size": "MS",
+  "move": "arc",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "e noventa e nove reais. O",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s204",
+  "take": "s204",
+  "block": 114,
+  "start": 517.938,
+  "end": 519.218,
+  "set": "PADARIA",
+  "subject": [
+   "prop:forno"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "forno era dele.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s205",
+  "take": "s205",
+  "block": 114,
+  "start": 519.218,
+  "end": 522.038,
+  "set": "PADARIA",
+  "subject": [
+   "prop:baleiro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "dv",
+   "padeiro"
+  ],
+  "words": "Faltava um real, exatamente o preço da",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s206",
+  "take": "s206",
+  "block": 114,
+  "start": 522.038,
+  "end": 523.168,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "bala",
+  "characters": [],
+  "words": "bala de menta.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s207",
+  "take": "s207",
+  "block": 115,
+  "start": 523.168,
+  "end": 525.088,
+  "set": "PADARIA",
+  "subject": [
+   "set:PADARIA",
+   "dv",
+   "cida",
+   "padeiro"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "padeiro"
+  ],
+  "words": "Mas Dona Cida, assustada,",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s208",
+  "take": "s208",
+  "block": 115,
+  "start": 525.088,
+  "end": 527.148,
+  "set": "PADARIA",
+  "subject": [
+   "dv",
+   "cida",
+   "padeiro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "padeiro"
+  ],
+  "words": "ficou entre ele e o balcão.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s209",
+  "take": "s209",
+  "block": 116,
+  "start": 527.148,
+  "end": 528.938,
+  "set": "PADARIA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "padeiro"
+  ],
+  "words": "Quem é você? Por que está me",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s210",
+  "take": "s210",
+  "block": 116,
+  "start": 528.938,
+  "end": 530.158,
+  "set": "PADARIA",
+  "subject": [
+   "dv"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "padeiro"
+  ],
+  "words": "chamando de mãe?",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s211",
+  "take": "s211",
+  "block": 117,
+  "start": 530.158,
+  "end": 532.298,
+  "set": "PADARIA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Lívia ergueu a polaroid. No",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s212",
+  "take": "s212",
+  "block": 117,
+  "start": 532.298,
+  "end": 535.328,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "polaroid",
+  "characters": [],
+  "words": "meio do branco, surgiram os três abraçados.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s213",
+  "take": "s213",
+  "block": 118,
+  "start": 535.328,
+  "end": 536.788,
+  "set": "PADARIA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "A mãe olhou a foto.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s214",
+  "take": "s214",
+  "block": 118,
+  "start": 536.788,
+  "end": 540.238,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "chaveiro",
+  "characters": [],
+  "words": "Depois viu a moeda furada balançando no chaveiro.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s215",
+  "take": "s215",
+  "block": 119,
+  "start": 540.238,
+  "end": 541.968,
+  "set": "PADARIA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Essa moeda é minha. Eu só",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s216",
+  "take": "s216",
+  "block": 119,
+  "start": 541.968,
+  "end": 544.978,
+  "set": "PADARIA",
+  "subject": [
+   "cida"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "daria isso a quem eu amasse muito.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s217",
+  "take": "s217",
+  "block": 120,
+  "start": 544.978,
+  "end": 548.598,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Resta um real. Restam sete segundos.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s218",
+  "take": "s218",
+  "block": 121,
+  "start": 548.598,
+  "end": 549.978,
+  "set": "PADARIA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Uma bala de menta.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s219",
+  "take": "s219",
+  "block": 121,
+  "start": 549.978,
+  "end": 551.428,
+  "set": "PADARIA",
+  "subject": [
+   "prop:baleiro"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Aquela de um real.",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s220",
+  "take": "s220",
+  "block": 122,
+  "start": 551.428,
+  "end": 553.038,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "bala",
+  "characters": [],
+  "words": "A mesma da infância.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s221",
+  "take": "s221",
+  "block": 122,
+  "start": 553.038,
+  "end": 555.478,
+  "set": "PADARIA",
+  "subject": [
+   "dv",
+   "cida",
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Dona Cida segurou a mão do filho. O",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s222",
+  "take": "s222",
+  "block": 122,
+  "start": 555.478,
+  "end": 557.978,
+  "set": "PADARIA",
+  "subject": [
+   "set:PADARIA",
+   "padeiro"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "padeiro"
+  ],
+  "words": "padeiro apertou o botão.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s223",
+  "take": "s223",
+  "block": 123,
+  "start": 557.978,
+  "end": 561.698,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "contador",
+  "characters": [],
+  "words": "Restam zero reais. Sobraram três segundos.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s224",
+  "take": "s224",
+  "block": 124,
+  "start": 561.698,
+  "end": 572.328,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "explode",
+  "characters": [],
+  "words": "A polaroid explodiu em cores. Apelido, bicicleta, formatura, canção, viagem e promessa voltaram de uma vez. A casa estava salva.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s225",
+  "take": "s225",
+  "block": 125,
+  "start": 572.328,
+  "end": 574.148,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "dv",
+   "cida",
+   "lv"
+  ],
+  "size": "WS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Uma última nota caiu.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s226",
+  "take": "s226",
+  "block": 125,
+  "start": 574.148,
+  "end": 577.638,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Dessa vez, a mãe olhou para cima e sorriu.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s227",
+  "take": "s226",
+  "block": 126,
+  "start": 577.638,
+  "end": 579.198,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Levanta, Moedinha. A",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s228",
+  "take": "s228",
+  "block": 126,
+  "start": 579.198,
+  "end": 580.308,
+  "set": "SALA",
+  "subject": [
+   "dv",
+   "cida",
+   "lv"
+  ],
+  "size": "MS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "chuva acabou.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s229",
+  "take": "s229",
+  "block": 127,
+  "start": 580.308,
+  "end": 582.068,
+  "set": "SALA",
+  "subject": [
+   "dv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "A senhora viu a chuva?",
+  "speaker": "DAVI"
+ },
+ {
+  "id": "s230",
+  "take": "s230",
+  "block": 128,
+  "start": 582.068,
+  "end": 583.938,
+  "set": "SALA",
+  "subject": [
+   "cida"
+  ],
+  "size": "CU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "Vi as duas, meu filho.",
+  "speaker": "MÃE"
+ },
+ {
+  "id": "s231",
+  "take": "s231",
+  "block": 129,
+  "start": 583.938,
+  "end": 585.058,
+  "set": "SALA",
+  "subject": [
+   "lv"
+  ],
+  "size": "MCU",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "E eu lembrei por que",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s232",
+  "take": "s232",
+  "block": 129,
+  "start": 585.058,
+  "end": 586.328,
+  "set": "SALA",
+  "subject": [
+   "set:SALA",
+   "dv",
+   "cida",
+   "lv"
+  ],
+  "size": "FS",
+  "move": "cut",
+  "insert": null,
+  "characters": [
+   "cida",
+   "dv",
+   "lv"
+  ],
+  "words": "confio em você.",
+  "speaker": "LÍVIA"
+ },
+ {
+  "id": "s233",
+  "take": "s233",
+  "block": 130,
+  "start": 586.328,
+  "end": 592.238,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "inscreva",
+  "characters": [],
+  "words": "Se essa história te prendeu, se inscreve no canal e comenta qual lembrança você jamais venderia.",
+  "speaker": "NARRADOR"
+ },
+ {
+  "id": "s234",
+  "take": "s234",
+  "block": 131,
+  "start": 592.238,
+  "end": 597.578,
+  "set": "INS",
+  "subject": [
+   "set:INS"
+  ],
+  "size": "ECU",
+  "move": "cut",
+  "insert": "escolha",
+  "characters": [],
+  "words": "Você gastaria tudo e perderia as lembranças, ou guardaria um real e perderia a casa?",
+  "speaker": "NARRADOR"
+ }
+]
