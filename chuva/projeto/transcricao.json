@@ -1,0 +1,11360 @@
+{
+ "duracao": 597.578,
+ "palavras": [
+  {
+   "text": "Davi",
+   "start": 0.0,
+   "end": 0.36,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "acordou",
+   "start": 0.36,
+   "end": 0.78,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "às",
+   "start": 0.78,
+   "end": 1.06,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "oito",
+   "start": 1.06,
+   "end": 1.24,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "da",
+   "start": 1.24,
+   "end": 1.46,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "manhã",
+   "start": 1.46,
+   "end": 1.8,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "com",
+   "start": 1.8,
+   "end": 2.06,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "o",
+   "start": 2.06,
+   "end": 2.24,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "próprio",
+   "start": 2.24,
+   "end": 2.56,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "quarto",
+   "start": 2.56,
+   "end": 3.0,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "chovendo",
+   "start": 3.0,
+   "end": 3.66,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "dinheiro.",
+   "start": 3.66,
+   "end": 4.12,
+   "voz": "NARRADOR",
+   "bloco": 0
+  },
+  {
+   "text": "Notas",
+   "start": 4.865,
+   "end": 5.385,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "desciam",
+   "start": 5.385,
+   "end": 5.865,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "do",
+   "start": 5.865,
+   "end": 5.965,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "teto",
+   "start": 5.965,
+   "end": 6.365,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "e",
+   "start": 6.365,
+   "end": 6.505,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "cobriam",
+   "start": 6.505,
+   "end": 6.925,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "o",
+   "start": 6.925,
+   "end": 7.165,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "chão.",
+   "start": 7.165,
+   "end": 7.365,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "Sobre",
+   "start": 7.905,
+   "end": 8.165,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "a",
+   "start": 8.165,
+   "end": 8.225,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "cabeça",
+   "start": 8.225,
+   "end": 8.545,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "dele,",
+   "start": 8.545,
+   "end": 8.905,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "um",
+   "start": 9.105,
+   "end": 9.225,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "contador",
+   "start": 9.225,
+   "end": 9.745,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "brilhava.",
+   "start": 9.745,
+   "end": 10.325,
+   "voz": "NARRADOR",
+   "bloco": 1
+  },
+  {
+   "text": "Restam",
+   "start": 11.705,
+   "end": 12.105,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "um",
+   "start": 12.105,
+   "end": 12.445,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "bilhão",
+   "start": 12.445,
+   "end": 12.885,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "de",
+   "start": 12.885,
+   "end": 13.045,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "reais.",
+   "start": 13.045,
+   "end": 13.325,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "Restam",
+   "start": 13.925,
+   "end": 14.345,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "vinte",
+   "start": 14.345,
+   "end": 14.645,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "e",
+   "start": 14.645,
+   "end": 14.765,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "quatro",
+   "start": 14.765,
+   "end": 14.965,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "horas.",
+   "start": 14.965,
+   "end": 15.365,
+   "voz": "NARRADOR",
+   "bloco": 2
+  },
+  {
+   "text": "Mãe!",
+   "start": 16.035,
+   "end": 16.455,
+   "voz": "DAVI",
+   "bloco": 3
+  },
+  {
+   "text": "Corre",
+   "start": 16.635,
+   "end": 16.875,
+   "voz": "DAVI",
+   "bloco": 3
+  },
+  {
+   "text": "aqui!",
+   "start": 16.875,
+   "end": 17.135,
+   "voz": "DAVI",
+   "bloco": 3
+  },
+  {
+   "text": "Tá",
+   "start": 17.135,
+   "end": 17.595,
+   "voz": "DAVI",
+   "bloco": 3
+  },
+  {
+   "text": "chovendo",
+   "start": 17.595,
+   "end": 18.095,
+   "voz": "DAVI",
+   "bloco": 3
+  },
+  {
+   "text": "dinheiro!",
+   "start": 18.095,
+   "end": 18.495,
+   "voz": "DAVI",
+   "bloco": 3
+  },
+  {
+   "text": "Dona",
+   "start": 19.245,
+   "end": 19.575,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "Cida,",
+   "start": 19.575,
+   "end": 20.155,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "de",
+   "start": 20.155,
+   "end": 20.205,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "cinquenta",
+   "start": 20.195,
+   "end": 20.348,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "e",
+   "start": 20.348,
+   "end": 20.502,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "oito",
+   "start": 20.502,
+   "end": 20.655,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "anos,",
+   "start": 20.655,
+   "end": 21.275,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "atravessou",
+   "start": 21.515,
+   "end": 22.015,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "a",
+   "start": 22.015,
+   "end": 22.175,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "chuva",
+   "start": 22.175,
+   "end": 22.495,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "sem",
+   "start": 22.495,
+   "end": 22.755,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "olhar",
+   "start": 22.755,
+   "end": 23.035,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "para",
+   "start": 23.035,
+   "end": 23.315,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "nenhuma",
+   "start": 23.315,
+   "end": 23.655,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "nota.",
+   "start": 23.655,
+   "end": 24.175,
+   "voz": "NARRADOR",
+   "bloco": 4
+  },
+  {
+   "text": "Chovendo",
+   "start": 24.725,
+   "end": 25.285,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "é",
+   "start": 25.285,
+   "end": 25.425,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "a",
+   "start": 25.425,
+   "end": 25.475,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "sua",
+   "start": 25.465,
+   "end": 25.665,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "cueca",
+   "start": 25.665,
+   "end": 26.125,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "no",
+   "start": 26.125,
+   "end": 26.285,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "chão.",
+   "start": 26.285,
+   "end": 26.645,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "Levanta.",
+   "start": 26.905,
+   "end": 27.585,
+   "voz": "MÃE",
+   "bloco": 5
+  },
+  {
+   "text": "Uma",
+   "start": 28.305,
+   "end": 28.505,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "voz",
+   "start": 28.505,
+   "end": 28.785,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "avisou:",
+   "start": 28.785,
+   "end": 29.245,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "gaste",
+   "start": 29.765,
+   "end": 30.085,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "tudo,",
+   "start": 30.085,
+   "end": 30.505,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "sem",
+   "start": 30.785,
+   "end": 31.005,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "doar",
+   "start": 31.005,
+   "end": 31.405,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "nem",
+   "start": 31.405,
+   "end": 31.725,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "destruir.",
+   "start": 31.725,
+   "end": 32.325,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "Cada",
+   "start": 32.765,
+   "end": 32.985,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "compra",
+   "start": 32.985,
+   "end": 33.405,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "apaga",
+   "start": 33.405,
+   "end": 33.745,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "uma",
+   "start": 33.745,
+   "end": 33.925,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "lembrança",
+   "start": 33.925,
+   "end": 34.345,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "sua",
+   "start": 34.345,
+   "end": 34.785,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "em",
+   "start": 34.785,
+   "end": 34.965,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "quem",
+   "start": 34.965,
+   "end": 35.065,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "você",
+   "start": 35.065,
+   "end": 35.385,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "ama.",
+   "start": 35.385,
+   "end": 35.725,
+   "voz": "NARRADOR",
+   "bloco": 6
+  },
+  {
+   "text": "Se",
+   "start": 36.155,
+   "end": 36.285,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "sobrar",
+   "start": 36.285,
+   "end": 36.645,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "um",
+   "start": 36.645,
+   "end": 36.925,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "único",
+   "start": 36.925,
+   "end": 37.285,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "real,",
+   "start": 37.285,
+   "end": 37.645,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "ele",
+   "start": 38.065,
+   "end": 38.185,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "perde",
+   "start": 38.185,
+   "end": 38.425,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "tudo",
+   "start": 38.425,
+   "end": 38.885,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "o",
+   "start": 38.885,
+   "end": 39.085,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "que",
+   "start": 39.085,
+   "end": 39.135,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "comprou.",
+   "start": 39.125,
+   "end": 39.565,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "E",
+   "start": 39.985,
+   "end": 40.145,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "Dona",
+   "start": 40.145,
+   "end": 40.595,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "Cida",
+   "start": 40.595,
+   "end": 41.045,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "perde",
+   "start": 41.045,
+   "end": 41.205,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "a",
+   "start": 41.205,
+   "end": 41.345,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "casa.",
+   "start": 41.345,
+   "end": 41.685,
+   "voz": "NARRADOR",
+   "bloco": 7
+  },
+  {
+   "text": "Lívia,",
+   "start": 42.165,
+   "end": 42.585,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "sua",
+   "start": 42.765,
+   "end": 42.865,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "namorada",
+   "start": 42.865,
+   "end": 43.345,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "de",
+   "start": 43.345,
+   "end": 43.525,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "vinte",
+   "start": 43.525,
+   "end": 43.698,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "e",
+   "start": 43.698,
+   "end": 43.872,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "seis",
+   "start": 43.872,
+   "end": 44.045,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "anos,",
+   "start": 44.045,
+   "end": 44.445,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "também",
+   "start": 44.645,
+   "end": 44.825,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "corria",
+   "start": 44.825,
+   "end": 45.325,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "o",
+   "start": 45.325,
+   "end": 45.425,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "risco",
+   "start": 45.425,
+   "end": 45.705,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "de",
+   "start": 45.705,
+   "end": 45.825,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "esquecê-lo.",
+   "start": 45.825,
+   "end": 46.575,
+   "voz": "NARRADOR",
+   "bloco": 8
+  },
+  {
+   "text": "Davi,",
+   "start": 46.925,
+   "end": 47.345,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "de",
+   "start": 47.505,
+   "end": 47.585,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "vinte",
+   "start": 47.585,
+   "end": 47.898,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "e",
+   "start": 47.898,
+   "end": 48.212,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "sete,",
+   "start": 48.212,
+   "end": 48.525,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "apertou",
+   "start": 48.525,
+   "end": 48.945,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "o",
+   "start": 48.945,
+   "end": 49.085,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "chaveiro",
+   "start": 49.085,
+   "end": 49.505,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "com",
+   "start": 49.505,
+   "end": 49.645,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "a",
+   "start": 49.645,
+   "end": 49.745,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "moeda",
+   "start": 49.745,
+   "end": 50.065,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "de",
+   "start": 50.065,
+   "end": 50.285,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "um",
+   "start": 50.285,
+   "end": 50.425,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "real",
+   "start": 50.425,
+   "end": 50.685,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "furada",
+   "start": 50.685,
+   "end": 51.205,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "que",
+   "start": 51.205,
+   "end": 51.405,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "a",
+   "start": 51.405,
+   "end": 51.485,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "mãe",
+   "start": 51.485,
+   "end": 51.665,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "lhe",
+   "start": 51.665,
+   "end": 51.825,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "deu.",
+   "start": 51.825,
+   "end": 52.025,
+   "voz": "NARRADOR",
+   "bloco": 9
+  },
+  {
+   "text": "Essa",
+   "start": 52.615,
+   "end": 52.855,
+   "voz": "MÃE",
+   "bloco": 10
+  },
+  {
+   "text": "não",
+   "start": 52.855,
+   "end": 53.015,
+   "voz": "MÃE",
+   "bloco": 10
+  },
+  {
+   "text": "se",
+   "start": 53.015,
+   "end": 53.155,
+   "voz": "MÃE",
+   "bloco": 10
+  },
+  {
+   "text": "gasta",
+   "start": 53.155,
+   "end": 53.415,
+   "voz": "MÃE",
+   "bloco": 10
+  },
+  {
+   "text": "nunca,",
+   "start": 53.415,
+   "end": 53.835,
+   "voz": "MÃE",
+   "bloco": 10
+  },
+  {
+   "text": "ouviu?",
+   "start": 53.955,
+   "end": 54.315,
+   "voz": "MÃE",
+   "bloco": 10
+  },
+  {
+   "text": "Na",
+   "start": 54.795,
+   "end": 54.915,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "geladeira,",
+   "start": 54.915,
+   "end": 55.535,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "uma",
+   "start": 55.675,
+   "end": 55.815,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "polaroid",
+   "start": 55.815,
+   "end": 56.395,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "mostrava",
+   "start": 56.395,
+   "end": 56.895,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "Davi,",
+   "start": 56.895,
+   "end": 57.355,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "a",
+   "start": 57.655,
+   "end": 57.705,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "mãe",
+   "start": 57.695,
+   "end": 57.955,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "e",
+   "start": 57.955,
+   "end": 58.275,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "Lívia,",
+   "start": 58.275,
+   "end": 58.695,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "rindo",
+   "start": 58.875,
+   "end": 59.095,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "apertados.",
+   "start": 59.095,
+   "end": 59.755,
+   "voz": "NARRADOR",
+   "bloco": 11
+  },
+  {
+   "text": "No",
+   "start": 60.325,
+   "end": 60.475,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "bolso,",
+   "start": 60.475,
+   "end": 60.915,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "o",
+   "start": 61.095,
+   "end": 61.145,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "caderninho",
+   "start": 61.135,
+   "end": 61.575,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "azul",
+   "start": 61.575,
+   "end": 61.915,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "de",
+   "start": 61.915,
+   "end": 62.175,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "troco",
+   "start": 62.175,
+   "end": 62.495,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "da",
+   "start": 62.495,
+   "end": 62.635,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "padaria.",
+   "start": 62.635,
+   "end": 63.075,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "Sabia",
+   "start": 63.475,
+   "end": 63.915,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "cada",
+   "start": 63.915,
+   "end": 64.255,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "preço",
+   "start": 64.255,
+   "end": 64.695,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "de",
+   "start": 64.695,
+   "end": 64.875,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "cabeça.",
+   "start": 64.875,
+   "end": 65.355,
+   "voz": "NARRADOR",
+   "bloco": 12
+  },
+  {
+   "text": "Isso",
+   "start": 65.915,
+   "end": 66.165,
+   "voz": "DAVI",
+   "bloco": 13
+  },
+  {
+   "text": "só",
+   "start": 66.165,
+   "end": 66.405,
+   "voz": "DAVI",
+   "bloco": 13
+  },
+  {
+   "text": "pode",
+   "start": 66.405,
+   "end": 66.745,
+   "voz": "DAVI",
+   "bloco": 13
+  },
+  {
+   "text": "ser",
+   "start": 66.745,
+   "end": 66.965,
+   "voz": "DAVI",
+   "bloco": 13
+  },
+  {
+   "text": "sonho.",
+   "start": 66.965,
+   "end": 67.465,
+   "voz": "DAVI",
+   "bloco": 13
+  },
+  {
+   "text": "Vou",
+   "start": 67.905,
+   "end": 68.045,
+   "voz": "DAVI",
+   "bloco": 13
+  },
+  {
+   "text": "testar.",
+   "start": 68.045,
+   "end": 68.445,
+   "voz": "DAVI",
+   "bloco": 13
+  },
+  {
+   "text": "Na",
+   "start": 68.935,
+   "end": 69.075,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "cozinha,",
+   "start": 69.075,
+   "end": 69.635,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "ele",
+   "start": 69.855,
+   "end": 69.935,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "tocou",
+   "start": 69.935,
+   "end": 70.275,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "no",
+   "start": 70.275,
+   "end": 70.395,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "celular",
+   "start": 70.395,
+   "end": 70.855,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "e",
+   "start": 70.855,
+   "end": 71.115,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "comprou",
+   "start": 71.115,
+   "end": 71.435,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "um",
+   "start": 71.435,
+   "end": 71.595,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "carro",
+   "start": 71.595,
+   "end": 71.775,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "esportivo",
+   "start": 71.775,
+   "end": 72.375,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "de",
+   "start": 72.375,
+   "end": 72.575,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "quinhentos",
+   "start": 72.575,
+   "end": 73.035,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "mil",
+   "start": 73.035,
+   "end": 73.475,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "reais.",
+   "start": 73.475,
+   "end": 73.815,
+   "voz": "NARRADOR",
+   "bloco": 14
+  },
+  {
+   "text": "O",
+   "start": 74.525,
+   "end": 74.605,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "carro",
+   "start": 74.605,
+   "end": 74.845,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "surgiu",
+   "start": 74.845,
+   "end": 75.305,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "no",
+   "start": 75.305,
+   "end": 75.425,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "quintal",
+   "start": 75.425,
+   "end": 75.945,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "e",
+   "start": 75.945,
+   "end": 76.145,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "esmagou",
+   "start": 76.145,
+   "end": 76.745,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "o",
+   "start": 76.745,
+   "end": 76.885,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "varal.",
+   "start": 76.885,
+   "end": 77.205,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "Diante",
+   "start": 77.705,
+   "end": 78.005,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "da",
+   "start": 78.005,
+   "end": 78.185,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "geladeira,",
+   "start": 78.185,
+   "end": 78.805,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "a",
+   "start": 78.985,
+   "end": 79.045,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "mãe",
+   "start": 79.045,
+   "end": 79.245,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "foi",
+   "start": 79.245,
+   "end": 79.405,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "chamar",
+   "start": 79.405,
+   "end": 79.745,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "o",
+   "start": 79.745,
+   "end": 79.865,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "filho.",
+   "start": 79.865,
+   "end": 80.105,
+   "voz": "NARRADOR",
+   "bloco": 15
+  },
+  {
+   "text": "Vem",
+   "start": 80.755,
+   "end": 80.935,
+   "voz": "MÃE",
+   "bloco": 16
+  },
+  {
+   "text": "ver",
+   "start": 80.935,
+   "end": 81.055,
+   "voz": "MÃE",
+   "bloco": 16
+  },
+  {
+   "text": "isso,",
+   "start": 81.055,
+   "end": 81.435,
+   "voz": "MÃE",
+   "bloco": 16
+  },
+  {
+   "text": "mo...",
+   "start": 81.495,
+   "end": 82.155,
+   "voz": "MÃE",
+   "bloco": 16
+  },
+  {
+   "text": "mo...",
+   "start": 82.155,
+   "end": 82.865,
+   "voz": "MÃE",
+   "bloco": 16
+  },
+  {
+   "text": "Ela",
+   "start": 83.235,
+   "end": 83.395,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "travou.",
+   "start": 83.395,
+   "end": 83.875,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "Durante",
+   "start": 84.495,
+   "end": 84.835,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "vinte",
+   "start": 84.835,
+   "end": 85.061,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "e",
+   "start": 85.061,
+   "end": 85.288,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "sete",
+   "start": 85.288,
+   "end": 85.515,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "anos,",
+   "start": 85.515,
+   "end": 86.035,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "tinha",
+   "start": 86.215,
+   "end": 86.375,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "chamado",
+   "start": 86.375,
+   "end": 86.775,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "Davi",
+   "start": 86.775,
+   "end": 86.985,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "de",
+   "start": 86.985,
+   "end": 87.195,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "Moedinha.",
+   "start": 87.195,
+   "end": 88.135,
+   "voz": "NARRADOR",
+   "bloco": 17
+  },
+  {
+   "text": "Vem",
+   "start": 88.685,
+   "end": 88.865,
+   "voz": "MÃE",
+   "bloco": 18
+  },
+  {
+   "text": "ver",
+   "start": 88.865,
+   "end": 89.005,
+   "voz": "MÃE",
+   "bloco": 18
+  },
+  {
+   "text": "isso,",
+   "start": 89.005,
+   "end": 89.305,
+   "voz": "MÃE",
+   "bloco": 18
+  },
+  {
+   "text": "Davi.",
+   "start": 89.385,
+   "end": 89.705,
+   "voz": "MÃE",
+   "bloco": 18
+  },
+  {
+   "text": "Do",
+   "start": 90.305,
+   "end": 90.405,
+   "voz": "DAVI",
+   "bloco": 19
+  },
+  {
+   "text": "que",
+   "start": 90.405,
+   "end": 90.525,
+   "voz": "DAVI",
+   "bloco": 19
+  },
+  {
+   "text": "a",
+   "start": 90.525,
+   "end": 90.645,
+   "voz": "DAVI",
+   "bloco": 19
+  },
+  {
+   "text": "senhora",
+   "start": 90.645,
+   "end": 90.845,
+   "voz": "DAVI",
+   "bloco": 19
+  },
+  {
+   "text": "me",
+   "start": 90.845,
+   "end": 90.985,
+   "voz": "DAVI",
+   "bloco": 19
+  },
+  {
+   "text": "chamou?",
+   "start": 90.985,
+   "end": 91.285,
+   "voz": "DAVI",
+   "bloco": 19
+  },
+  {
+   "text": "Do",
+   "start": 91.785,
+   "end": 91.945,
+   "voz": "MÃE",
+   "bloco": 20
+  },
+  {
+   "text": "seu",
+   "start": 91.945,
+   "end": 92.105,
+   "voz": "MÃE",
+   "bloco": 20
+  },
+  {
+   "text": "nome,",
+   "start": 92.105,
+   "end": 92.485,
+   "voz": "MÃE",
+   "bloco": 20
+  },
+  {
+   "text": "ué.",
+   "start": 92.585,
+   "end": 92.785,
+   "voz": "MÃE",
+   "bloco": 20
+  },
+  {
+   "text": "Restam",
+   "start": 93.865,
+   "end": 94.205,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "novecentos",
+   "start": 94.205,
+   "end": 94.437,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "e",
+   "start": 94.437,
+   "end": 94.669,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "noventa",
+   "start": 94.669,
+   "end": 94.901,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "e",
+   "start": 94.901,
+   "end": 95.133,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "nove",
+   "start": 95.133,
+   "end": 95.365,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "milhões",
+   "start": 95.365,
+   "end": 96.045,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "e",
+   "start": 96.045,
+   "end": 96.485,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "quinhentos",
+   "start": 96.485,
+   "end": 96.885,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "mil",
+   "start": 96.885,
+   "end": 97.325,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "reais.",
+   "start": 97.325,
+   "end": 97.705,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "Restam",
+   "start": 98.265,
+   "end": 98.685,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "vinte",
+   "start": 98.685,
+   "end": 98.851,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "e",
+   "start": 98.851,
+   "end": 99.018,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "duas",
+   "start": 99.018,
+   "end": 99.185,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "horas.",
+   "start": 99.185,
+   "end": 99.725,
+   "voz": "NARRADOR",
+   "bloco": 21
+  },
+  {
+   "text": "O",
+   "start": 100.355,
+   "end": 100.465,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "primeiro",
+   "start": 100.465,
+   "end": 100.745,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "problema",
+   "start": 100.745,
+   "end": 101.265,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "foi",
+   "start": 101.265,
+   "end": 101.605,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "o",
+   "start": 101.605,
+   "end": 101.725,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "dinheiro.",
+   "start": 101.725,
+   "end": 102.005,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "Gastar",
+   "start": 102.625,
+   "end": 103.105,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "sem",
+   "start": 103.105,
+   "end": 103.325,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "poder",
+   "start": 103.325,
+   "end": 103.605,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "dar",
+   "start": 103.605,
+   "end": 103.805,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "um",
+   "start": 103.805,
+   "end": 104.005,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "centavo",
+   "start": 104.005,
+   "end": 104.625,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "é",
+   "start": 104.625,
+   "end": 104.745,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "difícil.",
+   "start": 104.745,
+   "end": 105.125,
+   "voz": "NARRADOR",
+   "bloco": 22
+  },
+  {
+   "text": "Davi",
+   "start": 105.775,
+   "end": 106.165,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "correu",
+   "start": 106.165,
+   "end": 106.525,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "para",
+   "start": 106.525,
+   "end": 106.645,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "o",
+   "start": 106.645,
+   "end": 106.725,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "centro",
+   "start": 106.725,
+   "end": 107.085,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "e",
+   "start": 107.085,
+   "end": 107.345,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "entrou",
+   "start": 107.345,
+   "end": 107.625,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "numa",
+   "start": 107.625,
+   "end": 107.805,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "imobiliária",
+   "start": 107.805,
+   "end": 108.425,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "de",
+   "start": 108.425,
+   "end": 108.605,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "chinelo.",
+   "start": 108.605,
+   "end": 109.065,
+   "voz": "NARRADOR",
+   "bloco": 23
+  },
+  {
+   "text": "Quanto",
+   "start": 109.595,
+   "end": 109.795,
+   "voz": "DAVI",
+   "bloco": 24
+  },
+  {
+   "text": "custa",
+   "start": 109.795,
+   "end": 110.235,
+   "voz": "DAVI",
+   "bloco": 24
+  },
+  {
+   "text": "aquela",
+   "start": 110.235,
+   "end": 110.435,
+   "voz": "DAVI",
+   "bloco": 24
+  },
+  {
+   "text": "cobertura?",
+   "start": 110.435,
+   "end": 110.975,
+   "voz": "DAVI",
+   "bloco": 24
+  },
+  {
+   "text": "Mais",
+   "start": 111.535,
+   "end": 111.835,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "do",
+   "start": 111.835,
+   "end": 111.995,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "que",
+   "start": 111.995,
+   "end": 112.095,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "você",
+   "start": 112.095,
+   "end": 112.375,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "ganha",
+   "start": 112.375,
+   "end": 112.775,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "em",
+   "start": 112.775,
+   "end": 112.875,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "mil",
+   "start": 112.875,
+   "end": 113.175,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "anos,",
+   "start": 113.175,
+   "end": 113.675,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "rapaz.",
+   "start": 113.815,
+   "end": 114.235,
+   "voz": "VENDEDOR",
+   "bloco": 25
+  },
+  {
+   "text": "Então",
+   "start": 114.915,
+   "end": 115.195,
+   "voz": "DAVI",
+   "bloco": 26
+  },
+  {
+   "text": "me",
+   "start": 115.195,
+   "end": 115.375,
+   "voz": "DAVI",
+   "bloco": 26
+  },
+  {
+   "text": "vende",
+   "start": 115.375,
+   "end": 115.655,
+   "voz": "DAVI",
+   "bloco": 26
+  },
+  {
+   "text": "o",
+   "start": 115.655,
+   "end": 115.775,
+   "voz": "DAVI",
+   "bloco": 26
+  },
+  {
+   "text": "prédio",
+   "start": 115.775,
+   "end": 116.135,
+   "voz": "DAVI",
+   "bloco": 26
+  },
+  {
+   "text": "inteiro.",
+   "start": 116.135,
+   "end": 116.515,
+   "voz": "DAVI",
+   "bloco": 26
+  },
+  {
+   "text": "O",
+   "start": 117.135,
+   "end": 117.275,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "homem",
+   "start": 117.275,
+   "end": 117.455,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "viu",
+   "start": 117.455,
+   "end": 117.775,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "o",
+   "start": 117.775,
+   "end": 117.935,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "saldo",
+   "start": 117.935,
+   "end": 118.375,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "e",
+   "start": 118.375,
+   "end": 118.535,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "serviu",
+   "start": 118.535,
+   "end": 118.895,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "até",
+   "start": 118.895,
+   "end": 119.175,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "bolo.",
+   "start": 119.175,
+   "end": 119.575,
+   "voz": "NARRADOR",
+   "bloco": 27
+  },
+  {
+   "text": "Por",
+   "start": 120.025,
+   "end": 120.155,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "cento",
+   "start": 120.155,
+   "end": 120.381,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "e",
+   "start": 120.381,
+   "end": 120.608,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "vinte",
+   "start": 120.608,
+   "end": 120.835,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "milhões",
+   "start": 120.835,
+   "end": 121.295,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "de",
+   "start": 121.295,
+   "end": 121.575,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "reais,",
+   "start": 121.575,
+   "end": 121.875,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "o",
+   "start": 122.235,
+   "end": 122.315,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "prédio",
+   "start": 122.315,
+   "end": 122.715,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "era",
+   "start": 122.715,
+   "end": 122.875,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "de",
+   "start": 122.875,
+   "end": 123.035,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "Davi.",
+   "start": 123.035,
+   "end": 123.495,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "Do",
+   "start": 123.795,
+   "end": 123.915,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "elevador",
+   "start": 123.915,
+   "end": 124.495,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "à",
+   "start": 124.495,
+   "end": 124.775,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "antena.",
+   "start": 124.775,
+   "end": 125.275,
+   "voz": "NARRADOR",
+   "bloco": 28
+  },
+  {
+   "text": "Do",
+   "start": 125.755,
+   "end": 125.875,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "outro",
+   "start": 125.875,
+   "end": 126.115,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "lado",
+   "start": 126.115,
+   "end": 126.375,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "da",
+   "start": 126.375,
+   "end": 126.555,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "cidade,",
+   "start": 126.555,
+   "end": 127.055,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "Lívia",
+   "start": 127.415,
+   "end": 127.615,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "esqueceu",
+   "start": 127.615,
+   "end": 128.155,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "o",
+   "start": 128.155,
+   "end": 128.355,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "dia",
+   "start": 128.355,
+   "end": 128.535,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "em",
+   "start": 128.535,
+   "end": 128.695,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "que",
+   "start": 128.695,
+   "end": 128.755,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "os",
+   "start": 128.755,
+   "end": 128.935,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "dois",
+   "start": 128.935,
+   "end": 129.075,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "se",
+   "start": 129.075,
+   "end": 129.215,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "conheceram.",
+   "start": 129.215,
+   "end": 129.875,
+   "voz": "NARRADOR",
+   "bloco": 29
+  },
+  {
+   "text": "Restam",
+   "start": 130.935,
+   "end": 131.295,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "oitocentos",
+   "start": 131.295,
+   "end": 131.543,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "e",
+   "start": 131.543,
+   "end": 131.791,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "setenta",
+   "start": 131.791,
+   "end": 132.039,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "e",
+   "start": 132.039,
+   "end": 132.287,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "nove",
+   "start": 132.287,
+   "end": 132.535,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "milhões",
+   "start": 132.535,
+   "end": 133.235,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "e",
+   "start": 133.235,
+   "end": 133.595,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "quinhentos",
+   "start": 133.595,
+   "end": 133.995,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "mil",
+   "start": 133.995,
+   "end": 134.455,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "reais.",
+   "start": 134.455,
+   "end": 134.815,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "Restam",
+   "start": 135.375,
+   "end": 135.795,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "vinte",
+   "start": 135.795,
+   "end": 136.155,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "horas.",
+   "start": 136.155,
+   "end": 136.555,
+   "voz": "NARRADOR",
+   "bloco": 30
+  },
+  {
+   "text": "Na",
+   "start": 137.175,
+   "end": 137.335,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "joalheria,",
+   "start": 137.335,
+   "end": 137.975,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "ele",
+   "start": 138.115,
+   "end": 138.255,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "levou",
+   "start": 138.255,
+   "end": 138.575,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "a",
+   "start": 138.575,
+   "end": 138.655,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "coleção",
+   "start": 138.655,
+   "end": 139.075,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "inteira",
+   "start": 139.075,
+   "end": 139.615,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "de",
+   "start": 139.615,
+   "end": 139.775,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "relógios",
+   "start": 139.775,
+   "end": 140.275,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "de",
+   "start": 140.275,
+   "end": 140.475,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "ouro",
+   "start": 140.475,
+   "end": 140.735,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "por",
+   "start": 140.735,
+   "end": 140.895,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "oitenta",
+   "start": 140.895,
+   "end": 141.355,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "milhões",
+   "start": 141.355,
+   "end": 141.895,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "de",
+   "start": 141.895,
+   "end": 142.115,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "reais.",
+   "start": 142.115,
+   "end": 142.435,
+   "voz": "NARRADOR",
+   "bloco": 31
+  },
+  {
+   "text": "Em",
+   "start": 143.02,
+   "end": 143.16,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "casa,",
+   "start": 143.16,
+   "end": 143.46,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "Dona",
+   "start": 143.46,
+   "end": 143.87,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "Cida",
+   "start": 143.87,
+   "end": 144.28,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "parou",
+   "start": 144.28,
+   "end": 144.64,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "diante",
+   "start": 144.64,
+   "end": 144.98,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "da",
+   "start": 144.98,
+   "end": 145.18,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "velha",
+   "start": 145.18,
+   "end": 145.52,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "bicicleta",
+   "start": 145.52,
+   "end": 146.12,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "azul.",
+   "start": 146.12,
+   "end": 146.44,
+   "voz": "NARRADOR",
+   "bloco": 32
+  },
+  {
+   "text": "Engraçado.",
+   "start": 146.95,
+   "end": 147.85,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "Quem",
+   "start": 148.27,
+   "end": 148.43,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "será",
+   "start": 148.43,
+   "end": 148.69,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "que",
+   "start": 148.69,
+   "end": 148.89,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "ensinou",
+   "start": 148.89,
+   "end": 149.19,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "esse",
+   "start": 149.19,
+   "end": 149.37,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "menino",
+   "start": 149.37,
+   "end": 149.67,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "a",
+   "start": 149.67,
+   "end": 149.77,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "pedalar?",
+   "start": 149.77,
+   "end": 150.23,
+   "voz": "MÃE",
+   "bloco": 33
+  },
+  {
+   "text": "Tinha",
+   "start": 150.75,
+   "end": 150.95,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "sido",
+   "start": 150.95,
+   "end": 151.23,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "ela,",
+   "start": 151.23,
+   "end": 151.57,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "correndo",
+   "start": 151.77,
+   "end": 152.05,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "atrás",
+   "start": 152.05,
+   "end": 152.35,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "dele",
+   "start": 152.35,
+   "end": 152.71,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "até",
+   "start": 152.71,
+   "end": 152.95,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "perder",
+   "start": 152.95,
+   "end": 153.55,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "o",
+   "start": 153.55,
+   "end": 153.69,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "chinelo.",
+   "start": 153.69,
+   "end": 154.09,
+   "voz": "NARRADOR",
+   "bloco": 34
+  },
+  {
+   "text": "Restam",
+   "start": 155.22,
+   "end": 155.58,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "setecentos",
+   "start": 155.58,
+   "end": 155.816,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "e",
+   "start": 155.816,
+   "end": 156.052,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "noventa",
+   "start": 156.052,
+   "end": 156.288,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "e",
+   "start": 156.288,
+   "end": 156.524,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "nove",
+   "start": 156.524,
+   "end": 156.76,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "milhões",
+   "start": 156.76,
+   "end": 157.5,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "e",
+   "start": 157.5,
+   "end": 157.86,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "quinhentos",
+   "start": 157.86,
+   "end": 158.26,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "mil",
+   "start": 158.26,
+   "end": 158.76,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "reais.",
+   "start": 158.76,
+   "end": 159.1,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "Restam",
+   "start": 159.68,
+   "end": 160.08,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "dezoito",
+   "start": 160.08,
+   "end": 160.54,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "horas.",
+   "start": 160.54,
+   "end": 160.98,
+   "voz": "NARRADOR",
+   "bloco": 35
+  },
+  {
+   "text": "No",
+   "start": 161.62,
+   "end": 161.78,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "porto,",
+   "start": 161.78,
+   "end": 162.3,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "ele",
+   "start": 162.42,
+   "end": 162.48,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "comprou",
+   "start": 162.48,
+   "end": 162.86,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "um",
+   "start": 162.86,
+   "end": 163.0,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "iate",
+   "start": 163.0,
+   "end": 163.3,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "gigante",
+   "start": 163.3,
+   "end": 163.98,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "de",
+   "start": 163.98,
+   "end": 164.18,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "duzentos",
+   "start": 164.18,
+   "end": 164.373,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "e",
+   "start": 164.373,
+   "end": 164.566,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "cinquenta",
+   "start": 164.566,
+   "end": 164.76,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "milhões",
+   "start": 164.76,
+   "end": 165.84,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "de",
+   "start": 165.84,
+   "end": 166.06,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "reais.",
+   "start": 166.06,
+   "end": 166.34,
+   "voz": "NARRADOR",
+   "bloco": 36
+  },
+  {
+   "text": "O",
+   "start": 167.01,
+   "end": 167.14,
+   "voz": "NARRADOR",
+   "bloco": 37
+  },
+  {
+   "text": "celular",
+   "start": 167.14,
+   "end": 167.48,
+   "voz": "NARRADOR",
+   "bloco": 37
+  },
+  {
+   "text": "tocou",
+   "start": 167.48,
+   "end": 167.94,
+   "voz": "NARRADOR",
+   "bloco": 37
+  },
+  {
+   "text": "no",
+   "start": 167.94,
+   "end": 168.06,
+   "voz": "NARRADOR",
+   "bloco": 37
+  },
+  {
+   "text": "mesmo",
+   "start": 168.06,
+   "end": 168.4,
+   "voz": "NARRADOR",
+   "bloco": 37
+  },
+  {
+   "text": "instante.",
+   "start": 168.4,
+   "end": 168.98,
+   "voz": "NARRADOR",
+   "bloco": 37
+  },
+  {
+   "text": "Amor,",
+   "start": 169.53,
+   "end": 169.93,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "a",
+   "start": 170.33,
+   "end": 170.41,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "gente",
+   "start": 170.41,
+   "end": 170.59,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "tinha",
+   "start": 170.59,
+   "end": 170.97,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "alguma",
+   "start": 170.97,
+   "end": 171.23,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "promessa?",
+   "start": 171.23,
+   "end": 171.83,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "Sinto",
+   "start": 172.19,
+   "end": 172.53,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "um",
+   "start": 172.53,
+   "end": 172.69,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "buraco",
+   "start": 172.69,
+   "end": 173.09,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "aqui.",
+   "start": 173.09,
+   "end": 173.37,
+   "voz": "LÍVIA",
+   "bloco": 38
+  },
+  {
+   "text": "Tinha.",
+   "start": 173.96,
+   "end": 174.32,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "De",
+   "start": 174.86,
+   "end": 175.0,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "nunca",
+   "start": 175.0,
+   "end": 175.38,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "esconder",
+   "start": 175.38,
+   "end": 175.82,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "nada",
+   "start": 175.82,
+   "end": 176.28,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "um",
+   "start": 176.28,
+   "end": 176.54,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "do",
+   "start": 176.54,
+   "end": 176.66,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "outro.",
+   "start": 176.66,
+   "end": 176.98,
+   "voz": "DAVI",
+   "bloco": 39
+  },
+  {
+   "text": "Sério?",
+   "start": 177.499,
+   "end": 177.959,
+   "voz": "LÍVIA",
+   "bloco": 40
+  },
+  {
+   "text": "Não",
+   "start": 178.339,
+   "end": 178.519,
+   "voz": "LÍVIA",
+   "bloco": 40
+  },
+  {
+   "text": "lembro",
+   "start": 178.519,
+   "end": 178.819,
+   "voz": "LÍVIA",
+   "bloco": 40
+  },
+  {
+   "text": "disso.",
+   "start": 178.819,
+   "end": 179.179,
+   "voz": "LÍVIA",
+   "bloco": 40
+  },
+  {
+   "text": "Restam",
+   "start": 180.299,
+   "end": 180.679,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "quinhentos",
+   "start": 180.679,
+   "end": 180.891,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "e",
+   "start": 180.891,
+   "end": 181.103,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "quarenta",
+   "start": 181.103,
+   "end": 181.315,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "e",
+   "start": 181.315,
+   "end": 181.527,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "nove",
+   "start": 181.527,
+   "end": 181.739,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "milhões",
+   "start": 181.739,
+   "end": 182.459,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "e",
+   "start": 182.459,
+   "end": 182.759,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "quinhentos",
+   "start": 182.759,
+   "end": 183.146,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "mil",
+   "start": 183.146,
+   "end": 183.533,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "reais.",
+   "start": 183.533,
+   "end": 183.919,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "Restam",
+   "start": 183.919,
+   "end": 184.959,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "dezesseis",
+   "start": 184.959,
+   "end": 185.539,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "horas.",
+   "start": 185.539,
+   "end": 185.959,
+   "voz": "NARRADOR",
+   "bloco": 41
+  },
+  {
+   "text": "Davi",
+   "start": 186.619,
+   "end": 187.059,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "anotou",
+   "start": 187.059,
+   "end": 187.399,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "no",
+   "start": 187.399,
+   "end": 187.479,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "caderninho",
+   "start": 187.479,
+   "end": 188.119,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "o",
+   "start": 188.119,
+   "end": 188.299,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "que",
+   "start": 188.299,
+   "end": 188.419,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "já",
+   "start": 188.419,
+   "end": 188.619,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "tinha",
+   "start": 188.619,
+   "end": 188.919,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "destruído.",
+   "start": 188.919,
+   "end": 189.599,
+   "voz": "NARRADOR",
+   "bloco": 42
+  },
+  {
+   "text": "O",
+   "start": 190.099,
+   "end": 190.239,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "apelido",
+   "start": 190.239,
+   "end": 190.679,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "Moedinha.",
+   "start": 190.679,
+   "end": 191.539,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "A",
+   "start": 191.959,
+   "end": 192.099,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "aula",
+   "start": 192.099,
+   "end": 192.299,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "de",
+   "start": 192.299,
+   "end": 192.459,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "bicicleta",
+   "start": 192.459,
+   "end": 193.119,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "da",
+   "start": 193.119,
+   "end": 193.239,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "Dona",
+   "start": 193.239,
+   "end": 193.499,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "Cida.",
+   "start": 193.499,
+   "end": 193.839,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "O",
+   "start": 194.319,
+   "end": 194.439,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "dia",
+   "start": 194.439,
+   "end": 194.719,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "em",
+   "start": 194.719,
+   "end": 194.899,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "que",
+   "start": 194.899,
+   "end": 194.959,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "conheci",
+   "start": 194.959,
+   "end": 195.439,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "Lívia",
+   "start": 195.439,
+   "end": 195.819,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "Santos.",
+   "start": 195.819,
+   "end": 196.259,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "A",
+   "start": 196.839,
+   "end": 196.999,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "nossa",
+   "start": 196.999,
+   "end": 197.319,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "promessa.",
+   "start": 197.319,
+   "end": 197.919,
+   "voz": "DAVI",
+   "bloco": 43
+  },
+  {
+   "text": "Nesse",
+   "start": 198.389,
+   "end": 198.739,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "ritmo,",
+   "start": 198.739,
+   "end": 199.199,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "minha",
+   "start": 199.379,
+   "end": 199.479,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "mãe",
+   "start": 199.479,
+   "end": 199.619,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "vai",
+   "start": 199.619,
+   "end": 199.799,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "esquecer",
+   "start": 199.799,
+   "end": 200.319,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "que",
+   "start": 200.319,
+   "end": 200.479,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "eu",
+   "start": 200.479,
+   "end": 200.559,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "sou",
+   "start": 200.559,
+   "end": 200.639,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "filho",
+   "start": 200.639,
+   "end": 200.859,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "dela.",
+   "start": 200.859,
+   "end": 201.139,
+   "voz": "DAVI",
+   "bloco": 44
+  },
+  {
+   "text": "Parar",
+   "start": 201.689,
+   "end": 202.129,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "significava",
+   "start": 202.129,
+   "end": 202.889,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "deixar",
+   "start": 202.889,
+   "end": 203.229,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "a",
+   "start": 203.229,
+   "end": 203.409,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "mãe",
+   "start": 203.409,
+   "end": 203.589,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "sem",
+   "start": 203.589,
+   "end": 203.789,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "teto.",
+   "start": 203.789,
+   "end": 204.309,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "Então",
+   "start": 204.609,
+   "end": 205.029,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "ele",
+   "start": 205.029,
+   "end": 205.189,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "continuou.",
+   "start": 205.189,
+   "end": 205.769,
+   "voz": "NARRADOR",
+   "bloco": 45
+  },
+  {
+   "text": "Fechou",
+   "start": 206.469,
+   "end": 206.809,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "uma",
+   "start": 206.809,
+   "end": 207.009,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "rede",
+   "start": 207.009,
+   "end": 207.289,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "inteira",
+   "start": 207.289,
+   "end": 207.849,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "de",
+   "start": 207.849,
+   "end": 208.009,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "restaurantes",
+   "start": 208.009,
+   "end": 208.769,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "por",
+   "start": 208.769,
+   "end": 208.949,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "sessenta",
+   "start": 208.949,
+   "end": 209.469,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "milhões",
+   "start": 209.469,
+   "end": 209.949,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "de",
+   "start": 209.949,
+   "end": 210.249,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "reais,",
+   "start": 210.249,
+   "end": 210.529,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "só",
+   "start": 210.529,
+   "end": 211.169,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "para",
+   "start": 211.169,
+   "end": 211.389,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "a",
+   "start": 211.389,
+   "end": 211.829,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "própria",
+   "start": 211.829,
+   "end": 211.879,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "festa.",
+   "start": 211.829,
+   "end": 212.329,
+   "voz": "NARRADOR",
+   "bloco": 46
+  },
+  {
+   "text": "Parabéns,",
+   "start": 213.264,
+   "end": 213.864,
+   "voz": "GARÇOM",
+   "bloco": 47
+  },
+  {
+   "text": "senhor!",
+   "start": 213.904,
+   "end": 214.084,
+   "voz": "GARÇOM",
+   "bloco": 47
+  },
+  {
+   "text": "O",
+   "start": 214.564,
+   "end": 214.664,
+   "voz": "GARÇOM",
+   "bloco": 47
+  },
+  {
+   "text": "que",
+   "start": 214.664,
+   "end": 214.764,
+   "voz": "GARÇOM",
+   "bloco": 47
+  },
+  {
+   "text": "estamos",
+   "start": 214.764,
+   "end": 214.984,
+   "voz": "GARÇOM",
+   "bloco": 47
+  },
+  {
+   "text": "comemorando?",
+   "start": 214.984,
+   "end": 215.704,
+   "voz": "GARÇOM",
+   "bloco": 47
+  },
+  {
+   "text": "Nada.",
+   "start": 216.284,
+   "end": 216.624,
+   "voz": "DAVI",
+   "bloco": 48
+  },
+  {
+   "text": "Só",
+   "start": 217.024,
+   "end": 217.264,
+   "voz": "DAVI",
+   "bloco": 48
+  },
+  {
+   "text": "traz",
+   "start": 217.264,
+   "end": 217.544,
+   "voz": "DAVI",
+   "bloco": 48
+  },
+  {
+   "text": "tudo.",
+   "start": 217.544,
+   "end": 217.884,
+   "voz": "DAVI",
+   "bloco": 48
+  },
+  {
+   "text": "Enquanto",
+   "start": 218.464,
+   "end": 218.864,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "os",
+   "start": 218.864,
+   "end": 219.064,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "balões",
+   "start": 219.064,
+   "end": 219.304,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "subiam,",
+   "start": 219.304,
+   "end": 219.884,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "Dona",
+   "start": 220.244,
+   "end": 220.404,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "Cida",
+   "start": 220.404,
+   "end": 220.724,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "olhou",
+   "start": 220.724,
+   "end": 220.984,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "a",
+   "start": 220.984,
+   "end": 221.144,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "foto",
+   "start": 221.144,
+   "end": 221.404,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "da",
+   "start": 221.404,
+   "end": 221.604,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "formatura",
+   "start": 221.604,
+   "end": 222.104,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "do",
+   "start": 222.104,
+   "end": 222.264,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "filho",
+   "start": 222.264,
+   "end": 222.604,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "e",
+   "start": 222.604,
+   "end": 222.944,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "não",
+   "start": 222.944,
+   "end": 223.144,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "entendeu",
+   "start": 223.144,
+   "end": 223.584,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "a",
+   "start": 223.584,
+   "end": 223.764,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "beca.",
+   "start": 223.764,
+   "end": 224.104,
+   "voz": "NARRADOR",
+   "bloco": 49
+  },
+  {
+   "text": "Restam",
+   "start": 225.224,
+   "end": 225.604,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "quatrocentos",
+   "start": 225.604,
+   "end": 225.9,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "e",
+   "start": 225.9,
+   "end": 226.196,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "oitenta",
+   "start": 226.196,
+   "end": 226.492,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "e",
+   "start": 226.492,
+   "end": 226.788,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "nove",
+   "start": 226.788,
+   "end": 227.084,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "milhões",
+   "start": 227.084,
+   "end": 227.524,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "e",
+   "start": 227.524,
+   "end": 228.004,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "quinhentos",
+   "start": 228.004,
+   "end": 228.364,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "mil",
+   "start": 228.364,
+   "end": 228.844,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "reais.",
+   "start": 228.844,
+   "end": 229.204,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "Restam",
+   "start": 229.784,
+   "end": 230.264,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "quatorze",
+   "start": 230.264,
+   "end": 230.764,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "horas.",
+   "start": 230.764,
+   "end": 231.224,
+   "voz": "NARRADOR",
+   "bloco": 50
+  },
+  {
+   "text": "Depois",
+   "start": 231.844,
+   "end": 232.224,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "vieram",
+   "start": 232.224,
+   "end": 232.864,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "as",
+   "start": 232.864,
+   "end": 233.044,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "joias",
+   "start": 233.044,
+   "end": 233.304,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "raras.",
+   "start": 233.304,
+   "end": 233.784,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "Diamantes,",
+   "start": 234.324,
+   "end": 234.864,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "esmeraldas",
+   "start": 235.124,
+   "end": 235.884,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "e",
+   "start": 235.884,
+   "end": 236.044,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "uma",
+   "start": 236.044,
+   "end": 236.164,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "coroa",
+   "start": 236.164,
+   "end": 236.524,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "antiga,",
+   "start": 236.524,
+   "end": 237.024,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "por",
+   "start": 237.024,
+   "end": 237.324,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "noventa",
+   "start": 237.324,
+   "end": 237.904,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "milhões",
+   "start": 237.904,
+   "end": 238.304,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "de",
+   "start": 238.304,
+   "end": 238.584,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "reais.",
+   "start": 238.584,
+   "end": 238.904,
+   "voz": "NARRADOR",
+   "bloco": 51
+  },
+  {
+   "text": "Lívia",
+   "start": 239.494,
+   "end": 239.814,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "perdeu",
+   "start": 239.814,
+   "end": 240.254,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "a",
+   "start": 240.254,
+   "end": 240.334,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "primeira",
+   "start": 240.334,
+   "end": 240.634,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "viagem",
+   "start": 240.634,
+   "end": 241.114,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "dos",
+   "start": 241.114,
+   "end": 241.334,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "dois,",
+   "start": 241.334,
+   "end": 241.594,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "aquela",
+   "start": 242.094,
+   "end": 242.254,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "de",
+   "start": 242.254,
+   "end": 242.474,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "ônibus",
+   "start": 242.474,
+   "end": 242.814,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "quebrado",
+   "start": 242.814,
+   "end": 243.294,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "e",
+   "start": 243.294,
+   "end": 243.454,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "pastel",
+   "start": 243.454,
+   "end": 243.714,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "frio.",
+   "start": 243.714,
+   "end": 244.174,
+   "voz": "NARRADOR",
+   "bloco": 52
+  },
+  {
+   "text": "Restam",
+   "start": 245.304,
+   "end": 245.644,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "trezentos",
+   "start": 245.644,
+   "end": 245.868,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "e",
+   "start": 245.868,
+   "end": 246.092,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "noventa",
+   "start": 246.092,
+   "end": 246.316,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "e",
+   "start": 246.316,
+   "end": 246.54,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "nove",
+   "start": 246.54,
+   "end": 246.764,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "milhões",
+   "start": 246.764,
+   "end": 247.384,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "e",
+   "start": 247.384,
+   "end": 247.884,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "quinhentos",
+   "start": 247.884,
+   "end": 248.284,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "mil",
+   "start": 248.284,
+   "end": 248.744,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "reais.",
+   "start": 248.744,
+   "end": 249.084,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "Restam",
+   "start": 249.684,
+   "end": 250.084,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "doze",
+   "start": 250.084,
+   "end": 250.504,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "horas.",
+   "start": 250.504,
+   "end": 250.864,
+   "voz": "NARRADOR",
+   "bloco": 53
+  },
+  {
+   "text": "Davi",
+   "start": 251.624,
+   "end": 251.884,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "comprou",
+   "start": 251.884,
+   "end": 252.284,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "um",
+   "start": 252.284,
+   "end": 252.424,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "teatro",
+   "start": 252.424,
+   "end": 252.724,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "antigo,",
+   "start": 252.724,
+   "end": 253.304,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "com",
+   "start": 253.304,
+   "end": 253.624,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "piano",
+   "start": 253.624,
+   "end": 253.924,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "de",
+   "start": 253.924,
+   "end": 254.124,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "cauda",
+   "start": 254.124,
+   "end": 254.524,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "no",
+   "start": 254.524,
+   "end": 254.704,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "palco,",
+   "start": 254.704,
+   "end": 255.144,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "por",
+   "start": 255.144,
+   "end": 255.404,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "quarenta",
+   "start": 255.404,
+   "end": 255.591,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "e",
+   "start": 255.591,
+   "end": 255.778,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "cinco",
+   "start": 255.778,
+   "end": 255.964,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "milhões",
+   "start": 255.964,
+   "end": 256.804,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "de",
+   "start": 256.804,
+   "end": 257.004,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "reais.",
+   "start": 257.004,
+   "end": 257.344,
+   "voz": "NARRADOR",
+   "bloco": 54
+  },
+  {
+   "text": "Ela",
+   "start": 257.914,
+   "end": 258.084,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "encostou",
+   "start": 258.084,
+   "end": 258.524,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "numa",
+   "start": 258.524,
+   "end": 258.684,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "tecla",
+   "start": 258.684,
+   "end": 259.184,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "e",
+   "start": 259.184,
+   "end": 259.404,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "tentou",
+   "start": 259.404,
+   "end": 259.704,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "cantarolar",
+   "start": 259.704,
+   "end": 260.324,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "a",
+   "start": 260.324,
+   "end": 260.524,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "canção",
+   "start": 260.524,
+   "end": 260.864,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "de",
+   "start": 260.864,
+   "end": 261.024,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "ninar.",
+   "start": 261.024,
+   "end": 261.384,
+   "voz": "NARRADOR",
+   "bloco": 55
+  },
+  {
+   "text": "Eu",
+   "start": 262.024,
+   "end": 262.124,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "sabia",
+   "start": 262.124,
+   "end": 262.364,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "uma",
+   "start": 262.364,
+   "end": 262.584,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "canção.",
+   "start": 262.584,
+   "end": 263.104,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "Pra",
+   "start": 263.424,
+   "end": 263.664,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "quem",
+   "start": 263.664,
+   "end": 263.964,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "eu",
+   "start": 263.964,
+   "end": 264.104,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "cantava?",
+   "start": 264.104,
+   "end": 264.604,
+   "voz": "MÃE",
+   "bloco": 56
+  },
+  {
+   "text": "Pra",
+   "start": 265.164,
+   "end": 265.304,
+   "voz": "DAVI",
+   "bloco": 57
+  },
+  {
+   "text": "mim,",
+   "start": 265.304,
+   "end": 265.504,
+   "voz": "DAVI",
+   "bloco": 57
+  },
+  {
+   "text": "mãe.",
+   "start": 265.584,
+   "end": 265.744,
+   "voz": "DAVI",
+   "bloco": 57
+  },
+  {
+   "text": "Tem",
+   "start": 266.294,
+   "end": 266.444,
+   "voz": "MÃE",
+   "bloco": 58
+  },
+  {
+   "text": "certeza?",
+   "start": 266.444,
+   "end": 266.884,
+   "voz": "MÃE",
+   "bloco": 58
+  },
+  {
+   "text": "Restam",
+   "start": 268.274,
+   "end": 268.654,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "trezentos",
+   "start": 268.654,
+   "end": 268.962,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "e",
+   "start": 268.962,
+   "end": 269.27,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "cinquenta",
+   "start": 269.27,
+   "end": 269.578,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "e",
+   "start": 269.578,
+   "end": 269.886,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "quatro",
+   "start": 269.886,
+   "end": 270.194,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "milhões",
+   "start": 270.194,
+   "end": 270.534,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "e",
+   "start": 270.534,
+   "end": 271.034,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "quinhentos",
+   "start": 271.034,
+   "end": 271.454,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "mil",
+   "start": 271.454,
+   "end": 271.894,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "reais.",
+   "start": 271.894,
+   "end": 272.234,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "Restam",
+   "start": 272.794,
+   "end": 273.254,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "dez",
+   "start": 273.254,
+   "end": 273.594,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "horas.",
+   "start": 273.594,
+   "end": 273.994,
+   "voz": "NARRADOR",
+   "bloco": 59
+  },
+  {
+   "text": "O",
+   "start": 274.704,
+   "end": 274.754,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "novo",
+   "start": 274.724,
+   "end": 274.924,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "problema",
+   "start": 274.924,
+   "end": 275.504,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "era",
+   "start": 275.504,
+   "end": 275.844,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "confiança.",
+   "start": 275.844,
+   "end": 276.684,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "Lívia",
+   "start": 277.244,
+   "end": 277.444,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "chegou",
+   "start": 277.444,
+   "end": 277.764,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "e",
+   "start": 277.764,
+   "end": 278.164,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "viu",
+   "start": 278.164,
+   "end": 278.284,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "a",
+   "start": 278.284,
+   "end": 278.444,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "cara",
+   "start": 278.444,
+   "end": 278.684,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "de",
+   "start": 278.684,
+   "end": 278.864,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "culpa",
+   "start": 278.864,
+   "end": 279.204,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "dele.",
+   "start": 279.204,
+   "end": 279.584,
+   "voz": "NARRADOR",
+   "bloco": 60
+  },
+  {
+   "text": "De",
+   "start": 280.154,
+   "end": 280.354,
+   "voz": "LÍVIA",
+   "bloco": 61
+  },
+  {
+   "text": "onde",
+   "start": 280.354,
+   "end": 280.454,
+   "voz": "LÍVIA",
+   "bloco": 61
+  },
+  {
+   "text": "veio",
+   "start": 280.454,
+   "end": 280.694,
+   "voz": "LÍVIA",
+   "bloco": 61
+  },
+  {
+   "text": "esse",
+   "start": 280.694,
+   "end": 280.874,
+   "voz": "LÍVIA",
+   "bloco": 61
+  },
+  {
+   "text": "dinheiro,",
+   "start": 280.874,
+   "end": 281.274,
+   "voz": "LÍVIA",
+   "bloco": 61
+  },
+  {
+   "text": "Davi?",
+   "start": 281.394,
+   "end": 281.674,
+   "voz": "LÍVIA",
+   "bloco": 61
+  },
+  {
+   "text": "Cada",
+   "start": 282.264,
+   "end": 282.504,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "compra",
+   "start": 282.504,
+   "end": 283.024,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "apaga",
+   "start": 283.024,
+   "end": 283.724,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "vocês",
+   "start": 283.724,
+   "end": 284.044,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "de",
+   "start": 284.044,
+   "end": 284.324,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "mim.",
+   "start": 284.324,
+   "end": 284.504,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "Se",
+   "start": 284.864,
+   "end": 285.124,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "eu",
+   "start": 285.124,
+   "end": 285.204,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "parar,",
+   "start": 285.204,
+   "end": 285.524,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "minha",
+   "start": 285.904,
+   "end": 286.064,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "mãe",
+   "start": 286.064,
+   "end": 286.224,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "perde",
+   "start": 286.224,
+   "end": 286.604,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "a",
+   "start": 286.604,
+   "end": 286.724,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "casa.",
+   "start": 286.724,
+   "end": 287.064,
+   "voz": "DAVI",
+   "bloco": 62
+  },
+  {
+   "text": "Você",
+   "start": 287.594,
+   "end": 287.774,
+   "voz": "LÍVIA",
+   "bloco": 63
+  },
+  {
+   "text": "acha",
+   "start": 287.774,
+   "end": 287.974,
+   "voz": "LÍVIA",
+   "bloco": 63
+  },
+  {
+   "text": "que",
+   "start": 287.974,
+   "end": 288.094,
+   "voz": "LÍVIA",
+   "bloco": 63
+  },
+  {
+   "text": "eu",
+   "start": 288.094,
+   "end": 288.154,
+   "voz": "LÍVIA",
+   "bloco": 63
+  },
+  {
+   "text": "sou",
+   "start": 288.154,
+   "end": 288.254,
+   "voz": "LÍVIA",
+   "bloco": 63
+  },
+  {
+   "text": "idiota?",
+   "start": 288.254,
+   "end": 288.774,
+   "voz": "LÍVIA",
+   "bloco": 63
+  },
+  {
+   "text": "Para",
+   "start": 289.454,
+   "end": 289.554,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "provar,",
+   "start": 289.554,
+   "end": 290.054,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "pagou",
+   "start": 290.314,
+   "end": 290.534,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "um",
+   "start": 290.534,
+   "end": 290.654,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "avião",
+   "start": 290.654,
+   "end": 290.954,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "particular",
+   "start": 290.954,
+   "end": 291.614,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "e",
+   "start": 291.614,
+   "end": 291.894,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "uma",
+   "start": 291.894,
+   "end": 292.054,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "volta",
+   "start": 292.054,
+   "end": 292.414,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "ao",
+   "start": 292.414,
+   "end": 292.634,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "mundo:",
+   "start": 292.634,
+   "end": 292.934,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "cento",
+   "start": 292.934,
+   "end": 293.207,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "e",
+   "start": 293.207,
+   "end": 293.481,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "dez",
+   "start": 293.481,
+   "end": 293.754,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "milhões",
+   "start": 293.754,
+   "end": 294.534,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "de",
+   "start": 294.534,
+   "end": 294.834,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "reais.",
+   "start": 294.834,
+   "end": 295.174,
+   "voz": "NARRADOR",
+   "bloco": 64
+  },
+  {
+   "text": "Foi",
+   "start": 295.774,
+   "end": 296.024,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "o",
+   "start": 296.024,
+   "end": 296.164,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "pior",
+   "start": 296.164,
+   "end": 296.444,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "erro.",
+   "start": 296.444,
+   "end": 296.864,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "Lívia",
+   "start": 297.264,
+   "end": 297.544,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "esqueceu",
+   "start": 297.544,
+   "end": 298.144,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "por",
+   "start": 298.144,
+   "end": 298.284,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "que",
+   "start": 298.284,
+   "end": 298.424,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "confiava",
+   "start": 298.424,
+   "end": 299.024,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "nele.",
+   "start": 299.024,
+   "end": 299.404,
+   "voz": "NARRADOR",
+   "bloco": 65
+  },
+  {
+   "text": "Não",
+   "start": 299.864,
+   "end": 300.014,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "sei",
+   "start": 300.014,
+   "end": 300.354,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "se",
+   "start": 300.354,
+   "end": 300.534,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "um",
+   "start": 300.534,
+   "end": 300.694,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "dia",
+   "start": 300.694,
+   "end": 300.894,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "eu",
+   "start": 300.894,
+   "end": 300.994,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "acreditei",
+   "start": 300.994,
+   "end": 301.454,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "em",
+   "start": 301.454,
+   "end": 301.514,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "você.",
+   "start": 301.514,
+   "end": 301.774,
+   "voz": "LÍVIA",
+   "bloco": 66
+  },
+  {
+   "text": "Ela",
+   "start": 302.394,
+   "end": 302.554,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "deixou",
+   "start": 302.554,
+   "end": 302.914,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "a",
+   "start": 302.914,
+   "end": 303.054,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "chave",
+   "start": 303.054,
+   "end": 303.314,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "sobre",
+   "start": 303.314,
+   "end": 303.574,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "a",
+   "start": 303.574,
+   "end": 303.694,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "mesa",
+   "start": 303.694,
+   "end": 304.034,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "e",
+   "start": 304.034,
+   "end": 304.334,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "foi",
+   "start": 304.334,
+   "end": 304.494,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "embora.",
+   "start": 304.494,
+   "end": 304.794,
+   "voz": "NARRADOR",
+   "bloco": 67
+  },
+  {
+   "text": "Restam",
+   "start": 305.984,
+   "end": 306.404,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "duzentos",
+   "start": 306.404,
+   "end": 306.688,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "e",
+   "start": 306.688,
+   "end": 306.972,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "quarenta",
+   "start": 306.972,
+   "end": 307.256,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "e",
+   "start": 307.256,
+   "end": 307.54,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "quatro",
+   "start": 307.54,
+   "end": 307.824,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "milhões",
+   "start": 307.824,
+   "end": 308.124,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "e",
+   "start": 308.124,
+   "end": 308.644,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "quinhentos",
+   "start": 308.644,
+   "end": 309.024,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "mil",
+   "start": 309.024,
+   "end": 309.504,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "reais.",
+   "start": 309.504,
+   "end": 309.864,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "Restam",
+   "start": 310.364,
+   "end": 310.884,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "oito",
+   "start": 310.884,
+   "end": 311.264,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "horas.",
+   "start": 311.264,
+   "end": 311.664,
+   "voz": "NARRADOR",
+   "bloco": 68
+  },
+  {
+   "text": "Lojas",
+   "start": 312.234,
+   "end": 312.594,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "fechando.",
+   "start": 312.594,
+   "end": 313.234,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "Davi",
+   "start": 313.714,
+   "end": 313.954,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "comprou",
+   "start": 313.954,
+   "end": 314.314,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "noventa",
+   "start": 314.314,
+   "end": 314.514,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "e",
+   "start": 314.514,
+   "end": 314.714,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "cinco",
+   "start": 314.714,
+   "end": 314.914,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "milhões",
+   "start": 314.914,
+   "end": 315.634,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "de",
+   "start": 315.634,
+   "end": 315.874,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "reais",
+   "start": 315.874,
+   "end": 316.174,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "em",
+   "start": 316.174,
+   "end": 316.434,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "equipamentos",
+   "start": 316.434,
+   "end": 317.034,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "para",
+   "start": 317.034,
+   "end": 317.314,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "escolas",
+   "start": 317.314,
+   "end": 317.794,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "e",
+   "start": 317.794,
+   "end": 317.974,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "hospitais",
+   "start": 317.974,
+   "end": 318.414,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "do",
+   "start": 318.414,
+   "end": 318.594,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "bairro.",
+   "start": 318.594,
+   "end": 319.014,
+   "voz": "NARRADOR",
+   "bloco": 69
+  },
+  {
+   "text": "Vai",
+   "start": 319.524,
+   "end": 319.664,
+   "voz": "VENDEDOR",
+   "bloco": 70
+  },
+  {
+   "text": "tudo",
+   "start": 319.664,
+   "end": 319.844,
+   "voz": "VENDEDOR",
+   "bloco": 70
+  },
+  {
+   "text": "em",
+   "start": 319.844,
+   "end": 320.004,
+   "voz": "VENDEDOR",
+   "bloco": 70
+  },
+  {
+   "text": "seu",
+   "start": 320.004,
+   "end": 320.124,
+   "voz": "VENDEDOR",
+   "bloco": 70
+  },
+  {
+   "text": "nome?",
+   "start": 320.124,
+   "end": 320.404,
+   "voz": "VENDEDOR",
+   "bloco": 70
+  },
+  {
+   "text": "Em",
+   "start": 321.014,
+   "end": 321.174,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "meu",
+   "start": 321.174,
+   "end": 321.394,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "nome.",
+   "start": 321.394,
+   "end": 321.734,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "Pelo",
+   "start": 322.134,
+   "end": 322.294,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "menos",
+   "start": 322.294,
+   "end": 322.514,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "um",
+   "start": 322.514,
+   "end": 322.834,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "papel",
+   "start": 322.834,
+   "end": 323.194,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "vai",
+   "start": 323.194,
+   "end": 323.434,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "lembrar.",
+   "start": 323.434,
+   "end": 323.774,
+   "voz": "DAVI",
+   "bloco": 71
+  },
+  {
+   "text": "Quando",
+   "start": 324.304,
+   "end": 324.464,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "voltou",
+   "start": 324.464,
+   "end": 324.864,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "para",
+   "start": 324.864,
+   "end": 325.024,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "casa,",
+   "start": 325.024,
+   "end": 325.464,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "a",
+   "start": 325.724,
+   "end": 325.804,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "mãe",
+   "start": 325.804,
+   "end": 325.944,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "segurava",
+   "start": 325.944,
+   "end": 326.444,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "um",
+   "start": 326.444,
+   "end": 326.584,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "retrato",
+   "start": 326.584,
+   "end": 327.024,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "dele",
+   "start": 327.024,
+   "end": 327.364,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "aos",
+   "start": 327.364,
+   "end": 327.524,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "cinco",
+   "start": 327.524,
+   "end": 327.944,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "anos.",
+   "start": 327.944,
+   "end": 328.284,
+   "voz": "NARRADOR",
+   "bloco": 72
+  },
+  {
+   "text": "Que",
+   "start": 328.964,
+   "end": 329.084,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "criança",
+   "start": 329.084,
+   "end": 329.424,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "bonita.",
+   "start": 329.424,
+   "end": 330.144,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "É",
+   "start": 330.484,
+   "end": 330.604,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "filho",
+   "start": 330.604,
+   "end": 330.784,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "de",
+   "start": 330.784,
+   "end": 330.944,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "algum",
+   "start": 330.944,
+   "end": 331.104,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "vizinho?",
+   "start": 331.104,
+   "end": 331.604,
+   "voz": "MÃE",
+   "bloco": 73
+  },
+  {
+   "text": "Restam",
+   "start": 332.764,
+   "end": 333.104,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "cento",
+   "start": 333.104,
+   "end": 333.312,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "e",
+   "start": 333.312,
+   "end": 333.52,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "quarenta",
+   "start": 333.52,
+   "end": 333.728,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "e",
+   "start": 333.728,
+   "end": 333.936,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "nove",
+   "start": 333.936,
+   "end": 334.144,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "milhões",
+   "start": 334.144,
+   "end": 334.564,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "e",
+   "start": 334.564,
+   "end": 335.004,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "quinhentos",
+   "start": 335.004,
+   "end": 335.424,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "mil",
+   "start": 335.424,
+   "end": 335.884,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "reais.",
+   "start": 335.884,
+   "end": 336.244,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "Restam",
+   "start": 336.764,
+   "end": 337.204,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "seis",
+   "start": 337.204,
+   "end": 337.584,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "horas.",
+   "start": 337.584,
+   "end": 337.984,
+   "voz": "NARRADOR",
+   "bloco": 74
+  },
+  {
+   "text": "Davi",
+   "start": 338.714,
+   "end": 339.034,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "escorregou",
+   "start": 339.034,
+   "end": 339.714,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "até",
+   "start": 339.714,
+   "end": 339.954,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "o",
+   "start": 339.954,
+   "end": 340.074,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "chão.",
+   "start": 340.074,
+   "end": 340.374,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "Então",
+   "start": 340.734,
+   "end": 341.054,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "a",
+   "start": 341.054,
+   "end": 341.234,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "porta",
+   "start": 341.234,
+   "end": 341.414,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "abriu.",
+   "start": 341.414,
+   "end": 342.094,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "Era",
+   "start": 342.194,
+   "end": 342.374,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "Lívia,",
+   "start": 342.374,
+   "end": 342.834,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "buscando",
+   "start": 342.974,
+   "end": 343.254,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "um",
+   "start": 343.254,
+   "end": 343.474,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "casaco.",
+   "start": 343.474,
+   "end": 343.974,
+   "voz": "NARRADOR",
+   "bloco": 75
+  },
+  {
+   "text": "Na",
+   "start": 344.314,
+   "end": 344.444,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "polaroid,",
+   "start": 344.444,
+   "end": 345.264,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "o",
+   "start": 345.264,
+   "end": 345.364,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "rosto",
+   "start": 345.364,
+   "end": 345.644,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "dele",
+   "start": 345.644,
+   "end": 345.924,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "estava",
+   "start": 345.924,
+   "end": 346.224,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "quase",
+   "start": 346.224,
+   "end": 346.724,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "apagado.",
+   "start": 346.724,
+   "end": 347.364,
+   "voz": "NARRADOR",
+   "bloco": 76
+  },
+  {
+   "text": "Essa",
+   "start": 347.854,
+   "end": 348.044,
+   "voz": "LÍVIA",
+   "bloco": 77
+  },
+  {
+   "text": "foto",
+   "start": 348.044,
+   "end": 348.364,
+   "voz": "LÍVIA",
+   "bloco": 77
+  },
+  {
+   "text": "estava",
+   "start": 348.364,
+   "end": 348.684,
+   "voz": "LÍVIA",
+   "bloco": 77
+  },
+  {
+   "text": "normal",
+   "start": 348.684,
+   "end": 349.064,
+   "voz": "LÍVIA",
+   "bloco": 77
+  },
+  {
+   "text": "de",
+   "start": 349.064,
+   "end": 349.324,
+   "voz": "LÍVIA",
+   "bloco": 77
+  },
+  {
+   "text": "manhã.",
+   "start": 349.324,
+   "end": 349.644,
+   "voz": "LÍVIA",
+   "bloco": 77
+  },
+  {
+   "text": "Lívia",
+   "start": 350.264,
+   "end": 350.484,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "encostou",
+   "start": 350.484,
+   "end": 351.024,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "o",
+   "start": 351.024,
+   "end": 351.164,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "dedo",
+   "start": 351.164,
+   "end": 351.404,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "no",
+   "start": 351.404,
+   "end": 351.504,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "papel.",
+   "start": 351.504,
+   "end": 351.864,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "De",
+   "start": 352.384,
+   "end": 352.484,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "dentro",
+   "start": 352.484,
+   "end": 352.824,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "dele,",
+   "start": 352.824,
+   "end": 353.184,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "ouviu",
+   "start": 353.364,
+   "end": 353.704,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "a",
+   "start": 353.704,
+   "end": 353.764,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "própria",
+   "start": 353.764,
+   "end": 354.124,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "risada",
+   "start": 354.124,
+   "end": 354.744,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "e",
+   "start": 354.744,
+   "end": 355.004,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "o",
+   "start": 355.004,
+   "end": 355.104,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "barulho",
+   "start": 355.104,
+   "end": 355.464,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "do",
+   "start": 355.464,
+   "end": 355.604,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "ônibus",
+   "start": 355.604,
+   "end": 355.944,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "quebrado.",
+   "start": 355.944,
+   "end": 356.464,
+   "voz": "NARRADOR",
+   "bloco": 78
+  },
+  {
+   "text": "Davi,",
+   "start": 356.964,
+   "end": 357.424,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "as",
+   "start": 357.684,
+   "end": 357.784,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "lembranças",
+   "start": 357.784,
+   "end": 358.244,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "não",
+   "start": 358.244,
+   "end": 358.524,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "estão",
+   "start": 358.524,
+   "end": 358.804,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "sumindo.",
+   "start": 358.804,
+   "end": 359.324,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "Elas",
+   "start": 359.684,
+   "end": 359.884,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "estão",
+   "start": 359.884,
+   "end": 360.084,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "mudando",
+   "start": 360.084,
+   "end": 360.584,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "de",
+   "start": 360.584,
+   "end": 360.724,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "lugar.",
+   "start": 360.724,
+   "end": 361.044,
+   "voz": "LÍVIA",
+   "bloco": 79
+  },
+  {
+   "text": "A",
+   "start": 361.704,
+   "end": 361.804,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "foto",
+   "start": 361.804,
+   "end": 362.064,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "não",
+   "start": 362.064,
+   "end": 362.284,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "estava",
+   "start": 362.284,
+   "end": 362.704,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "desbotando.",
+   "start": 362.704,
+   "end": 363.424,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "Estava",
+   "start": 363.684,
+   "end": 364.004,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "ficando",
+   "start": 364.004,
+   "end": 364.424,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "cheia.",
+   "start": 364.424,
+   "end": 364.964,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "Cada",
+   "start": 365.284,
+   "end": 365.544,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "memória",
+   "start": 365.544,
+   "end": 365.984,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "arrancada",
+   "start": 365.984,
+   "end": 366.644,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "ia",
+   "start": 366.644,
+   "end": 366.924,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "morar",
+   "start": 366.924,
+   "end": 367.284,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "ali.",
+   "start": 367.284,
+   "end": 367.584,
+   "voz": "NARRADOR",
+   "bloco": 80
+  },
+  {
+   "text": "Restam",
+   "start": 368.704,
+   "end": 369.064,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "cento",
+   "start": 369.064,
+   "end": 369.276,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "e",
+   "start": 369.276,
+   "end": 369.488,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "quarenta",
+   "start": 369.488,
+   "end": 369.7,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "e",
+   "start": 369.7,
+   "end": 369.912,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "nove",
+   "start": 369.912,
+   "end": 370.124,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "milhões",
+   "start": 370.124,
+   "end": 370.504,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "e",
+   "start": 370.504,
+   "end": 371.004,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "quinhentos",
+   "start": 371.004,
+   "end": 371.344,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "mil",
+   "start": 371.344,
+   "end": 371.884,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "reais.",
+   "start": 371.884,
+   "end": 372.204,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "Restam",
+   "start": 372.784,
+   "end": 373.224,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "cinco",
+   "start": 373.224,
+   "end": 373.704,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "horas.",
+   "start": 373.704,
+   "end": 374.024,
+   "voz": "NARRADOR",
+   "bloco": 81
+  },
+  {
+   "text": "Lívia",
+   "start": 374.664,
+   "end": 374.994,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "pegou",
+   "start": 374.994,
+   "end": 375.314,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "o",
+   "start": 375.314,
+   "end": 375.454,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "chaveiro",
+   "start": 375.454,
+   "end": 375.974,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "e",
+   "start": 375.974,
+   "end": 376.134,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "encostou",
+   "start": 376.134,
+   "end": 376.614,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "a",
+   "start": 376.614,
+   "end": 376.714,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "moeda",
+   "start": 376.714,
+   "end": 376.974,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "furada",
+   "start": 376.974,
+   "end": 377.494,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "na",
+   "start": 377.494,
+   "end": 377.654,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "polaroid.",
+   "start": 377.654,
+   "end": 378.334,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "Uma",
+   "start": 378.334,
+   "end": 378.774,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "voz",
+   "start": 378.774,
+   "end": 379.054,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "jovem",
+   "start": 379.054,
+   "end": 379.514,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "escapou.",
+   "start": 379.514,
+   "end": 380.094,
+   "voz": "NARRADOR",
+   "bloco": 82
+  },
+  {
+   "text": "Era",
+   "start": 380.534,
+   "end": 380.694,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "Dona",
+   "start": 380.694,
+   "end": 381.154,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "Cida,",
+   "start": 381.154,
+   "end": 381.614,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "muito",
+   "start": 381.614,
+   "end": 381.854,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "mais",
+   "start": 381.854,
+   "end": 382.134,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "nova,",
+   "start": 382.134,
+   "end": 382.514,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "com",
+   "start": 382.694,
+   "end": 382.794,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "um",
+   "start": 382.794,
+   "end": 382.934,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "bebê",
+   "start": 382.934,
+   "end": 383.234,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "no",
+   "start": 383.234,
+   "end": 383.314,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "colo,",
+   "start": 383.314,
+   "end": 383.814,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "gritando",
+   "start": 383.934,
+   "end": 384.374,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "num",
+   "start": 384.374,
+   "end": 384.514,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "quarto",
+   "start": 384.514,
+   "end": 384.874,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "onde",
+   "start": 384.874,
+   "end": 385.134,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "chovia",
+   "start": 385.134,
+   "end": 385.734,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "dinheiro.",
+   "start": 385.734,
+   "end": 386.054,
+   "voz": "NARRADOR",
+   "bloco": 83
+  },
+  {
+   "text": "Ela",
+   "start": 386.694,
+   "end": 386.854,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "já",
+   "start": 386.854,
+   "end": 387.054,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "tinha",
+   "start": 387.054,
+   "end": 387.254,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "vivido",
+   "start": 387.254,
+   "end": 387.754,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "o",
+   "start": 387.754,
+   "end": 387.874,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "mesmo",
+   "start": 387.874,
+   "end": 388.074,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "desafio.",
+   "start": 388.074,
+   "end": 388.774,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "Gastou",
+   "start": 389.074,
+   "end": 389.474,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "tudo,",
+   "start": 389.474,
+   "end": 389.834,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "salvou",
+   "start": 390.174,
+   "end": 390.614,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "a",
+   "start": 390.614,
+   "end": 390.734,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "casa",
+   "start": 390.734,
+   "end": 391.114,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "e",
+   "start": 391.114,
+   "end": 391.414,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "perdeu",
+   "start": 391.414,
+   "end": 391.874,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "a",
+   "start": 391.874,
+   "end": 391.924,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "lembrança",
+   "start": 391.894,
+   "end": 392.374,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "do",
+   "start": 392.374,
+   "end": 392.534,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "pai",
+   "start": 392.534,
+   "end": 392.794,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "de",
+   "start": 392.794,
+   "end": 392.934,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "Davi.",
+   "start": 392.934,
+   "end": 393.314,
+   "voz": "NARRADOR",
+   "bloco": 84
+  },
+  {
+   "text": "Antes",
+   "start": 393.734,
+   "end": 394.014,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "de",
+   "start": 394.014,
+   "end": 394.194,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "esquecer,",
+   "start": 394.194,
+   "end": 394.734,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "furou",
+   "start": 394.994,
+   "end": 395.274,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "uma",
+   "start": 395.274,
+   "end": 395.434,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "moeda",
+   "start": 395.434,
+   "end": 395.874,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "e",
+   "start": 395.874,
+   "end": 396.074,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "prometeu",
+   "start": 396.074,
+   "end": 396.534,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "guardá-la.",
+   "start": 396.534,
+   "end": 397.244,
+   "voz": "NARRADOR",
+   "bloco": 85
+  },
+  {
+   "text": "Por",
+   "start": 397.564,
+   "end": 397.704,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "isso",
+   "start": 397.704,
+   "end": 397.924,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "atravessou",
+   "start": 397.924,
+   "end": 398.504,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "a",
+   "start": 398.504,
+   "end": 398.604,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "chuva",
+   "start": 398.604,
+   "end": 398.964,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "sem",
+   "start": 398.964,
+   "end": 399.224,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "olhar.",
+   "start": 399.224,
+   "end": 399.544,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "Alguma",
+   "start": 399.944,
+   "end": 400.324,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "parte",
+   "start": 400.324,
+   "end": 400.644,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "dela",
+   "start": 400.644,
+   "end": 401.064,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "ainda",
+   "start": 401.064,
+   "end": 401.424,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "temia",
+   "start": 401.424,
+   "end": 402.024,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "aquelas",
+   "start": 402.024,
+   "end": 402.344,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "notas.",
+   "start": 402.344,
+   "end": 402.824,
+   "voz": "NARRADOR",
+   "bloco": 86
+  },
+  {
+   "text": "E",
+   "start": 403.344,
+   "end": 403.464,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "Moedinha",
+   "start": 403.464,
+   "end": 403.964,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "não",
+   "start": 403.964,
+   "end": 404.304,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "tinha",
+   "start": 404.304,
+   "end": 404.664,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "morrido.",
+   "start": 404.664,
+   "end": 405.164,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "O",
+   "start": 405.504,
+   "end": 405.604,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "apelido",
+   "start": 405.604,
+   "end": 405.964,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "estava",
+   "start": 405.964,
+   "end": 406.264,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "ali",
+   "start": 406.264,
+   "end": 406.504,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "dentro,",
+   "start": 406.504,
+   "end": 406.924,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "esperando.",
+   "start": 407.144,
+   "end": 407.564,
+   "voz": "NARRADOR",
+   "bloco": 87
+  },
+  {
+   "text": "Eu",
+   "start": 408.449,
+   "end": 408.589,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "ainda",
+   "start": 408.589,
+   "end": 408.749,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "não",
+   "start": 408.749,
+   "end": 408.929,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "lembro",
+   "start": 408.929,
+   "end": 409.329,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "por",
+   "start": 409.329,
+   "end": 409.529,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "que",
+   "start": 409.529,
+   "end": 409.789,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "confiava",
+   "start": 409.789,
+   "end": 410.289,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "em",
+   "start": 410.289,
+   "end": 410.369,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "você.",
+   "start": 410.369,
+   "end": 410.669,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "Mas",
+   "start": 410.989,
+   "end": 411.209,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "estou",
+   "start": 411.209,
+   "end": 411.469,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "vendo",
+   "start": 411.469,
+   "end": 411.829,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "por",
+   "start": 411.829,
+   "end": 412.069,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "que",
+   "start": 412.069,
+   "end": 412.209,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "devo.",
+   "start": 412.209,
+   "end": 412.489,
+   "voz": "LÍVIA",
+   "bloco": 88
+  },
+  {
+   "text": "Os",
+   "start": 413.099,
+   "end": 413.299,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "dois",
+   "start": 413.299,
+   "end": 413.459,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "correram",
+   "start": 413.459,
+   "end": 414.039,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "até",
+   "start": 414.039,
+   "end": 414.259,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "a",
+   "start": 414.259,
+   "end": 414.379,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "padaria.",
+   "start": 414.379,
+   "end": 414.759,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "O",
+   "start": 415.279,
+   "end": 415.379,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "dono",
+   "start": 415.379,
+   "end": 415.699,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "abriu",
+   "start": 415.699,
+   "end": 415.979,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "a",
+   "start": 415.979,
+   "end": 416.079,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "porta",
+   "start": 416.079,
+   "end": 416.319,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "de",
+   "start": 416.319,
+   "end": 416.519,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "pijama,",
+   "start": 416.519,
+   "end": 417.059,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "quase",
+   "start": 417.239,
+   "end": 417.519,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "dormindo.",
+   "start": 417.519,
+   "end": 418.119,
+   "voz": "NARRADOR",
+   "bloco": 89
+  },
+  {
+   "text": "Reforma?",
+   "start": 418.759,
+   "end": 419.359,
+   "voz": "PADEIRO",
+   "bloco": 90
+  },
+  {
+   "text": "A",
+   "start": 419.699,
+   "end": 419.799,
+   "voz": "PADEIRO",
+   "bloco": 90
+  },
+  {
+   "text": "essa",
+   "start": 419.799,
+   "end": 420.059,
+   "voz": "PADEIRO",
+   "bloco": 90
+  },
+  {
+   "text": "hora,",
+   "start": 420.059,
+   "end": 420.459,
+   "voz": "PADEIRO",
+   "bloco": 90
+  },
+  {
+   "text": "menino?",
+   "start": 420.519,
+   "end": 420.899,
+   "voz": "PADEIRO",
+   "bloco": 90
+  },
+  {
+   "text": "Davi",
+   "start": 421.724,
+   "end": 422.024,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "pagou",
+   "start": 422.024,
+   "end": 422.264,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "adiantado",
+   "start": 422.264,
+   "end": 422.844,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "setenta",
+   "start": 422.844,
+   "end": 423.304,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "milhões",
+   "start": 423.304,
+   "end": 423.864,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "de",
+   "start": 423.864,
+   "end": 424.184,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "reais",
+   "start": 424.184,
+   "end": 424.464,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "pelo",
+   "start": 424.464,
+   "end": 424.784,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "quarteirão",
+   "start": 424.784,
+   "end": 425.404,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "e",
+   "start": 425.404,
+   "end": 425.744,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "pela",
+   "start": 425.744,
+   "end": 425.944,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "reforma",
+   "start": 425.944,
+   "end": 426.404,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "completa.",
+   "start": 426.404,
+   "end": 426.864,
+   "voz": "NARRADOR",
+   "bloco": 91
+  },
+  {
+   "text": "Lívia",
+   "start": 427.764,
+   "end": 428.124,
+   "voz": "NARRADOR",
+   "bloco": 92
+  },
+  {
+   "text": "olhou",
+   "start": 428.124,
+   "end": 428.344,
+   "voz": "NARRADOR",
+   "bloco": 92
+  },
+  {
+   "text": "para",
+   "start": 428.344,
+   "end": 428.584,
+   "voz": "NARRADOR",
+   "bloco": 92
+  },
+  {
+   "text": "ele",
+   "start": 428.584,
+   "end": 428.904,
+   "voz": "NARRADOR",
+   "bloco": 92
+  },
+  {
+   "text": "e",
+   "start": 428.904,
+   "end": 429.144,
+   "voz": "NARRADOR",
+   "bloco": 92
+  },
+  {
+   "text": "piscou.",
+   "start": 429.144,
+   "end": 429.584,
+   "voz": "NARRADOR",
+   "bloco": 92
+  },
+  {
+   "text": "Desculpa.",
+   "start": 430.269,
+   "end": 430.829,
+   "voz": "LÍVIA",
+   "bloco": 93
+  },
+  {
+   "text": "Qual",
+   "start": 431.269,
+   "end": 431.449,
+   "voz": "LÍVIA",
+   "bloco": 93
+  },
+  {
+   "text": "é",
+   "start": 431.449,
+   "end": 431.549,
+   "voz": "LÍVIA",
+   "bloco": 93
+  },
+  {
+   "text": "mesmo",
+   "start": 431.549,
+   "end": 431.769,
+   "voz": "LÍVIA",
+   "bloco": 93
+  },
+  {
+   "text": "o",
+   "start": 431.769,
+   "end": 431.819,
+   "voz": "LÍVIA",
+   "bloco": 93
+  },
+  {
+   "text": "seu",
+   "start": 431.769,
+   "end": 431.969,
+   "voz": "LÍVIA",
+   "bloco": 93
+  },
+  {
+   "text": "nome?",
+   "start": 431.969,
+   "end": 432.269,
+   "voz": "LÍVIA",
+   "bloco": 93
+  },
+  {
+   "text": "Durou",
+   "start": 432.909,
+   "end": 433.149,
+   "voz": "NARRADOR",
+   "bloco": 94
+  },
+  {
+   "text": "um",
+   "start": 433.149,
+   "end": 433.309,
+   "voz": "NARRADOR",
+   "bloco": 94
+  },
+  {
+   "text": "instante.",
+   "start": 433.309,
+   "end": 433.809,
+   "voz": "NARRADOR",
+   "bloco": 94
+  },
+  {
+   "text": "Pareceu",
+   "start": 434.289,
+   "end": 434.749,
+   "voz": "NARRADOR",
+   "bloco": 94
+  },
+  {
+   "text": "um",
+   "start": 434.749,
+   "end": 435.129,
+   "voz": "NARRADOR",
+   "bloco": 94
+  },
+  {
+   "text": "ano.",
+   "start": 435.129,
+   "end": 435.389,
+   "voz": "NARRADOR",
+   "bloco": 94
+  },
+  {
+   "text": "Restam",
+   "start": 436.559,
+   "end": 436.939,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "setenta",
+   "start": 436.939,
+   "end": 437.205,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "e",
+   "start": 437.205,
+   "end": 437.472,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "nove",
+   "start": 437.472,
+   "end": 437.739,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "milhões",
+   "start": 437.739,
+   "end": 438.299,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "e",
+   "start": 438.299,
+   "end": 438.479,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "quinhentos",
+   "start": 438.479,
+   "end": 438.859,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "mil",
+   "start": 438.859,
+   "end": 439.239,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "reais.",
+   "start": 439.239,
+   "end": 439.559,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "Restam",
+   "start": 440.119,
+   "end": 440.519,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "quatro",
+   "start": 440.519,
+   "end": 440.959,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "horas.",
+   "start": 440.959,
+   "end": 441.319,
+   "voz": "NARRADOR",
+   "bloco": 95
+  },
+  {
+   "text": "Um",
+   "start": 441.874,
+   "end": 442.004,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "colecionador",
+   "start": 442.004,
+   "end": 442.684,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "vendeu",
+   "start": 442.684,
+   "end": 443.064,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "carros",
+   "start": 443.064,
+   "end": 443.464,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "clássicos",
+   "start": 443.464,
+   "end": 444.144,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "e",
+   "start": 444.144,
+   "end": 444.344,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "tênis",
+   "start": 444.344,
+   "end": 444.644,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "raros",
+   "start": 444.644,
+   "end": 445.004,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "por",
+   "start": 445.004,
+   "end": 445.304,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "quarenta",
+   "start": 445.304,
+   "end": 445.824,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "milhões",
+   "start": 445.824,
+   "end": 446.264,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "de",
+   "start": 446.264,
+   "end": 446.484,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "reais.",
+   "start": 446.484,
+   "end": 446.764,
+   "voz": "NARRADOR",
+   "bloco": 96
+  },
+  {
+   "text": "Em",
+   "start": 447.434,
+   "end": 447.594,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "casa,",
+   "start": 447.594,
+   "end": 447.934,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "a",
+   "start": 448.254,
+   "end": 448.304,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "mãe",
+   "start": 448.274,
+   "end": 448.434,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "ajeitou",
+   "start": 448.434,
+   "end": 448.854,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "o",
+   "start": 448.854,
+   "end": 448.954,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "cabelo",
+   "start": 448.954,
+   "end": 449.394,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "e",
+   "start": 449.394,
+   "end": 449.514,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "puxou",
+   "start": 449.514,
+   "end": 449.834,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "uma",
+   "start": 449.834,
+   "end": 450.014,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "cadeira.",
+   "start": 450.014,
+   "end": 450.474,
+   "voz": "NARRADOR",
+   "bloco": 97
+  },
+  {
+   "text": "Boa",
+   "start": 451.054,
+   "end": 451.294,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "noite,",
+   "start": 451.294,
+   "end": 451.494,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "moço.",
+   "start": 451.694,
+   "end": 452.014,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "O",
+   "start": 452.294,
+   "end": 452.414,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "senhor",
+   "start": 452.414,
+   "end": 452.514,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "aceita",
+   "start": 452.514,
+   "end": 452.874,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "um",
+   "start": 452.874,
+   "end": 452.974,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "café?",
+   "start": 452.974,
+   "end": 453.194,
+   "voz": "MÃE",
+   "bloco": 98
+  },
+  {
+   "text": "Ela",
+   "start": 453.894,
+   "end": 454.014,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "olhava",
+   "start": 454.014,
+   "end": 454.334,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "para",
+   "start": 454.334,
+   "end": 454.554,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "o",
+   "start": 454.554,
+   "end": 454.674,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "filho",
+   "start": 454.674,
+   "end": 454.934,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "como",
+   "start": 454.934,
+   "end": 455.194,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "para",
+   "start": 455.194,
+   "end": 455.434,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "um",
+   "start": 455.434,
+   "end": 455.574,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "estranho",
+   "start": 455.574,
+   "end": 456.114,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "educado.",
+   "start": 456.114,
+   "end": 456.614,
+   "voz": "NARRADOR",
+   "bloco": 99
+  },
+  {
+   "text": "Aceito,",
+   "start": 457.184,
+   "end": 457.724,
+   "voz": "DAVI",
+   "bloco": 100
+  },
+  {
+   "text": "sim.",
+   "start": 457.724,
+   "end": 457.964,
+   "voz": "DAVI",
+   "bloco": 100
+  },
+  {
+   "text": "Obrigado,",
+   "start": 458.364,
+   "end": 458.824,
+   "voz": "DAVI",
+   "bloco": 100
+  },
+  {
+   "text": "dona.",
+   "start": 458.884,
+   "end": 459.064,
+   "voz": "DAVI",
+   "bloco": 100
+  },
+  {
+   "text": "Restam",
+   "start": 460.254,
+   "end": 460.614,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "trinta",
+   "start": 460.614,
+   "end": 460.834,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "e",
+   "start": 460.834,
+   "end": 461.054,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "nove",
+   "start": 461.054,
+   "end": 461.274,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "milhões",
+   "start": 461.274,
+   "end": 461.814,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "e",
+   "start": 461.814,
+   "end": 462.074,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "quinhentos",
+   "start": 462.074,
+   "end": 462.474,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "mil",
+   "start": 462.474,
+   "end": 462.854,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "reais.",
+   "start": 462.854,
+   "end": 463.154,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "Restam",
+   "start": 463.734,
+   "end": 464.094,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "duas",
+   "start": 464.094,
+   "end": 464.474,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "horas.",
+   "start": 464.474,
+   "end": 464.814,
+   "voz": "NARRADOR",
+   "bloco": 101
+  },
+  {
+   "text": "Ele",
+   "start": 465.454,
+   "end": 465.594,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "bancou",
+   "start": 465.594,
+   "end": 465.954,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "no",
+   "start": 465.954,
+   "end": 466.074,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "cartão",
+   "start": 466.074,
+   "end": 466.494,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "jantar",
+   "start": 466.494,
+   "end": 467.074,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "e",
+   "start": 467.074,
+   "end": 467.214,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "shows",
+   "start": 467.214,
+   "end": 467.534,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "para",
+   "start": 467.534,
+   "end": 467.774,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "a",
+   "start": 467.774,
+   "end": 467.824,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "rua",
+   "start": 467.774,
+   "end": 468.054,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "inteira:",
+   "start": 468.054,
+   "end": 468.379,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "trinta",
+   "start": 468.379,
+   "end": 468.704,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "e",
+   "start": 468.704,
+   "end": 469.029,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "nove",
+   "start": 469.029,
+   "end": 469.354,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "milhões",
+   "start": 469.354,
+   "end": 470.074,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "quatrocentos",
+   "start": 470.074,
+   "end": 470.24,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "e",
+   "start": 470.24,
+   "end": 470.407,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "cinquenta",
+   "start": 470.407,
+   "end": 470.574,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "mil",
+   "start": 470.574,
+   "end": 471.694,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "reais.",
+   "start": 471.694,
+   "end": 472.014,
+   "voz": "NARRADOR",
+   "bloco": 102
+  },
+  {
+   "text": "Na",
+   "start": 472.579,
+   "end": 472.709,
+   "voz": "NARRADOR",
+   "bloco": 103
+  },
+  {
+   "text": "geladeira,",
+   "start": 472.709,
+   "end": 473.349,
+   "voz": "NARRADOR",
+   "bloco": 103
+  },
+  {
+   "text": "a",
+   "start": 473.569,
+   "end": 473.629,
+   "voz": "NARRADOR",
+   "bloco": 103
+  },
+  {
+   "text": "polaroid",
+   "start": 473.629,
+   "end": 474.109,
+   "voz": "NARRADOR",
+   "bloco": 103
+  },
+  {
+   "text": "ficou",
+   "start": 474.109,
+   "end": 474.409,
+   "voz": "NARRADOR",
+   "bloco": 103
+  },
+  {
+   "text": "quase",
+   "start": 474.409,
+   "end": 474.849,
+   "voz": "NARRADOR",
+   "bloco": 103
+  },
+  {
+   "text": "branca.",
+   "start": 474.849,
+   "end": 475.389,
+   "voz": "NARRADOR",
+   "bloco": 103
+  },
+  {
+   "text": "Restam",
+   "start": 476.459,
+   "end": 476.839,
+   "voz": "NARRADOR",
+   "bloco": 104
+  },
+  {
+   "text": "cinquenta",
+   "start": 476.839,
+   "end": 477.439,
+   "voz": "NARRADOR",
+   "bloco": 104
+  },
+  {
+   "text": "mil",
+   "start": 477.439,
+   "end": 477.759,
+   "voz": "NARRADOR",
+   "bloco": 104
+  },
+  {
+   "text": "reais.",
+   "start": 477.759,
+   "end": 478.039,
+   "voz": "NARRADOR",
+   "bloco": 104
+  },
+  {
+   "text": "Restam",
+   "start": 478.559,
+   "end": 478.999,
+   "voz": "NARRADOR",
+   "bloco": 104
+  },
+  {
+   "text": "uma",
+   "start": 478.999,
+   "end": 479.359,
+   "voz": "NARRADOR",
+   "bloco": 104
+  },
+  {
+   "text": "hora.",
+   "start": 479.359,
+   "end": 479.699,
+   "voz": "NARRADOR",
+   "bloco": 104
+  },
+  {
+   "text": "E",
+   "start": 480.129,
+   "end": 480.279,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "veio",
+   "start": 480.279,
+   "end": 480.539,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "a",
+   "start": 480.539,
+   "end": 480.679,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "precisão.",
+   "start": 480.899,
+   "end": 481.259,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "Nada",
+   "start": 481.639,
+   "end": 481.959,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "que",
+   "start": 481.959,
+   "end": 482.199,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "ofereciam",
+   "start": 482.199,
+   "end": 482.839,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "fechava",
+   "start": 482.839,
+   "end": 483.279,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "a",
+   "start": 483.279,
+   "end": 483.439,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "conta.",
+   "start": 483.439,
+   "end": 483.739,
+   "voz": "NARRADOR",
+   "bloco": 105
+  },
+  {
+   "text": "Faço",
+   "start": 484.269,
+   "end": 484.539,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "essa",
+   "start": 484.539,
+   "end": 484.739,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "moto",
+   "start": 484.739,
+   "end": 484.999,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "por",
+   "start": 484.999,
+   "end": 485.239,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "quarenta",
+   "start": 485.239,
+   "end": 485.612,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "e",
+   "start": 485.612,
+   "end": 485.985,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "nove",
+   "start": 485.985,
+   "end": 486.359,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "mil",
+   "start": 486.359,
+   "end": 486.732,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "e",
+   "start": 486.732,
+   "end": 487.105,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "novecentos.",
+   "start": 487.105,
+   "end": 487.189,
+   "voz": "VENDEDOR",
+   "bloco": 106
+  },
+  {
+   "text": "Não!",
+   "start": 487.639,
+   "end": 487.879,
+   "voz": "DAVI",
+   "bloco": 107
+  },
+  {
+   "text": "Vão",
+   "start": 488.279,
+   "end": 488.399,
+   "voz": "DAVI",
+   "bloco": 107
+  },
+  {
+   "text": "sobrar",
+   "start": 488.399,
+   "end": 488.739,
+   "voz": "DAVI",
+   "bloco": 107
+  },
+  {
+   "text": "cem",
+   "start": 488.739,
+   "end": 489.099,
+   "voz": "DAVI",
+   "bloco": 107
+  },
+  {
+   "text": "reais!",
+   "start": 489.099,
+   "end": 489.439,
+   "voz": "DAVI",
+   "bloco": 107
+  },
+  {
+   "text": "Davi",
+   "start": 490.289,
+   "end": 490.689,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "abriu",
+   "start": 490.689,
+   "end": 491.109,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "o",
+   "start": 491.109,
+   "end": 491.209,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "caderninho",
+   "start": 491.209,
+   "end": 491.569,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "azul.",
+   "start": 491.569,
+   "end": 491.889,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "Letras",
+   "start": 492.409,
+   "end": 492.649,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "tortas",
+   "start": 492.649,
+   "end": 493.249,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "de",
+   "start": 493.249,
+   "end": 493.369,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "criança",
+   "start": 493.369,
+   "end": 493.769,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "enchiam",
+   "start": 493.769,
+   "end": 494.309,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "as",
+   "start": 494.309,
+   "end": 494.509,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "páginas.",
+   "start": 494.509,
+   "end": 495.089,
+   "voz": "NARRADOR",
+   "bloco": 108
+  },
+  {
+   "text": "Pão",
+   "start": 495.519,
+   "end": 495.689,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "francês,",
+   "start": 495.689,
+   "end": 496.289,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "leite,",
+   "start": 496.829,
+   "end": 497.189,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "sonho.",
+   "start": 497.529,
+   "end": 498.069,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "E,",
+   "start": 498.469,
+   "end": 498.589,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "no",
+   "start": 498.789,
+   "end": 498.909,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "canto",
+   "start": 498.909,
+   "end": 499.229,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "da",
+   "start": 499.229,
+   "end": 499.329,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "primeira",
+   "start": 499.329,
+   "end": 499.629,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "folha,",
+   "start": 499.629,
+   "end": 500.129,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "o",
+   "start": 500.549,
+   "end": 500.629,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "forno",
+   "start": 500.629,
+   "end": 501.009,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "antigo.",
+   "start": 501.009,
+   "end": 501.529,
+   "voz": "NARRADOR",
+   "bloco": 109
+  },
+  {
+   "text": "O",
+   "start": 501.969,
+   "end": 502.099,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "padeiro",
+   "start": 502.099,
+   "end": 502.459,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "sempre",
+   "start": 502.459,
+   "end": 502.839,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "quis",
+   "start": 502.839,
+   "end": 503.179,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "vender",
+   "start": 503.179,
+   "end": 503.459,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "aquele",
+   "start": 503.459,
+   "end": 503.719,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "forno",
+   "start": 503.719,
+   "end": 504.179,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "pelo",
+   "start": 504.179,
+   "end": 504.379,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "mesmo",
+   "start": 504.379,
+   "end": 504.779,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "preço.",
+   "start": 504.779,
+   "end": 505.219,
+   "voz": "NARRADOR",
+   "bloco": 110
+  },
+  {
+   "text": "Quarenta",
+   "start": 505.819,
+   "end": 505.869,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "e",
+   "start": 505.819,
+   "end": 505.869,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "nove",
+   "start": 505.819,
+   "end": 506.005,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "mil,",
+   "start": 506.005,
+   "end": 506.274,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "novecentos",
+   "start": 506.274,
+   "end": 506.543,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "e",
+   "start": 506.543,
+   "end": 506.812,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "noventa",
+   "start": 506.812,
+   "end": 507.081,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "e",
+   "start": 507.081,
+   "end": 507.35,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "nove",
+   "start": 507.35,
+   "end": 507.619,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "reais.",
+   "start": 507.619,
+   "end": 508.639,
+   "voz": "DAVI",
+   "bloco": 111
+  },
+  {
+   "text": "Rapaz...",
+   "start": 509.479,
+   "end": 510.079,
+   "voz": "PADEIRO",
+   "bloco": 112
+  },
+  {
+   "text": "só",
+   "start": 510.639,
+   "end": 511.019,
+   "voz": "PADEIRO",
+   "bloco": 112
+  },
+  {
+   "text": "um",
+   "start": 511.019,
+   "end": 511.159,
+   "voz": "PADEIRO",
+   "bloco": 112
+  },
+  {
+   "text": "menino",
+   "start": 511.159,
+   "end": 511.579,
+   "voz": "PADEIRO",
+   "bloco": 112
+  },
+  {
+   "text": "anotou",
+   "start": 511.579,
+   "end": 511.979,
+   "voz": "PADEIRO",
+   "bloco": 112
+  },
+  {
+   "text": "isso.",
+   "start": 511.979,
+   "end": 512.279,
+   "voz": "PADEIRO",
+   "bloco": 112
+  },
+  {
+   "text": "Era",
+   "start": 512.799,
+   "end": 512.989,
+   "voz": "DAVI",
+   "bloco": 113
+  },
+  {
+   "text": "eu.",
+   "start": 512.989,
+   "end": 513.309,
+   "voz": "DAVI",
+   "bloco": 113
+  },
+  {
+   "text": "Ele",
+   "start": 513.878,
+   "end": 513.998,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "pagou",
+   "start": 513.998,
+   "end": 514.318,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "quarenta",
+   "start": 514.318,
+   "end": 514.638,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "e",
+   "start": 514.638,
+   "end": 514.958,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "nove",
+   "start": 514.958,
+   "end": 515.278,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "mil",
+   "start": 515.278,
+   "end": 515.598,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "novecentos",
+   "start": 515.598,
+   "end": 515.918,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "e",
+   "start": 515.918,
+   "end": 516.238,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "noventa",
+   "start": 516.238,
+   "end": 516.558,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "e",
+   "start": 516.558,
+   "end": 516.878,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "nove",
+   "start": 516.878,
+   "end": 517.198,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "reais.",
+   "start": 517.198,
+   "end": 517.518,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "O",
+   "start": 517.518,
+   "end": 517.978,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "forno",
+   "start": 517.978,
+   "end": 518.398,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "era",
+   "start": 518.398,
+   "end": 518.578,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "dele.",
+   "start": 518.578,
+   "end": 518.978,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "Faltava",
+   "start": 519.358,
+   "end": 519.838,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "um",
+   "start": 519.838,
+   "end": 520.278,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "real,",
+   "start": 520.278,
+   "end": 520.718,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "exatamente",
+   "start": 520.718,
+   "end": 521.398,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "o",
+   "start": 521.398,
+   "end": 521.638,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "preço",
+   "start": 521.638,
+   "end": 521.878,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "da",
+   "start": 521.878,
+   "end": 522.078,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "bala",
+   "start": 522.078,
+   "end": 522.338,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "de",
+   "start": 522.338,
+   "end": 522.478,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "menta.",
+   "start": 522.478,
+   "end": 522.858,
+   "voz": "NARRADOR",
+   "bloco": 114
+  },
+  {
+   "text": "Mas",
+   "start": 523.308,
+   "end": 523.508,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "Dona",
+   "start": 523.508,
+   "end": 523.928,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "Cida,",
+   "start": 523.928,
+   "end": 524.348,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "assustada,",
+   "start": 524.348,
+   "end": 525.048,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "ficou",
+   "start": 525.228,
+   "end": 525.408,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "entre",
+   "start": 525.408,
+   "end": 525.708,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "ele",
+   "start": 525.708,
+   "end": 526.048,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "e",
+   "start": 526.048,
+   "end": 526.268,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "o",
+   "start": 526.268,
+   "end": 526.348,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "balcão.",
+   "start": 526.348,
+   "end": 526.748,
+   "voz": "NARRADOR",
+   "bloco": 115
+  },
+  {
+   "text": "Quem",
+   "start": 527.288,
+   "end": 527.478,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "é",
+   "start": 527.478,
+   "end": 527.618,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "você?",
+   "start": 527.618,
+   "end": 527.878,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "Por",
+   "start": 528.358,
+   "end": 528.518,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "que",
+   "start": 528.518,
+   "end": 528.638,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "está",
+   "start": 528.638,
+   "end": 528.838,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "me",
+   "start": 528.838,
+   "end": 528.978,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "chamando",
+   "start": 528.978,
+   "end": 529.298,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "de",
+   "start": 529.298,
+   "end": 529.478,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "mãe?",
+   "start": 529.478,
+   "end": 529.678,
+   "voz": "MÃE",
+   "bloco": 116
+  },
+  {
+   "text": "Lívia",
+   "start": 530.298,
+   "end": 530.718,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "ergueu",
+   "start": 530.718,
+   "end": 531.198,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "a",
+   "start": 531.198,
+   "end": 531.258,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "polaroid.",
+   "start": 531.258,
+   "end": 532.218,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "No",
+   "start": 532.218,
+   "end": 532.338,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "meio",
+   "start": 532.338,
+   "end": 532.578,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "do",
+   "start": 532.578,
+   "end": 532.718,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "branco,",
+   "start": 532.718,
+   "end": 533.138,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "surgiram",
+   "start": 533.258,
+   "end": 533.698,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "os",
+   "start": 533.698,
+   "end": 533.918,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "três",
+   "start": 533.918,
+   "end": 534.158,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "abraçados.",
+   "start": 534.158,
+   "end": 534.878,
+   "voz": "NARRADOR",
+   "bloco": 117
+  },
+  {
+   "text": "A",
+   "start": 535.468,
+   "end": 535.608,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "mãe",
+   "start": 535.608,
+   "end": 535.788,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "olhou",
+   "start": 535.788,
+   "end": 536.068,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "a",
+   "start": 536.068,
+   "end": 536.208,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "foto.",
+   "start": 536.208,
+   "end": 536.588,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "Depois",
+   "start": 536.928,
+   "end": 537.268,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "viu",
+   "start": 537.268,
+   "end": 537.608,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "a",
+   "start": 537.608,
+   "end": 537.728,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "moeda",
+   "start": 537.728,
+   "end": 538.048,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "furada",
+   "start": 538.048,
+   "end": 538.528,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "balançando",
+   "start": 538.528,
+   "end": 539.208,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "no",
+   "start": 539.208,
+   "end": 539.328,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "chaveiro.",
+   "start": 539.328,
+   "end": 539.928,
+   "voz": "NARRADOR",
+   "bloco": 118
+  },
+  {
+   "text": "Essa",
+   "start": 540.378,
+   "end": 540.608,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "moeda",
+   "start": 540.608,
+   "end": 540.928,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "é",
+   "start": 540.928,
+   "end": 541.068,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "minha.",
+   "start": 541.068,
+   "end": 541.348,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "Eu",
+   "start": 541.748,
+   "end": 541.868,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "só",
+   "start": 541.868,
+   "end": 542.008,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "daria",
+   "start": 542.008,
+   "end": 542.348,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "isso",
+   "start": 542.348,
+   "end": 542.668,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "a",
+   "start": 542.668,
+   "end": 542.788,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "quem",
+   "start": 542.788,
+   "end": 542.908,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "eu",
+   "start": 542.908,
+   "end": 543.048,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "amasse",
+   "start": 543.048,
+   "end": 543.408,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "muito.",
+   "start": 543.408,
+   "end": 543.908,
+   "voz": "MÃE",
+   "bloco": 119
+  },
+  {
+   "text": "Resta",
+   "start": 545.118,
+   "end": 545.508,
+   "voz": "NARRADOR",
+   "bloco": 120
+  },
+  {
+   "text": "um",
+   "start": 545.508,
+   "end": 545.888,
+   "voz": "NARRADOR",
+   "bloco": 120
+  },
+  {
+   "text": "real.",
+   "start": 545.888,
+   "end": 546.168,
+   "voz": "NARRADOR",
+   "bloco": 120
+  },
+  {
+   "text": "Restam",
+   "start": 546.648,
+   "end": 546.988,
+   "voz": "NARRADOR",
+   "bloco": 120
+  },
+  {
+   "text": "sete",
+   "start": 546.988,
+   "end": 547.488,
+   "voz": "NARRADOR",
+   "bloco": 120
+  },
+  {
+   "text": "segundos.",
+   "start": 547.488,
+   "end": 547.968,
+   "voz": "NARRADOR",
+   "bloco": 120
+  },
+  {
+   "text": "Uma",
+   "start": 548.738,
+   "end": 548.898,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "bala",
+   "start": 548.898,
+   "end": 549.298,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "de",
+   "start": 549.298,
+   "end": 549.418,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "menta.",
+   "start": 549.418,
+   "end": 549.858,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "Aquela",
+   "start": 550.118,
+   "end": 550.538,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "de",
+   "start": 550.538,
+   "end": 550.698,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "um",
+   "start": 550.698,
+   "end": 550.798,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "real.",
+   "start": 550.798,
+   "end": 550.998,
+   "voz": "DAVI",
+   "bloco": 121
+  },
+  {
+   "text": "A",
+   "start": 551.568,
+   "end": 551.698,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "mesma",
+   "start": 551.698,
+   "end": 552.078,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "da",
+   "start": 552.078,
+   "end": 552.298,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "infância.",
+   "start": 552.298,
+   "end": 552.858,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "Dona",
+   "start": 553.178,
+   "end": 553.458,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "Cida",
+   "start": 553.458,
+   "end": 553.798,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "segurou",
+   "start": 553.798,
+   "end": 554.298,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "a",
+   "start": 554.298,
+   "end": 554.458,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "mão",
+   "start": 554.458,
+   "end": 554.558,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "do",
+   "start": 554.558,
+   "end": 554.718,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "filho.",
+   "start": 554.718,
+   "end": 555.018,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "O",
+   "start": 555.378,
+   "end": 555.518,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "padeiro",
+   "start": 555.518,
+   "end": 555.938,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "apertou",
+   "start": 555.938,
+   "end": 556.538,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "o",
+   "start": 556.538,
+   "end": 556.658,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "botão.",
+   "start": 556.658,
+   "end": 556.978,
+   "voz": "NARRADOR",
+   "bloco": 122
+  },
+  {
+   "text": "Restam",
+   "start": 558.118,
+   "end": 558.458,
+   "voz": "NARRADOR",
+   "bloco": 123
+  },
+  {
+   "text": "zero",
+   "start": 558.458,
+   "end": 558.898,
+   "voz": "NARRADOR",
+   "bloco": 123
+  },
+  {
+   "text": "reais.",
+   "start": 558.898,
+   "end": 559.238,
+   "voz": "NARRADOR",
+   "bloco": 123
+  },
+  {
+   "text": "Sobraram",
+   "start": 559.718,
+   "end": 560.178,
+   "voz": "NARRADOR",
+   "bloco": 123
+  },
+  {
+   "text": "três",
+   "start": 560.178,
+   "end": 560.638,
+   "voz": "NARRADOR",
+   "bloco": 123
+  },
+  {
+   "text": "segundos.",
+   "start": 560.638,
+   "end": 561.118,
+   "voz": "NARRADOR",
+   "bloco": 123
+  },
+  {
+   "text": "A",
+   "start": 561.838,
+   "end": 561.938,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "polaroid",
+   "start": 561.938,
+   "end": 562.458,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "explodiu",
+   "start": 562.458,
+   "end": 563.018,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "em",
+   "start": 563.018,
+   "end": 563.198,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "cores.",
+   "start": 563.198,
+   "end": 563.538,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "Apelido,",
+   "start": 564.058,
+   "end": 564.678,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "bicicleta,",
+   "start": 564.878,
+   "end": 565.598,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "formatura,",
+   "start": 565.738,
+   "end": 566.338,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "canção,",
+   "start": 566.578,
+   "end": 567.018,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "viagem",
+   "start": 567.318,
+   "end": 567.778,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "e",
+   "start": 567.778,
+   "end": 567.958,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "promessa",
+   "start": 567.958,
+   "end": 568.478,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "voltaram",
+   "start": 568.478,
+   "end": 569.298,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "de",
+   "start": 569.298,
+   "end": 569.518,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "uma",
+   "start": 569.518,
+   "end": 569.678,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "vez.",
+   "start": 569.678,
+   "end": 570.038,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "A",
+   "start": 570.518,
+   "end": 570.618,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "casa",
+   "start": 570.618,
+   "end": 570.998,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "estava",
+   "start": 570.998,
+   "end": 571.378,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "salva.",
+   "start": 571.378,
+   "end": 571.978,
+   "voz": "NARRADOR",
+   "bloco": 124
+  },
+  {
+   "text": "Uma",
+   "start": 572.468,
+   "end": 572.628,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "última",
+   "start": 572.628,
+   "end": 573.008,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "nota",
+   "start": 573.008,
+   "end": 573.448,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "caiu.",
+   "start": 573.448,
+   "end": 573.968,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "Dessa",
+   "start": 574.288,
+   "end": 574.488,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "vez,",
+   "start": 574.488,
+   "end": 574.828,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "a",
+   "start": 575.288,
+   "end": 575.338,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "mãe",
+   "start": 575.328,
+   "end": 575.488,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "olhou",
+   "start": 575.488,
+   "end": 575.808,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "para",
+   "start": 575.808,
+   "end": 576.028,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "cima",
+   "start": 576.028,
+   "end": 576.508,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "e",
+   "start": 576.508,
+   "end": 576.828,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "sorriu.",
+   "start": 576.828,
+   "end": 577.328,
+   "voz": "NARRADOR",
+   "bloco": 125
+  },
+  {
+   "text": "Levanta,",
+   "start": 577.778,
+   "end": 578.438,
+   "voz": "MÃE",
+   "bloco": 126
+  },
+  {
+   "text": "Moedinha.",
+   "start": 578.438,
+   "end": 578.918,
+   "voz": "MÃE",
+   "bloco": 126
+  },
+  {
+   "text": "A",
+   "start": 579.158,
+   "end": 579.238,
+   "voz": "MÃE",
+   "bloco": 126
+  },
+  {
+   "text": "chuva",
+   "start": 579.238,
+   "end": 579.458,
+   "voz": "MÃE",
+   "bloco": 126
+  },
+  {
+   "text": "acabou.",
+   "start": 579.458,
+   "end": 579.838,
+   "voz": "MÃE",
+   "bloco": 126
+  },
+  {
+   "text": "A",
+   "start": 580.448,
+   "end": 580.568,
+   "voz": "DAVI",
+   "bloco": 127
+  },
+  {
+   "text": "senhora",
+   "start": 580.568,
+   "end": 580.828,
+   "voz": "DAVI",
+   "bloco": 127
+  },
+  {
+   "text": "viu",
+   "start": 580.828,
+   "end": 581.108,
+   "voz": "DAVI",
+   "bloco": 127
+  },
+  {
+   "text": "a",
+   "start": 581.108,
+   "end": 581.248,
+   "voz": "DAVI",
+   "bloco": 127
+  },
+  {
+   "text": "chuva?",
+   "start": 581.248,
+   "end": 581.628,
+   "voz": "DAVI",
+   "bloco": 127
+  },
+  {
+   "text": "Vi",
+   "start": 582.208,
+   "end": 582.368,
+   "voz": "MÃE",
+   "bloco": 128
+  },
+  {
+   "text": "as",
+   "start": 582.368,
+   "end": 582.588,
+   "voz": "MÃE",
+   "bloco": 128
+  },
+  {
+   "text": "duas,",
+   "start": 582.588,
+   "end": 582.888,
+   "voz": "MÃE",
+   "bloco": 128
+  },
+  {
+   "text": "meu",
+   "start": 583.048,
+   "end": 583.128,
+   "voz": "MÃE",
+   "bloco": 128
+  },
+  {
+   "text": "filho.",
+   "start": 583.128,
+   "end": 583.428,
+   "voz": "MÃE",
+   "bloco": 128
+  },
+  {
+   "text": "E",
+   "start": 584.078,
+   "end": 584.218,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "eu",
+   "start": 584.218,
+   "end": 584.298,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "lembrei",
+   "start": 584.298,
+   "end": 584.798,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "por",
+   "start": 584.798,
+   "end": 584.978,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "que",
+   "start": 584.978,
+   "end": 585.098,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "confio",
+   "start": 585.098,
+   "end": 585.458,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "em",
+   "start": 585.458,
+   "end": 585.578,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "você.",
+   "start": 585.578,
+   "end": 585.898,
+   "voz": "LÍVIA",
+   "bloco": 129
+  },
+  {
+   "text": "Se",
+   "start": 586.468,
+   "end": 586.628,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "essa",
+   "start": 586.628,
+   "end": 586.828,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "história",
+   "start": 586.828,
+   "end": 587.168,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "te",
+   "start": 587.168,
+   "end": 587.328,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "prendeu,",
+   "start": 587.328,
+   "end": 587.788,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "se",
+   "start": 587.988,
+   "end": 588.068,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "inscreve",
+   "start": 588.068,
+   "end": 588.588,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "no",
+   "start": 588.588,
+   "end": 588.688,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "canal",
+   "start": 588.688,
+   "end": 589.028,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "e",
+   "start": 589.028,
+   "end": 589.268,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "comenta",
+   "start": 589.268,
+   "end": 589.688,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "qual",
+   "start": 589.688,
+   "end": 589.968,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "lembrança",
+   "start": 589.968,
+   "end": 590.568,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "você",
+   "start": 590.568,
+   "end": 590.828,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "jamais",
+   "start": 590.828,
+   "end": 591.228,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "venderia.",
+   "start": 591.228,
+   "end": 591.968,
+   "voz": "NARRADOR",
+   "bloco": 130
+  },
+  {
+   "text": "Você",
+   "start": 592.378,
+   "end": 592.568,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "gastaria",
+   "start": 592.568,
+   "end": 593.028,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "tudo",
+   "start": 593.028,
+   "end": 593.388,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "e",
+   "start": 593.388,
+   "end": 593.588,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "perderia",
+   "start": 593.588,
+   "end": 594.068,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "as",
+   "start": 594.068,
+   "end": 594.168,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "lembranças,",
+   "start": 594.168,
+   "end": 594.888,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "ou",
+   "start": 594.888,
+   "end": 595.168,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "guardaria",
+   "start": 595.168,
+   "end": 595.668,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "um",
+   "start": 595.668,
+   "end": 595.868,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "real",
+   "start": 595.868,
+   "end": 596.148,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "e",
+   "start": 596.148,
+   "end": 596.468,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "perderia",
+   "start": 596.468,
+   "end": 596.968,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "a",
+   "start": 596.968,
+   "end": 597.028,
+   "voz": "NARRADOR",
+   "bloco": 131
+  },
+  {
+   "text": "casa?",
+   "start": 597.028,
+   "end": 597.288,
+   "voz": "NARRADOR",
+   "bloco": 131
+  }
+ ],
+ "blocos": [
+  {
+   "i": 0,
+   "voz": "NARRADOR",
+   "texto": "Davi acordou às oito da manhã com o próprio quarto chovendo dinheiro.",
+   "cena": 0,
+   "inicio": 0.0,
+   "fim": 4.41
+  },
+  {
+   "i": 1,
+   "voz": "NARRADOR",
+   "texto": "Notas desciam do teto e cobriam o chão. Sobre a cabeça dele, um contador brilhava.",
+   "cena": 0,
+   "inicio": 4.69,
+   "fim": 10.605
+  },
+  {
+   "i": 2,
+   "voz": "NARRADOR",
+   "texto": "Restam um bilhão de reais. Restam vinte e quatro horas.",
+   "cena": 1,
+   "inicio": 11.505,
+   "fim": 15.685
+  },
+  {
+   "i": 3,
+   "voz": "DAVI",
+   "texto": "Mãe! Corre aqui! Tá chovendo dinheiro!",
+   "cena": 1,
+   "inicio": 16.035,
+   "fim": 18.895
+  },
+  {
+   "i": 4,
+   "voz": "NARRADOR",
+   "texto": "Dona Cida, de cinquenta e oito anos, atravessou a chuva sem olhar para nenhuma nota.",
+   "cena": 1,
+   "inicio": 19.245,
+   "fim": 24.375
+  },
+  {
+   "i": 5,
+   "voz": "MÃE",
+   "texto": "Chovendo é a sua cueca no chão. Levanta.",
+   "cena": 1,
+   "inicio": 24.725,
+   "fim": 27.745
+  },
+  {
+   "i": 6,
+   "voz": "NARRADOR",
+   "texto": "Uma voz avisou: gaste tudo, sem doar nem destruir. Cada compra apaga uma lembrança sua em quem você ama.",
+   "cena": 1,
+   "inicio": 28.095,
+   "fim": 35.875
+  },
+  {
+   "i": 7,
+   "voz": "NARRADOR",
+   "texto": "Se sobrar um único real, ele perde tudo o que comprou. E Dona Cida perde a casa.",
+   "cena": 1,
+   "inicio": 36.155,
+   "fim": 41.885
+  },
+  {
+   "i": 8,
+   "voz": "NARRADOR",
+   "texto": "Lívia, sua namorada de vinte e seis anos, também corria o risco de esquecê-lo.",
+   "cena": 1,
+   "inicio": 42.165,
+   "fim": 46.575
+  },
+  {
+   "i": 9,
+   "voz": "NARRADOR",
+   "texto": "Davi, de vinte e sete, apertou o chaveiro com a moeda de um real furada que a mãe lhe deu.",
+   "cena": 1,
+   "inicio": 46.855,
+   "fim": 52.265
+  },
+  {
+   "i": 10,
+   "voz": "MÃE",
+   "texto": "Essa não se gasta nunca, ouviu?",
+   "cena": 1,
+   "inicio": 52.615,
+   "fim": 54.445
+  },
+  {
+   "i": 11,
+   "voz": "NARRADOR",
+   "texto": "Na geladeira, uma polaroid mostrava Davi, a mãe e Lívia, rindo apertados.",
+   "cena": 1,
+   "inicio": 54.795,
+   "fim": 60.045
+  },
+  {
+   "i": 12,
+   "voz": "NARRADOR",
+   "texto": "No bolso, o caderninho azul de troco da padaria. Sabia cada preço de cabeça.",
+   "cena": 1,
+   "inicio": 60.325,
+   "fim": 65.565
+  },
+  {
+   "i": 13,
+   "voz": "DAVI",
+   "texto": "Isso só pode ser sonho. Vou testar.",
+   "cena": 1,
+   "inicio": 65.915,
+   "fim": 68.585
+  },
+  {
+   "i": 14,
+   "voz": "NARRADOR",
+   "texto": "Na cozinha, ele tocou no celular e comprou um carro esportivo de quinhentos mil reais.",
+   "cena": 1,
+   "inicio": 68.935,
+   "fim": 74.195
+  },
+  {
+   "i": 15,
+   "voz": "NARRADOR",
+   "texto": "O carro surgiu no quintal e esmagou o varal. Diante da geladeira, a mãe foi chamar o filho.",
+   "cena": 1,
+   "inicio": 74.475,
+   "fim": 80.335
+  },
+  {
+   "i": 16,
+   "voz": "MÃE",
+   "texto": "Vem ver isso, mo... mo...",
+   "cena": 1,
+   "inicio": 80.685,
+   "fim": 82.865
+  },
+  {
+   "i": 17,
+   "voz": "NARRADOR",
+   "texto": "Ela travou. Durante vinte e sete anos, tinha chamado Davi de Moedinha.",
+   "cena": 1,
+   "inicio": 83.215,
+   "fim": 88.335
+  },
+  {
+   "i": 18,
+   "voz": "MÃE",
+   "texto": "Vem ver isso, Davi.",
+   "cena": 1,
+   "inicio": 88.685,
+   "fim": 89.905
+  },
+  {
+   "i": 19,
+   "voz": "DAVI",
+   "texto": "Do que a senhora me chamou?",
+   "cena": 1,
+   "inicio": 90.255,
+   "fim": 91.435
+  },
+  {
+   "i": 20,
+   "voz": "MÃE",
+   "texto": "Do seu nome, ué.",
+   "cena": 1,
+   "inicio": 91.785,
+   "fim": 92.935
+  },
+  {
+   "i": 21,
+   "voz": "NARRADOR",
+   "texto": "Restam novecentos e noventa e nove milhões e quinhentos mil reais. Restam vinte e duas horas.",
+   "cena": 2,
+   "inicio": 93.835,
+   "fim": 100.075
+  },
+  {
+   "i": 22,
+   "voz": "NARRADOR",
+   "texto": "O primeiro problema foi o dinheiro. Gastar sem poder dar um centavo é difícil.",
+   "cena": 2,
+   "inicio": 100.355,
+   "fim": 105.495
+  },
+  {
+   "i": 23,
+   "voz": "NARRADOR",
+   "texto": "Davi correu para o centro e entrou numa imobiliária de chinelo.",
+   "cena": 2,
+   "inicio": 105.775,
+   "fim": 109.225
+  },
+  {
+   "i": 24,
+   "voz": "DAVI",
+   "texto": "Quanto custa aquela cobertura?",
+   "cena": 2,
+   "inicio": 109.575,
+   "fim": 111.185
+  },
+  {
+   "i": 25,
+   "voz": "VENDEDOR",
+   "texto": "Mais do que você ganha em mil anos, rapaz.",
+   "cena": 2,
+   "inicio": 111.535,
+   "fim": 114.515
+  },
+  {
+   "i": 26,
+   "voz": "DAVI",
+   "texto": "Então me vende o prédio inteiro.",
+   "cena": 2,
+   "inicio": 114.865,
+   "fim": 116.785
+  },
+  {
+   "i": 27,
+   "voz": "NARRADOR",
+   "texto": "O homem viu o saldo e serviu até bolo.",
+   "cena": 2,
+   "inicio": 117.135,
+   "fim": 119.745
+  },
+  {
+   "i": 28,
+   "voz": "NARRADOR",
+   "texto": "Por cento e vinte milhões de reais, o prédio era de Davi. Do elevador à antena.",
+   "cena": 2,
+   "inicio": 120.025,
+   "fim": 125.405
+  },
+  {
+   "i": 29,
+   "voz": "NARRADOR",
+   "texto": "Do outro lado da cidade, Lívia esqueceu o dia em que os dois se conheceram.",
+   "cena": 2,
+   "inicio": 125.685,
+   "fim": 129.995
+  },
+  {
+   "i": 30,
+   "voz": "NARRADOR",
+   "texto": "Restam oitocentos e setenta e nove milhões e quinhentos mil reais. Restam vinte horas.",
+   "cena": 3,
+   "inicio": 130.895,
+   "fim": 136.895
+  },
+  {
+   "i": 31,
+   "voz": "NARRADOR",
+   "texto": "Na joalheria, ele levou a coleção inteira de relógios de ouro por oitenta milhões de reais.",
+   "cena": 3,
+   "inicio": 137.175,
+   "fim": 142.74
+  },
+  {
+   "i": 32,
+   "voz": "NARRADOR",
+   "texto": "Em casa, Dona Cida parou diante da velha bicicleta azul.",
+   "cena": 3,
+   "inicio": 143.02,
+   "fim": 146.6
+  },
+  {
+   "i": 33,
+   "voz": "MÃE",
+   "texto": "Engraçado. Quem será que ensinou esse menino a pedalar?",
+   "cena": 3,
+   "inicio": 146.95,
+   "fim": 150.4
+  },
+  {
+   "i": 34,
+   "voz": "NARRADOR",
+   "texto": "Tinha sido ela, correndo atrás dele até perder o chinelo.",
+   "cena": 3,
+   "inicio": 150.75,
+   "fim": 154.3
+  },
+  {
+   "i": 35,
+   "voz": "NARRADOR",
+   "texto": "Restam setecentos e noventa e nove milhões e quinhentos mil reais. Restam dezoito horas.",
+   "cena": 4,
+   "inicio": 155.2,
+   "fim": 161.32
+  },
+  {
+   "i": 36,
+   "voz": "NARRADOR",
+   "texto": "No porto, ele comprou um iate gigante de duzentos e cinquenta milhões de reais.",
+   "cena": 4,
+   "inicio": 161.6,
+   "fim": 166.73
+  },
+  {
+   "i": 37,
+   "voz": "NARRADOR",
+   "texto": "O celular tocou no mesmo instante.",
+   "cena": 4,
+   "inicio": 167.01,
+   "fim": 169.18
+  },
+  {
+   "i": 38,
+   "voz": "LÍVIA",
+   "texto": "Amor, a gente tinha alguma promessa? Sinto um buraco aqui.",
+   "cena": 4,
+   "inicio": 169.53,
+   "fim": 173.57
+  },
+  {
+   "i": 39,
+   "voz": "DAVI",
+   "texto": "Tinha. De nunca esconder nada um do outro.",
+   "cena": 4,
+   "inicio": 173.92,
+   "fim": 177.15
+  },
+  {
+   "i": 40,
+   "voz": "LÍVIA",
+   "texto": "Sério? Não lembro disso.",
+   "cena": 4,
+   "inicio": 177.499,
+   "fim": 179.379
+  },
+  {
+   "i": 41,
+   "voz": "NARRADOR",
+   "texto": "Restam quinhentos e quarenta e nove milhões e quinhentos mil reais. Restam dezesseis horas.",
+   "cena": 5,
+   "inicio": 180.279,
+   "fim": 186.319
+  },
+  {
+   "i": 42,
+   "voz": "NARRADOR",
+   "texto": "Davi anotou no caderninho o que já tinha destruído.",
+   "cena": 5,
+   "inicio": 186.599,
+   "fim": 189.749
+  },
+  {
+   "i": 43,
+   "voz": "DAVI",
+   "texto": "O apelido Moedinha. A aula de bicicleta da Dona Cida. O dia em que conheci Lívia Santos. A nossa promessa.",
+   "cena": 5,
+   "inicio": 190.099,
+   "fim": 198.109
+  },
+  {
+   "i": 44,
+   "voz": "DAVI",
+   "texto": "Nesse ritmo, minha mãe vai esquecer que eu sou filho dela.",
+   "cena": 5,
+   "inicio": 198.389,
+   "fim": 201.339
+  },
+  {
+   "i": 45,
+   "voz": "NARRADOR",
+   "texto": "Parar significava deixar a mãe sem teto. Então ele continuou.",
+   "cena": 5,
+   "inicio": 201.689,
+   "fim": 206.044
+  },
+  {
+   "i": 46,
+   "voz": "NARRADOR",
+   "texto": "Fechou uma rede inteira de restaurantes por sessenta milhões de reais, só para a própria festa.",
+   "cena": 5,
+   "inicio": 206.324,
+   "fim": 212.734
+  },
+  {
+   "i": 47,
+   "voz": "GARÇOM",
+   "texto": "Parabéns, senhor! O que estamos comemorando?",
+   "cena": 5,
+   "inicio": 213.084,
+   "fim": 215.934
+  },
+  {
+   "i": 48,
+   "voz": "DAVI",
+   "texto": "Nada. Só traz tudo.",
+   "cena": 5,
+   "inicio": 216.284,
+   "fim": 218.104
+  },
+  {
+   "i": 49,
+   "voz": "NARRADOR",
+   "texto": "Enquanto os balões subiam, Dona Cida olhou a foto da formatura do filho e não entendeu a beca.",
+   "cena": 5,
+   "inicio": 218.454,
+   "fim": 224.304
+  },
+  {
+   "i": 50,
+   "voz": "NARRADOR",
+   "texto": "Restam quatrocentos e oitenta e nove milhões e quinhentos mil reais. Restam quatorze horas.",
+   "cena": 6,
+   "inicio": 225.204,
+   "fim": 231.564
+  },
+  {
+   "i": 51,
+   "voz": "NARRADOR",
+   "texto": "Depois vieram as joias raras. Diamantes, esmeraldas e uma coroa antiga, por noventa milhões de reais.",
+   "cena": 6,
+   "inicio": 231.844,
+   "fim": 239.214
+  },
+  {
+   "i": 52,
+   "voz": "NARRADOR",
+   "texto": "Lívia perdeu a primeira viagem dos dois, aquela de ônibus quebrado e pastel frio.",
+   "cena": 6,
+   "inicio": 239.494,
+   "fim": 244.334
+  },
+  {
+   "i": 53,
+   "voz": "NARRADOR",
+   "texto": "Restam trezentos e noventa e nove milhões e quinhentos mil reais. Restam doze horas.",
+   "cena": 7,
+   "inicio": 245.234,
+   "fim": 251.194
+  },
+  {
+   "i": 54,
+   "voz": "NARRADOR",
+   "texto": "Davi comprou um teatro antigo, com piano de cauda no palco, por quarenta e cinco milhões de reais.",
+   "cena": 7,
+   "inicio": 251.474,
+   "fim": 257.634
+  },
+  {
+   "i": 55,
+   "voz": "NARRADOR",
+   "texto": "Ela encostou numa tecla e tentou cantarolar a canção de ninar.",
+   "cena": 7,
+   "inicio": 257.914,
+   "fim": 261.644
+  },
+  {
+   "i": 56,
+   "voz": "MÃE",
+   "texto": "Eu sabia uma canção. Pra quem eu cantava?",
+   "cena": 7,
+   "inicio": 261.994,
+   "fim": 264.814
+  },
+  {
+   "i": 57,
+   "voz": "DAVI",
+   "texto": "Pra mim, mãe.",
+   "cena": 7,
+   "inicio": 265.164,
+   "fim": 265.944
+  },
+  {
+   "i": 58,
+   "voz": "MÃE",
+   "texto": "Tem certeza?",
+   "cena": 7,
+   "inicio": 266.294,
+   "fim": 267.354
+  },
+  {
+   "i": 59,
+   "voz": "NARRADOR",
+   "texto": "Restam trezentos e cinquenta e quatro milhões e quinhentos mil reais. Restam dez horas.",
+   "cena": 8,
+   "inicio": 268.254,
+   "fim": 274.324
+  },
+  {
+   "i": 60,
+   "voz": "NARRADOR",
+   "texto": "O novo problema era confiança. Lívia chegou e viu a cara de culpa dele.",
+   "cena": 8,
+   "inicio": 274.604,
+   "fim": 279.794
+  },
+  {
+   "i": 61,
+   "voz": "LÍVIA",
+   "texto": "De onde veio esse dinheiro, Davi?",
+   "cena": 8,
+   "inicio": 280.144,
+   "fim": 281.914
+  },
+  {
+   "i": 62,
+   "voz": "DAVI",
+   "texto": "Cada compra apaga vocês de mim. Se eu parar, minha mãe perde a casa.",
+   "cena": 8,
+   "inicio": 282.264,
+   "fim": 287.244
+  },
+  {
+   "i": 63,
+   "voz": "LÍVIA",
+   "texto": "Você acha que eu sou idiota?",
+   "cena": 8,
+   "inicio": 287.594,
+   "fim": 289.034
+  },
+  {
+   "i": 64,
+   "voz": "NARRADOR",
+   "texto": "Para provar, pagou um avião particular e uma volta ao mundo: cento e dez milhões de reais.",
+   "cena": 8,
+   "inicio": 289.384,
+   "fim": 295.494
+  },
+  {
+   "i": 65,
+   "voz": "NARRADOR",
+   "texto": "Foi o pior erro. Lívia esqueceu por que confiava nele.",
+   "cena": 8,
+   "inicio": 295.774,
+   "fim": 299.514
+  },
+  {
+   "i": 66,
+   "voz": "LÍVIA",
+   "texto": "Não sei se um dia eu acreditei em você.",
+   "cena": 8,
+   "inicio": 299.864,
+   "fim": 302.014
+  },
+  {
+   "i": 67,
+   "voz": "NARRADOR",
+   "texto": "Ela deixou a chave sobre a mesa e foi embora.",
+   "cena": 8,
+   "inicio": 302.364,
+   "fim": 305.084
+  },
+  {
+   "i": 68,
+   "voz": "NARRADOR",
+   "texto": "Restam duzentos e quarenta e quatro milhões e quinhentos mil reais. Restam oito horas.",
+   "cena": 9,
+   "inicio": 305.984,
+   "fim": 311.954
+  },
+  {
+   "i": 69,
+   "voz": "NARRADOR",
+   "texto": "Lojas fechando. Davi comprou noventa e cinco milhões de reais em equipamentos para escolas e hospitais do bairro.",
+   "cena": 9,
+   "inicio": 312.234,
+   "fim": 319.124
+  },
+  {
+   "i": 70,
+   "voz": "VENDEDOR",
+   "texto": "Vai tudo em seu nome?",
+   "cena": 9,
+   "inicio": 319.474,
+   "fim": 320.664
+  },
+  {
+   "i": 71,
+   "voz": "DAVI",
+   "texto": "Em meu nome. Pelo menos um papel vai lembrar.",
+   "cena": 9,
+   "inicio": 321.014,
+   "fim": 323.944
+  },
+  {
+   "i": 72,
+   "voz": "NARRADOR",
+   "texto": "Quando voltou para casa, a mãe segurava um retrato dele aos cinco anos.",
+   "cena": 9,
+   "inicio": 324.294,
+   "fim": 328.594
+  },
+  {
+   "i": 73,
+   "voz": "MÃE",
+   "texto": "Que criança bonita. É filho de algum vizinho?",
+   "cena": 9,
+   "inicio": 328.944,
+   "fim": 331.794
+  },
+  {
+   "i": 74,
+   "voz": "NARRADOR",
+   "texto": "Restam cento e quarenta e nove milhões e quinhentos mil reais. Restam seis horas.",
+   "cena": 10,
+   "inicio": 332.694,
+   "fim": 338.304
+  },
+  {
+   "i": 75,
+   "voz": "NARRADOR",
+   "texto": "Davi escorregou até o chão. Então a porta abriu. Era Lívia, buscando um casaco.",
+   "cena": 10,
+   "inicio": 338.584,
+   "fim": 344.034
+  },
+  {
+   "i": 76,
+   "voz": "NARRADOR",
+   "texto": "Na polaroid, o rosto dele estava quase apagado.",
+   "cena": 10,
+   "inicio": 344.314,
+   "fim": 347.504
+  },
+  {
+   "i": 77,
+   "voz": "LÍVIA",
+   "texto": "Essa foto estava normal de manhã.",
+   "cena": 10,
+   "inicio": 347.854,
+   "fim": 349.804
+  },
+  {
+   "i": 78,
+   "voz": "NARRADOR",
+   "texto": "Lívia encostou o dedo no papel. De dentro dele, ouviu a própria risada e o barulho do ônibus quebrado.",
+   "cena": 10,
+   "inicio": 350.154,
+   "fim": 356.614
+  },
+  {
+   "i": 79,
+   "voz": "LÍVIA",
+   "texto": "Davi, as lembranças não estão sumindo. Elas estão mudando de lugar.",
+   "cena": 10,
+   "inicio": 356.964,
+   "fim": 361.324
+  },
+  {
+   "i": 80,
+   "voz": "NARRADOR",
+   "texto": "A foto não estava desbotando. Estava ficando cheia. Cada memória arrancada ia morar ali.",
+   "cena": 10,
+   "inicio": 361.674,
+   "fim": 367.754
+  },
+  {
+   "i": 81,
+   "voz": "NARRADOR",
+   "texto": "Restam cento e quarenta e nove milhões e quinhentos mil reais. Restam cinco horas.",
+   "cena": 11,
+   "inicio": 368.654,
+   "fim": 374.384
+  },
+  {
+   "i": 82,
+   "voz": "NARRADOR",
+   "texto": "Lívia pegou o chaveiro e encostou a moeda furada na polaroid. Uma voz jovem escapou.",
+   "cena": 11,
+   "inicio": 374.664,
+   "fim": 380.244
+  },
+  {
+   "i": 83,
+   "voz": "NARRADOR",
+   "texto": "Era Dona Cida, muito mais nova, com um bebê no colo, gritando num quarto onde chovia dinheiro.",
+   "cena": 11,
+   "inicio": 380.524,
+   "fim": 386.404
+  },
+  {
+   "i": 84,
+   "voz": "NARRADOR",
+   "texto": "Ela já tinha vivido o mesmo desafio. Gastou tudo, salvou a casa e perdeu a lembrança do pai de Davi.",
+   "cena": 11,
+   "inicio": 386.684,
+   "fim": 393.454
+  },
+  {
+   "i": 85,
+   "voz": "NARRADOR",
+   "texto": "Antes de esquecer, furou uma moeda e prometeu guardá-la.",
+   "cena": 11,
+   "inicio": 393.734,
+   "fim": 397.244
+  },
+  {
+   "i": 86,
+   "voz": "NARRADOR",
+   "texto": "Por isso atravessou a chuva sem olhar. Alguma parte dela ainda temia aquelas notas.",
+   "cena": 11,
+   "inicio": 397.524,
+   "fim": 403.064
+  },
+  {
+   "i": 87,
+   "voz": "NARRADOR",
+   "texto": "E Moedinha não tinha morrido. O apelido estava ali dentro, esperando.",
+   "cena": 11,
+   "inicio": 403.344,
+   "fim": 408.079
+  },
+  {
+   "i": 88,
+   "voz": "LÍVIA",
+   "texto": "Eu ainda não lembro por que confiava em você. Mas estou vendo por que devo.",
+   "cena": 11,
+   "inicio": 408.429,
+   "fim": 412.679
+  },
+  {
+   "i": 89,
+   "voz": "NARRADOR",
+   "texto": "Os dois correram até a padaria. O dono abriu a porta de pijama, quase dormindo.",
+   "cena": 11,
+   "inicio": 413.029,
+   "fim": 418.359
+  },
+  {
+   "i": 90,
+   "voz": "PADEIRO",
+   "texto": "Reforma? A essa hora, menino?",
+   "cena": 11,
+   "inicio": 418.709,
+   "fim": 421.079
+  },
+  {
+   "i": 91,
+   "voz": "NARRADOR",
+   "texto": "Davi pagou adiantado setenta milhões de reais pelo quarteirão e pela reforma completa.",
+   "cena": 11,
+   "inicio": 421.429,
+   "fim": 427.319
+  },
+  {
+   "i": 92,
+   "voz": "NARRADOR",
+   "texto": "Lívia olhou para ele e piscou.",
+   "cena": 11,
+   "inicio": 427.599,
+   "fim": 429.859
+  },
+  {
+   "i": 93,
+   "voz": "LÍVIA",
+   "texto": "Desculpa. Qual é mesmo o seu nome?",
+   "cena": 11,
+   "inicio": 430.209,
+   "fim": 432.489
+  },
+  {
+   "i": 94,
+   "voz": "NARRADOR",
+   "texto": "Durou um instante. Pareceu um ano.",
+   "cena": 11,
+   "inicio": 432.839,
+   "fim": 435.629
+  },
+  {
+   "i": 95,
+   "voz": "NARRADOR",
+   "texto": "Restam setenta e nove milhões e quinhentos mil reais. Restam quatro horas.",
+   "cena": 12,
+   "inicio": 436.529,
+   "fim": 441.594
+  },
+  {
+   "i": 96,
+   "voz": "NARRADOR",
+   "texto": "Um colecionador vendeu carros clássicos e tênis raros por quarenta milhões de reais.",
+   "cena": 12,
+   "inicio": 441.874,
+   "fim": 447.144
+  },
+  {
+   "i": 97,
+   "voz": "NARRADOR",
+   "texto": "Em casa, a mãe ajeitou o cabelo e puxou uma cadeira.",
+   "cena": 12,
+   "inicio": 447.424,
+   "fim": 450.704
+  },
+  {
+   "i": 98,
+   "voz": "MÃE",
+   "texto": "Boa noite, moço. O senhor aceita um café?",
+   "cena": 12,
+   "inicio": 451.054,
+   "fim": 453.484
+  },
+  {
+   "i": 99,
+   "voz": "NARRADOR",
+   "texto": "Ela olhava para o filho como para um estranho educado.",
+   "cena": 12,
+   "inicio": 453.834,
+   "fim": 456.824
+  },
+  {
+   "i": 100,
+   "voz": "DAVI",
+   "texto": "Aceito, sim. Obrigado, dona.",
+   "cena": 12,
+   "inicio": 457.174,
+   "fim": 459.304
+  },
+  {
+   "i": 101,
+   "voz": "NARRADOR",
+   "texto": "Restam trinta e nove milhões e quinhentos mil reais. Restam duas horas.",
+   "cena": 13,
+   "inicio": 460.204,
+   "fim": 465.154
+  },
+  {
+   "i": 102,
+   "voz": "NARRADOR",
+   "texto": "Ele bancou no cartão jantar e shows para a rua inteira: trinta e nove milhões quatrocentos e cinquenta mil reais.",
+   "cena": 13,
+   "inicio": 465.434,
+   "fim": 472.299
+  },
+  {
+   "i": 103,
+   "voz": "NARRADOR",
+   "texto": "Na geladeira, a polaroid ficou quase branca.",
+   "cena": 13,
+   "inicio": 472.579,
+   "fim": 475.529
+  },
+  {
+   "i": 104,
+   "voz": "NARRADOR",
+   "texto": "Restam cinquenta mil reais. Restam uma hora.",
+   "cena": 14,
+   "inicio": 476.429,
+   "fim": 479.849
+  },
+  {
+   "i": 105,
+   "voz": "NARRADOR",
+   "texto": "E veio a precisão. Nada que ofereciam fechava a conta.",
+   "cena": 14,
+   "inicio": 480.129,
+   "fim": 483.919
+  },
+  {
+   "i": 106,
+   "voz": "VENDEDOR",
+   "texto": "Faço essa moto por quarenta e nove mil e novecentos.",
+   "cena": 14,
+   "inicio": 484.269,
+   "fim": 487.189
+  },
+  {
+   "i": 107,
+   "voz": "DAVI",
+   "texto": "Não! Vão sobrar cem reais!",
+   "cena": 14,
+   "inicio": 487.539,
+   "fim": 489.909
+  },
+  {
+   "i": 108,
+   "voz": "NARRADOR",
+   "texto": "Davi abriu o caderninho azul. Letras tortas de criança enchiam as páginas.",
+   "cena": 14,
+   "inicio": 490.259,
+   "fim": 495.239
+  },
+  {
+   "i": 109,
+   "voz": "NARRADOR",
+   "texto": "Pão francês, leite, sonho. E, no canto da primeira folha, o forno antigo.",
+   "cena": 14,
+   "inicio": 495.519,
+   "fim": 501.689
+  },
+  {
+   "i": 110,
+   "voz": "NARRADOR",
+   "texto": "O padeiro sempre quis vender aquele forno pelo mesmo preço.",
+   "cena": 14,
+   "inicio": 501.969,
+   "fim": 505.469
+  },
+  {
+   "i": 111,
+   "voz": "DAVI",
+   "texto": "Quarenta e nove mil, novecentos e noventa e nove reais.",
+   "cena": 14,
+   "inicio": 505.819,
+   "fim": 509.009
+  },
+  {
+   "i": 112,
+   "voz": "PADEIRO",
+   "texto": "Rapaz... só um menino anotou isso.",
+   "cena": 14,
+   "inicio": 509.359,
+   "fim": 512.449
+  },
+  {
+   "i": 113,
+   "voz": "DAVI",
+   "texto": "Era eu.",
+   "cena": 14,
+   "inicio": 512.799,
+   "fim": 513.489
+  },
+  {
+   "i": 114,
+   "voz": "NARRADOR",
+   "texto": "Ele pagou quarenta e nove mil novecentos e noventa e nove reais. O forno era dele. Faltava um real, exatamente o preço da bala de menta.",
+   "cena": 14,
+   "inicio": 513.838,
+   "fim": 522.988
+  },
+  {
+   "i": 115,
+   "voz": "NARRADOR",
+   "texto": "Mas Dona Cida, assustada, ficou entre ele e o balcão.",
+   "cena": 14,
+   "inicio": 523.268,
+   "fim": 526.938
+  },
+  {
+   "i": 116,
+   "voz": "MÃE",
+   "texto": "Quem é você? Por que está me chamando de mãe?",
+   "cena": 14,
+   "inicio": 527.288,
+   "fim": 529.938
+  },
+  {
+   "i": 117,
+   "voz": "NARRADOR",
+   "texto": "Lívia ergueu a polaroid. No meio do branco, surgiram os três abraçados.",
+   "cena": 14,
+   "inicio": 530.288,
+   "fim": 535.168
+  },
+  {
+   "i": 118,
+   "voz": "NARRADOR",
+   "texto": "A mãe olhou a foto. Depois viu a moeda furada balançando no chaveiro.",
+   "cena": 14,
+   "inicio": 535.448,
+   "fim": 540.028
+  },
+  {
+   "i": 119,
+   "voz": "MÃE",
+   "texto": "Essa moeda é minha. Eu só daria isso a quem eu amasse muito.",
+   "cena": 14,
+   "inicio": 540.378,
+   "fim": 544.218
+  },
+  {
+   "i": 120,
+   "voz": "NARRADOR",
+   "texto": "Resta um real. Restam sete segundos.",
+   "cena": 15,
+   "inicio": 545.118,
+   "fim": 548.348
+  },
+  {
+   "i": 121,
+   "voz": "DAVI",
+   "texto": "Uma bala de menta. Aquela de um real.",
+   "cena": 15,
+   "inicio": 548.698,
+   "fim": 551.218
+  },
+  {
+   "i": 122,
+   "voz": "NARRADOR",
+   "texto": "A mesma da infância. Dona Cida segurou a mão do filho. O padeiro apertou o botão.",
+   "cena": 15,
+   "inicio": 551.568,
+   "fim": 557.158
+  },
+  {
+   "i": 123,
+   "voz": "NARRADOR",
+   "texto": "Restam zero reais. Sobraram três segundos.",
+   "cena": 16,
+   "inicio": 558.058,
+   "fim": 561.508
+  },
+  {
+   "i": 124,
+   "voz": "NARRADOR",
+   "texto": "A polaroid explodiu em cores. Apelido, bicicleta, formatura, canção, viagem e promessa voltaram de uma vez. A casa estava salva.",
+   "cena": 16,
+   "inicio": 561.788,
+   "fim": 572.148
+  },
+  {
+   "i": 125,
+   "voz": "NARRADOR",
+   "texto": "Uma última nota caiu. Dessa vez, a mãe olhou para cima e sorriu.",
+   "cena": 16,
+   "inicio": 572.428,
+   "fim": 577.428
+  },
+  {
+   "i": 126,
+   "voz": "MÃE",
+   "texto": "Levanta, Moedinha. A chuva acabou.",
+   "cena": 16,
+   "inicio": 577.778,
+   "fim": 580.098
+  },
+  {
+   "i": 127,
+   "voz": "DAVI",
+   "texto": "A senhora viu a chuva?",
+   "cena": 16,
+   "inicio": 580.448,
+   "fim": 581.798
+  },
+  {
+   "i": 128,
+   "voz": "MÃE",
+   "texto": "Vi as duas, meu filho.",
+   "cena": 16,
+   "inicio": 582.148,
+   "fim": 583.718
+  },
+  {
+   "i": 129,
+   "voz": "LÍVIA",
+   "texto": "E eu lembrei por que confio em você.",
+   "cena": 16,
+   "inicio": 584.068,
+   "fim": 586.118
+  },
+  {
+   "i": 130,
+   "voz": "NARRADOR",
+   "texto": "Se essa história te prendeu, se inscreve no canal e comenta qual lembrança você jamais venderia.",
+   "cena": 16,
+   "inicio": 586.468,
+   "fim": 592.098
+  },
+  {
+   "i": 131,
+   "voz": "NARRADOR",
+   "texto": "Você gastaria tudo e perderia as lembranças, ou guardaria um real e perderia a casa?",
+   "cena": 16,
+   "inicio": 592.378,
+   "fim": 597.578
+  }
+ ]
+}

@@ -1,0 +1,926 @@
+[
+ {
+  "i": 0,
+  "voz": "NARRADOR",
+  "texto": "Davi acordou às oito da manhã com o próprio quarto chovendo dinheiro.",
+  "original": "Davi acordou às oito da manhã com o próprio quarto chovendo dinheiro.",
+  "cena": 0
+ },
+ {
+  "i": 1,
+  "voz": "NARRADOR",
+  "texto": "Notas desciam do teto e cobriam o chão. Sobre a cabeça dele, um contador brilhava.",
+  "original": "Notas desciam do teto e cobriam o chão. Sobre a cabeça dele, um contador brilhava.",
+  "cena": 0
+ },
+ {
+  "i": 2,
+  "voz": "NARRADOR",
+  "texto": "Restam um bilhão de reais. Restam vinte e quatro horas.",
+  "original": "Restam R$ 1.000.000.000. Restam 24 horas.",
+  "cena": 1
+ },
+ {
+  "i": 3,
+  "voz": "DAVI",
+  "texto": "Mãe! Corre aqui! Tá chovendo dinheiro!",
+  "original": "Mãe! Corre aqui! Tá chovendo dinheiro!",
+  "cena": 1
+ },
+ {
+  "i": 4,
+  "voz": "NARRADOR",
+  "texto": "Dona Cida, de cinquenta e oito anos, atravessou a chuva sem olhar para nenhuma nota.",
+  "original": "Dona Cida, de 58 anos, atravessou a chuva sem olhar para nenhuma nota.",
+  "cena": 1
+ },
+ {
+  "i": 5,
+  "voz": "MÃE",
+  "texto": "Chovendo é a sua cueca no chão. Levanta.",
+  "original": "Chovendo é a sua cueca no chão. Levanta.",
+  "cena": 1
+ },
+ {
+  "i": 6,
+  "voz": "NARRADOR",
+  "texto": "Uma voz avisou: gaste tudo, sem doar nem destruir. Cada compra apaga uma lembrança sua em quem você ama.",
+  "original": "Uma voz avisou: gaste tudo, sem doar nem destruir. Cada compra apaga uma lembrança sua em quem você ama.",
+  "cena": 1
+ },
+ {
+  "i": 7,
+  "voz": "NARRADOR",
+  "texto": "Se sobrar um único real, ele perde tudo o que comprou. E Dona Cida perde a casa.",
+  "original": "Se sobrar um único real, ele perde tudo o que comprou. E Dona Cida perde a casa.",
+  "cena": 1
+ },
+ {
+  "i": 8,
+  "voz": "NARRADOR",
+  "texto": "Lívia, sua namorada de vinte e seis anos, também corria o risco de esquecê-lo.",
+  "original": "Lívia, sua namorada de 26 anos, também corria o risco de esquecê-lo.",
+  "cena": 1
+ },
+ {
+  "i": 9,
+  "voz": "NARRADOR",
+  "texto": "Davi, de vinte e sete, apertou o chaveiro com a moeda de um real furada que a mãe lhe deu.",
+  "original": "Davi, de 27, apertou o chaveiro com a moeda de um real furada que a mãe lhe deu.",
+  "cena": 1
+ },
+ {
+  "i": 10,
+  "voz": "MÃE",
+  "texto": "Essa não se gasta nunca, ouviu?",
+  "original": "Essa não se gasta nunca, ouviu?",
+  "cena": 1
+ },
+ {
+  "i": 11,
+  "voz": "NARRADOR",
+  "texto": "Na geladeira, uma polaroid mostrava Davi, a mãe e Lívia, rindo apertados.",
+  "original": "Na geladeira, uma polaroid mostrava Davi, a mãe e Lívia, rindo apertados.",
+  "cena": 1
+ },
+ {
+  "i": 12,
+  "voz": "NARRADOR",
+  "texto": "No bolso, o caderninho azul de troco da padaria. Sabia cada preço de cabeça.",
+  "original": "No bolso, o caderninho azul de troco da padaria. Sabia cada preço de cabeça.",
+  "cena": 1
+ },
+ {
+  "i": 13,
+  "voz": "DAVI",
+  "texto": "Isso só pode ser sonho. Vou testar.",
+  "original": "Isso só pode ser sonho. Vou testar.",
+  "cena": 1
+ },
+ {
+  "i": 14,
+  "voz": "NARRADOR",
+  "texto": "Na cozinha, ele tocou no celular e comprou um carro esportivo de quinhentos mil reais.",
+  "original": "Na cozinha, ele tocou no celular e comprou um carro esportivo de R$ 500.000.",
+  "cena": 1
+ },
+ {
+  "i": 15,
+  "voz": "NARRADOR",
+  "texto": "O carro surgiu no quintal e esmagou o varal. Diante da geladeira, a mãe foi chamar o filho.",
+  "original": "O carro surgiu no quintal e esmagou o varal. Diante da geladeira, a mãe foi chamar o filho.",
+  "cena": 1
+ },
+ {
+  "i": 16,
+  "voz": "MÃE",
+  "texto": "Vem ver isso, mo... mo...",
+  "original": "Vem ver isso, mo... mo...",
+  "cena": 1
+ },
+ {
+  "i": 17,
+  "voz": "NARRADOR",
+  "texto": "Ela travou. Durante vinte e sete anos, tinha chamado Davi de Moedinha.",
+  "original": "Ela travou. Durante vinte e sete anos, tinha chamado Davi de Moedinha.",
+  "cena": 1
+ },
+ {
+  "i": 18,
+  "voz": "MÃE",
+  "texto": "Vem ver isso, Davi.",
+  "original": "Vem ver isso, Davi.",
+  "cena": 1
+ },
+ {
+  "i": 19,
+  "voz": "DAVI",
+  "texto": "Do que a senhora me chamou?",
+  "original": "Do que a senhora me chamou?",
+  "cena": 1
+ },
+ {
+  "i": 20,
+  "voz": "MÃE",
+  "texto": "Do seu nome, ué.",
+  "original": "Do seu nome, ué.",
+  "cena": 1
+ },
+ {
+  "i": 21,
+  "voz": "NARRADOR",
+  "texto": "Restam novecentos e noventa e nove milhões e quinhentos mil reais. Restam vinte e duas horas.",
+  "original": "Restam R$ 999.500.000. Restam 22 horas.",
+  "cena": 2
+ },
+ {
+  "i": 22,
+  "voz": "NARRADOR",
+  "texto": "O primeiro problema foi o dinheiro. Gastar sem poder dar um centavo é difícil.",
+  "original": "O primeiro problema foi o dinheiro. Gastar sem poder dar um centavo é difícil.",
+  "cena": 2
+ },
+ {
+  "i": 23,
+  "voz": "NARRADOR",
+  "texto": "Davi correu para o centro e entrou numa imobiliária de chinelo.",
+  "original": "Davi correu para o centro e entrou numa imobiliária de chinelo.",
+  "cena": 2
+ },
+ {
+  "i": 24,
+  "voz": "DAVI",
+  "texto": "Quanto custa aquela cobertura?",
+  "original": "Quanto custa aquela cobertura?",
+  "cena": 2
+ },
+ {
+  "i": 25,
+  "voz": "VENDEDOR",
+  "texto": "Mais do que você ganha em mil anos, rapaz.",
+  "original": "Mais do que você ganha em mil anos, rapaz.",
+  "cena": 2
+ },
+ {
+  "i": 26,
+  "voz": "DAVI",
+  "texto": "Então me vende o prédio inteiro.",
+  "original": "Então me vende o prédio inteiro.",
+  "cena": 2
+ },
+ {
+  "i": 27,
+  "voz": "NARRADOR",
+  "texto": "O homem viu o saldo e serviu até bolo.",
+  "original": "O homem viu o saldo e serviu até bolo.",
+  "cena": 2
+ },
+ {
+  "i": 28,
+  "voz": "NARRADOR",
+  "texto": "Por cento e vinte milhões de reais, o prédio era de Davi. Do elevador à antena.",
+  "original": "Por R$ 120.000.000, o prédio era de Davi. Do elevador à antena.",
+  "cena": 2
+ },
+ {
+  "i": 29,
+  "voz": "NARRADOR",
+  "texto": "Do outro lado da cidade, Lívia esqueceu o dia em que os dois se conheceram.",
+  "original": "Do outro lado da cidade, Lívia esqueceu o dia em que os dois se conheceram.",
+  "cena": 2
+ },
+ {
+  "i": 30,
+  "voz": "NARRADOR",
+  "texto": "Restam oitocentos e setenta e nove milhões e quinhentos mil reais. Restam vinte horas.",
+  "original": "Restam R$ 879.500.000. Restam 20 horas.",
+  "cena": 3
+ },
+ {
+  "i": 31,
+  "voz": "NARRADOR",
+  "texto": "Na joalheria, ele levou a coleção inteira de relógios de ouro por oitenta milhões de reais.",
+  "original": "Na joalheria, ele levou a coleção inteira de relógios de ouro por R$ 80.000.000.",
+  "cena": 3
+ },
+ {
+  "i": 32,
+  "voz": "NARRADOR",
+  "texto": "Em casa, Dona Cida parou diante da velha bicicleta azul.",
+  "original": "Em casa, Dona Cida parou diante da velha bicicleta azul.",
+  "cena": 3
+ },
+ {
+  "i": 33,
+  "voz": "MÃE",
+  "texto": "Engraçado. Quem será que ensinou esse menino a pedalar?",
+  "original": "Engraçado. Quem será que ensinou esse menino a pedalar?",
+  "cena": 3
+ },
+ {
+  "i": 34,
+  "voz": "NARRADOR",
+  "texto": "Tinha sido ela, correndo atrás dele até perder o chinelo.",
+  "original": "Tinha sido ela, correndo atrás dele até perder o chinelo.",
+  "cena": 3
+ },
+ {
+  "i": 35,
+  "voz": "NARRADOR",
+  "texto": "Restam setecentos e noventa e nove milhões e quinhentos mil reais. Restam dezoito horas.",
+  "original": "Restam R$ 799.500.000. Restam 18 horas.",
+  "cena": 4
+ },
+ {
+  "i": 36,
+  "voz": "NARRADOR",
+  "texto": "No porto, ele comprou um iate gigante de duzentos e cinquenta milhões de reais.",
+  "original": "No porto, ele comprou um iate gigante de R$ 250.000.000.",
+  "cena": 4
+ },
+ {
+  "i": 37,
+  "voz": "NARRADOR",
+  "texto": "O celular tocou no mesmo instante.",
+  "original": "O celular tocou no mesmo instante.",
+  "cena": 4
+ },
+ {
+  "i": 38,
+  "voz": "LÍVIA",
+  "texto": "Amor, a gente tinha alguma promessa? Sinto um buraco aqui.",
+  "original": "Amor, a gente tinha alguma promessa? Sinto um buraco aqui.",
+  "cena": 4
+ },
+ {
+  "i": 39,
+  "voz": "DAVI",
+  "texto": "Tinha. De nunca esconder nada um do outro.",
+  "original": "Tinha. De nunca esconder nada um do outro.",
+  "cena": 4
+ },
+ {
+  "i": 40,
+  "voz": "LÍVIA",
+  "texto": "Sério? Não lembro disso.",
+  "original": "Sério? Não lembro disso.",
+  "cena": 4
+ },
+ {
+  "i": 41,
+  "voz": "NARRADOR",
+  "texto": "Restam quinhentos e quarenta e nove milhões e quinhentos mil reais. Restam dezesseis horas.",
+  "original": "Restam R$ 549.500.000. Restam 16 horas.",
+  "cena": 5
+ },
+ {
+  "i": 42,
+  "voz": "NARRADOR",
+  "texto": "Davi anotou no caderninho o que já tinha destruído.",
+  "original": "Davi anotou no caderninho o que já tinha destruído.",
+  "cena": 5
+ },
+ {
+  "i": 43,
+  "voz": "DAVI",
+  "texto": "O apelido Moedinha. A aula de bicicleta da Dona Cida. O dia em que conheci Lívia Santos. A nossa promessa.",
+  "original": "O apelido Moedinha. A aula de bicicleta da Dona Cida. O dia em que conheci Lívia Santos. A nossa promessa.",
+  "cena": 5
+ },
+ {
+  "i": 44,
+  "voz": "DAVI",
+  "texto": "Nesse ritmo, minha mãe vai esquecer que eu sou filho dela.",
+  "original": "Nesse ritmo, minha mãe vai esquecer que eu sou filho dela.",
+  "cena": 5
+ },
+ {
+  "i": 45,
+  "voz": "NARRADOR",
+  "texto": "Parar significava deixar a mãe sem teto. Então ele continuou.",
+  "original": "Parar significava deixar a mãe sem teto. Então ele continuou.",
+  "cena": 5
+ },
+ {
+  "i": 46,
+  "voz": "NARRADOR",
+  "texto": "Fechou uma rede inteira de restaurantes por sessenta milhões de reais, só para a própria festa.",
+  "original": "Fechou uma rede inteira de restaurantes por R$ 60.000.000, só para a própria festa.",
+  "cena": 5
+ },
+ {
+  "i": 47,
+  "voz": "GARÇOM",
+  "texto": "Parabéns, senhor! O que estamos comemorando?",
+  "original": "Parabéns, senhor! O que estamos comemorando?",
+  "cena": 5
+ },
+ {
+  "i": 48,
+  "voz": "DAVI",
+  "texto": "Nada. Só traz tudo.",
+  "original": "Nada. Só traz tudo.",
+  "cena": 5
+ },
+ {
+  "i": 49,
+  "voz": "NARRADOR",
+  "texto": "Enquanto os balões subiam, Dona Cida olhou a foto da formatura do filho e não entendeu a beca.",
+  "original": "Enquanto os balões subiam, Dona Cida olhou a foto da formatura do filho e não entendeu a beca.",
+  "cena": 5
+ },
+ {
+  "i": 50,
+  "voz": "NARRADOR",
+  "texto": "Restam quatrocentos e oitenta e nove milhões e quinhentos mil reais. Restam quatorze horas.",
+  "original": "Restam R$ 489.500.000. Restam 14 horas.",
+  "cena": 6
+ },
+ {
+  "i": 51,
+  "voz": "NARRADOR",
+  "texto": "Depois vieram as joias raras. Diamantes, esmeraldas e uma coroa antiga, por noventa milhões de reais.",
+  "original": "Depois vieram as joias raras. Diamantes, esmeraldas e uma coroa antiga, por R$ 90.000.000.",
+  "cena": 6
+ },
+ {
+  "i": 52,
+  "voz": "NARRADOR",
+  "texto": "Lívia perdeu a primeira viagem dos dois, aquela de ônibus quebrado e pastel frio.",
+  "original": "Lívia perdeu a primeira viagem dos dois, aquela de ônibus quebrado e pastel frio.",
+  "cena": 6
+ },
+ {
+  "i": 53,
+  "voz": "NARRADOR",
+  "texto": "Restam trezentos e noventa e nove milhões e quinhentos mil reais. Restam doze horas.",
+  "original": "Restam R$ 399.500.000. Restam 12 horas.",
+  "cena": 7
+ },
+ {
+  "i": 54,
+  "voz": "NARRADOR",
+  "texto": "Davi comprou um teatro antigo, com piano de cauda no palco, por quarenta e cinco milhões de reais.",
+  "original": "Davi comprou um teatro antigo, com piano de cauda no palco, por R$ 45.000.000.",
+  "cena": 7
+ },
+ {
+  "i": 55,
+  "voz": "NARRADOR",
+  "texto": "Ela encostou numa tecla e tentou cantarolar a canção de ninar.",
+  "original": "Ela encostou numa tecla e tentou cantarolar a canção de ninar.",
+  "cena": 7
+ },
+ {
+  "i": 56,
+  "voz": "MÃE",
+  "texto": "Eu sabia uma canção. Pra quem eu cantava?",
+  "original": "Eu sabia uma canção. Pra quem eu cantava?",
+  "cena": 7
+ },
+ {
+  "i": 57,
+  "voz": "DAVI",
+  "texto": "Pra mim, mãe.",
+  "original": "Pra mim, mãe.",
+  "cena": 7
+ },
+ {
+  "i": 58,
+  "voz": "MÃE",
+  "texto": "Tem certeza?",
+  "original": "Tem certeza?",
+  "cena": 7
+ },
+ {
+  "i": 59,
+  "voz": "NARRADOR",
+  "texto": "Restam trezentos e cinquenta e quatro milhões e quinhentos mil reais. Restam dez horas.",
+  "original": "Restam R$ 354.500.000. Restam 10 horas.",
+  "cena": 8
+ },
+ {
+  "i": 60,
+  "voz": "NARRADOR",
+  "texto": "O novo problema era confiança. Lívia chegou e viu a cara de culpa dele.",
+  "original": "O novo problema era confiança. Lívia chegou e viu a cara de culpa dele.",
+  "cena": 8
+ },
+ {
+  "i": 61,
+  "voz": "LÍVIA",
+  "texto": "De onde veio esse dinheiro, Davi?",
+  "original": "De onde veio esse dinheiro, Davi?",
+  "cena": 8
+ },
+ {
+  "i": 62,
+  "voz": "DAVI",
+  "texto": "Cada compra apaga vocês de mim. Se eu parar, minha mãe perde a casa.",
+  "original": "Cada compra apaga vocês de mim. Se eu parar, minha mãe perde a casa.",
+  "cena": 8
+ },
+ {
+  "i": 63,
+  "voz": "LÍVIA",
+  "texto": "Você acha que eu sou idiota?",
+  "original": "Você acha que eu sou idiota?",
+  "cena": 8
+ },
+ {
+  "i": 64,
+  "voz": "NARRADOR",
+  "texto": "Para provar, pagou um avião particular e uma volta ao mundo: cento e dez milhões de reais.",
+  "original": "Para provar, pagou um avião particular e uma volta ao mundo: R$ 110.000.000.",
+  "cena": 8
+ },
+ {
+  "i": 65,
+  "voz": "NARRADOR",
+  "texto": "Foi o pior erro. Lívia esqueceu por que confiava nele.",
+  "original": "Foi o pior erro. Lívia esqueceu por que confiava nele.",
+  "cena": 8
+ },
+ {
+  "i": 66,
+  "voz": "LÍVIA",
+  "texto": "Não sei se um dia eu acreditei em você.",
+  "original": "Não sei se um dia eu acreditei em você.",
+  "cena": 8
+ },
+ {
+  "i": 67,
+  "voz": "NARRADOR",
+  "texto": "Ela deixou a chave sobre a mesa e foi embora.",
+  "original": "Ela deixou a chave sobre a mesa e foi embora.",
+  "cena": 8
+ },
+ {
+  "i": 68,
+  "voz": "NARRADOR",
+  "texto": "Restam duzentos e quarenta e quatro milhões e quinhentos mil reais. Restam oito horas.",
+  "original": "Restam R$ 244.500.000. Restam 8 horas.",
+  "cena": 9
+ },
+ {
+  "i": 69,
+  "voz": "NARRADOR",
+  "texto": "Lojas fechando. Davi comprou noventa e cinco milhões de reais em equipamentos para escolas e hospitais do bairro.",
+  "original": "Lojas fechando. Davi comprou R$ 95.000.000 em equipamentos para escolas e hospitais do bairro.",
+  "cena": 9
+ },
+ {
+  "i": 70,
+  "voz": "VENDEDOR",
+  "texto": "Vai tudo em seu nome?",
+  "original": "Vai tudo em seu nome?",
+  "cena": 9
+ },
+ {
+  "i": 71,
+  "voz": "DAVI",
+  "texto": "Em meu nome. Pelo menos um papel vai lembrar.",
+  "original": "Em meu nome. Pelo menos um papel vai lembrar.",
+  "cena": 9
+ },
+ {
+  "i": 72,
+  "voz": "NARRADOR",
+  "texto": "Quando voltou para casa, a mãe segurava um retrato dele aos cinco anos.",
+  "original": "Quando voltou para casa, a mãe segurava um retrato dele aos cinco anos.",
+  "cena": 9
+ },
+ {
+  "i": 73,
+  "voz": "MÃE",
+  "texto": "Que criança bonita. É filho de algum vizinho?",
+  "original": "Que criança bonita. É filho de algum vizinho?",
+  "cena": 9
+ },
+ {
+  "i": 74,
+  "voz": "NARRADOR",
+  "texto": "Restam cento e quarenta e nove milhões e quinhentos mil reais. Restam seis horas.",
+  "original": "Restam R$ 149.500.000. Restam 6 horas.",
+  "cena": 10
+ },
+ {
+  "i": 75,
+  "voz": "NARRADOR",
+  "texto": "Davi escorregou até o chão. Então a porta abriu. Era Lívia, buscando um casaco.",
+  "original": "Davi escorregou até o chão. Então a porta abriu. Era Lívia, buscando um casaco.",
+  "cena": 10
+ },
+ {
+  "i": 76,
+  "voz": "NARRADOR",
+  "texto": "Na polaroid, o rosto dele estava quase apagado.",
+  "original": "Na polaroid, o rosto dele estava quase apagado.",
+  "cena": 10
+ },
+ {
+  "i": 77,
+  "voz": "LÍVIA",
+  "texto": "Essa foto estava normal de manhã.",
+  "original": "Essa foto estava normal de manhã.",
+  "cena": 10
+ },
+ {
+  "i": 78,
+  "voz": "NARRADOR",
+  "texto": "Lívia encostou o dedo no papel. De dentro dele, ouviu a própria risada e o barulho do ônibus quebrado.",
+  "original": "Lívia encostou o dedo no papel. De dentro dele, ouviu a própria risada e o barulho do ônibus quebrado.",
+  "cena": 10
+ },
+ {
+  "i": 79,
+  "voz": "LÍVIA",
+  "texto": "Davi, as lembranças não estão sumindo. Elas estão mudando de lugar.",
+  "original": "Davi, as lembranças não estão sumindo. Elas estão mudando de lugar.",
+  "cena": 10
+ },
+ {
+  "i": 80,
+  "voz": "NARRADOR",
+  "texto": "A foto não estava desbotando. Estava ficando cheia. Cada memória arrancada ia morar ali.",
+  "original": "A foto não estava desbotando. Estava ficando cheia. Cada memória arrancada ia morar ali.",
+  "cena": 10
+ },
+ {
+  "i": 81,
+  "voz": "NARRADOR",
+  "texto": "Restam cento e quarenta e nove milhões e quinhentos mil reais. Restam cinco horas.",
+  "original": "Restam R$ 149.500.000. Restam 5 horas.",
+  "cena": 11
+ },
+ {
+  "i": 82,
+  "voz": "NARRADOR",
+  "texto": "Lívia pegou o chaveiro e encostou a moeda furada na polaroid. Uma voz jovem escapou.",
+  "original": "Lívia pegou o chaveiro e encostou a moeda furada na polaroid. Uma voz jovem escapou.",
+  "cena": 11
+ },
+ {
+  "i": 83,
+  "voz": "NARRADOR",
+  "texto": "Era Dona Cida, muito mais nova, com um bebê no colo, gritando num quarto onde chovia dinheiro.",
+  "original": "Era Dona Cida, muito mais nova, com um bebê no colo, gritando num quarto onde chovia dinheiro.",
+  "cena": 11
+ },
+ {
+  "i": 84,
+  "voz": "NARRADOR",
+  "texto": "Ela já tinha vivido o mesmo desafio. Gastou tudo, salvou a casa e perdeu a lembrança do pai de Davi.",
+  "original": "Ela já tinha vivido o mesmo desafio. Gastou tudo, salvou a casa e perdeu a lembrança do pai de Davi.",
+  "cena": 11
+ },
+ {
+  "i": 85,
+  "voz": "NARRADOR",
+  "texto": "Antes de esquecer, furou uma moeda e prometeu guardá-la.",
+  "original": "Antes de esquecer, furou uma moeda e prometeu guardá-la.",
+  "cena": 11
+ },
+ {
+  "i": 86,
+  "voz": "NARRADOR",
+  "texto": "Por isso atravessou a chuva sem olhar. Alguma parte dela ainda temia aquelas notas.",
+  "original": "Por isso atravessou a chuva sem olhar. Alguma parte dela ainda temia aquelas notas.",
+  "cena": 11
+ },
+ {
+  "i": 87,
+  "voz": "NARRADOR",
+  "texto": "E Moedinha não tinha morrido. O apelido estava ali dentro, esperando.",
+  "original": "E Moedinha não tinha morrido. O apelido estava ali dentro, esperando.",
+  "cena": 11
+ },
+ {
+  "i": 88,
+  "voz": "LÍVIA",
+  "texto": "Eu ainda não lembro por que confiava em você. Mas estou vendo por que devo.",
+  "original": "Eu ainda não lembro por que confiava em você. Mas estou vendo por que devo.",
+  "cena": 11
+ },
+ {
+  "i": 89,
+  "voz": "NARRADOR",
+  "texto": "Os dois correram até a padaria. O dono abriu a porta de pijama, quase dormindo.",
+  "original": "Os dois correram até a padaria. O dono abriu a porta de pijama, quase dormindo.",
+  "cena": 11
+ },
+ {
+  "i": 90,
+  "voz": "PADEIRO",
+  "texto": "Reforma? A essa hora, menino?",
+  "original": "Reforma? A essa hora, menino?",
+  "cena": 11
+ },
+ {
+  "i": 91,
+  "voz": "NARRADOR",
+  "texto": "Davi pagou adiantado setenta milhões de reais pelo quarteirão e pela reforma completa.",
+  "original": "Davi pagou adiantado R$ 70.000.000 pelo quarteirão e pela reforma completa.",
+  "cena": 11
+ },
+ {
+  "i": 92,
+  "voz": "NARRADOR",
+  "texto": "Lívia olhou para ele e piscou.",
+  "original": "Lívia olhou para ele e piscou.",
+  "cena": 11
+ },
+ {
+  "i": 93,
+  "voz": "LÍVIA",
+  "texto": "Desculpa. Qual é mesmo o seu nome?",
+  "original": "Desculpa. Qual é mesmo o seu nome?",
+  "cena": 11
+ },
+ {
+  "i": 94,
+  "voz": "NARRADOR",
+  "texto": "Durou um instante. Pareceu um ano.",
+  "original": "Durou um instante. Pareceu um ano.",
+  "cena": 11
+ },
+ {
+  "i": 95,
+  "voz": "NARRADOR",
+  "texto": "Restam setenta e nove milhões e quinhentos mil reais. Restam quatro horas.",
+  "original": "Restam R$ 79.500.000. Restam 4 horas.",
+  "cena": 12
+ },
+ {
+  "i": 96,
+  "voz": "NARRADOR",
+  "texto": "Um colecionador vendeu carros clássicos e tênis raros por quarenta milhões de reais.",
+  "original": "Um colecionador vendeu carros clássicos e tênis raros por R$ 40.000.000.",
+  "cena": 12
+ },
+ {
+  "i": 97,
+  "voz": "NARRADOR",
+  "texto": "Em casa, a mãe ajeitou o cabelo e puxou uma cadeira.",
+  "original": "Em casa, a mãe ajeitou o cabelo e puxou uma cadeira.",
+  "cena": 12
+ },
+ {
+  "i": 98,
+  "voz": "MÃE",
+  "texto": "Boa noite, moço. O senhor aceita um café?",
+  "original": "Boa noite, moço. O senhor aceita um café?",
+  "cena": 12
+ },
+ {
+  "i": 99,
+  "voz": "NARRADOR",
+  "texto": "Ela olhava para o filho como para um estranho educado.",
+  "original": "Ela olhava para o filho como para um estranho educado.",
+  "cena": 12
+ },
+ {
+  "i": 100,
+  "voz": "DAVI",
+  "texto": "Aceito, sim. Obrigado, dona.",
+  "original": "Aceito, sim. Obrigado, dona.",
+  "cena": 12
+ },
+ {
+  "i": 101,
+  "voz": "NARRADOR",
+  "texto": "Restam trinta e nove milhões e quinhentos mil reais. Restam duas horas.",
+  "original": "Restam R$ 39.500.000. Restam 2 horas.",
+  "cena": 13
+ },
+ {
+  "i": 102,
+  "voz": "NARRADOR",
+  "texto": "Ele bancou no cartão jantar e shows para a rua inteira: trinta e nove milhões quatrocentos e cinquenta mil reais.",
+  "original": "Ele bancou no cartão jantar e shows para a rua inteira: R$ 39.450.000.",
+  "cena": 13
+ },
+ {
+  "i": 103,
+  "voz": "NARRADOR",
+  "texto": "Na geladeira, a polaroid ficou quase branca.",
+  "original": "Na geladeira, a polaroid ficou quase branca.",
+  "cena": 13
+ },
+ {
+  "i": 104,
+  "voz": "NARRADOR",
+  "texto": "Restam cinquenta mil reais. Restam uma hora.",
+  "original": "Restam R$ 50.000. Restam 1 hora.",
+  "cena": 14
+ },
+ {
+  "i": 105,
+  "voz": "NARRADOR",
+  "texto": "E veio a precisão. Nada que ofereciam fechava a conta.",
+  "original": "E veio a precisão. Nada que ofereciam fechava a conta.",
+  "cena": 14
+ },
+ {
+  "i": 106,
+  "voz": "VENDEDOR",
+  "texto": "Faço essa moto por quarenta e nove mil e novecentos.",
+  "original": "Faço essa moto por quarenta e nove mil e novecentos.",
+  "cena": 14
+ },
+ {
+  "i": 107,
+  "voz": "DAVI",
+  "texto": "Não! Vão sobrar cem reais!",
+  "original": "Não! Vão sobrar cem reais!",
+  "cena": 14
+ },
+ {
+  "i": 108,
+  "voz": "NARRADOR",
+  "texto": "Davi abriu o caderninho azul. Letras tortas de criança enchiam as páginas.",
+  "original": "Davi abriu o caderninho azul. Letras tortas de criança enchiam as páginas.",
+  "cena": 14
+ },
+ {
+  "i": 109,
+  "voz": "NARRADOR",
+  "texto": "Pão francês, leite, sonho. E, no canto da primeira folha, o forno antigo.",
+  "original": "Pão francês, leite, sonho. E, no canto da primeira folha, o forno antigo.",
+  "cena": 14
+ },
+ {
+  "i": 110,
+  "voz": "NARRADOR",
+  "texto": "O padeiro sempre quis vender aquele forno pelo mesmo preço.",
+  "original": "O padeiro sempre quis vender aquele forno pelo mesmo preço.",
+  "cena": 14
+ },
+ {
+  "i": 111,
+  "voz": "DAVI",
+  "texto": "Quarenta e nove mil, novecentos e noventa e nove reais.",
+  "original": "Quarenta e nove mil, novecentos e noventa e nove reais.",
+  "cena": 14
+ },
+ {
+  "i": 112,
+  "voz": "PADEIRO",
+  "texto": "Rapaz... só um menino anotou isso.",
+  "original": "Rapaz... só um menino anotou isso.",
+  "cena": 14
+ },
+ {
+  "i": 113,
+  "voz": "DAVI",
+  "texto": "Era eu.",
+  "original": "Era eu.",
+  "cena": 14
+ },
+ {
+  "i": 114,
+  "voz": "NARRADOR",
+  "texto": "Ele pagou quarenta e nove mil novecentos e noventa e nove reais. O forno era dele. Faltava um real, exatamente o preço da bala de menta.",
+  "original": "Ele pagou R$ 49.999. O forno era dele. Faltava um real, exatamente o preço da bala de menta.",
+  "cena": 14
+ },
+ {
+  "i": 115,
+  "voz": "NARRADOR",
+  "texto": "Mas Dona Cida, assustada, ficou entre ele e o balcão.",
+  "original": "Mas Dona Cida, assustada, ficou entre ele e o balcão.",
+  "cena": 14
+ },
+ {
+  "i": 116,
+  "voz": "MÃE",
+  "texto": "Quem é você? Por que está me chamando de mãe?",
+  "original": "Quem é você? Por que está me chamando de mãe?",
+  "cena": 14
+ },
+ {
+  "i": 117,
+  "voz": "NARRADOR",
+  "texto": "Lívia ergueu a polaroid. No meio do branco, surgiram os três abraçados.",
+  "original": "Lívia ergueu a polaroid. No meio do branco, surgiram os três abraçados.",
+  "cena": 14
+ },
+ {
+  "i": 118,
+  "voz": "NARRADOR",
+  "texto": "A mãe olhou a foto. Depois viu a moeda furada balançando no chaveiro.",
+  "original": "A mãe olhou a foto. Depois viu a moeda furada balançando no chaveiro.",
+  "cena": 14
+ },
+ {
+  "i": 119,
+  "voz": "MÃE",
+  "texto": "Essa moeda é minha. Eu só daria isso a quem eu amasse muito.",
+  "original": "Essa moeda é minha. Eu só daria isso a quem eu amasse muito.",
+  "cena": 14
+ },
+ {
+  "i": 120,
+  "voz": "NARRADOR",
+  "texto": "Resta um real. Restam sete segundos.",
+  "original": "Resta R$ 1. Restam 7 segundos.",
+  "cena": 15
+ },
+ {
+  "i": 121,
+  "voz": "DAVI",
+  "texto": "Uma bala de menta. Aquela de um real.",
+  "original": "Uma bala de menta. Aquela de um real.",
+  "cena": 15
+ },
+ {
+  "i": 122,
+  "voz": "NARRADOR",
+  "texto": "A mesma da infância. Dona Cida segurou a mão do filho. O padeiro apertou o botão.",
+  "original": "A mesma da infância. Dona Cida segurou a mão do filho. O padeiro apertou o botão.",
+  "cena": 15
+ },
+ {
+  "i": 123,
+  "voz": "NARRADOR",
+  "texto": "Restam zero reais. Sobraram três segundos.",
+  "original": "Restam R$ 0. Sobraram 3 segundos.",
+  "cena": 16
+ },
+ {
+  "i": 124,
+  "voz": "NARRADOR",
+  "texto": "A polaroid explodiu em cores. Apelido, bicicleta, formatura, canção, viagem e promessa voltaram de uma vez. A casa estava salva.",
+  "original": "A polaroid explodiu em cores. Apelido, bicicleta, formatura, canção, viagem e promessa voltaram de uma vez. A casa estava salva.",
+  "cena": 16
+ },
+ {
+  "i": 125,
+  "voz": "NARRADOR",
+  "texto": "Uma última nota caiu. Dessa vez, a mãe olhou para cima e sorriu.",
+  "original": "Uma última nota caiu. Dessa vez, a mãe olhou para cima e sorriu.",
+  "cena": 16
+ },
+ {
+  "i": 126,
+  "voz": "MÃE",
+  "texto": "Levanta, Moedinha. A chuva acabou.",
+  "original": "Levanta, Moedinha. A chuva acabou.",
+  "cena": 16
+ },
+ {
+  "i": 127,
+  "voz": "DAVI",
+  "texto": "A senhora viu a chuva?",
+  "original": "A senhora viu a chuva?",
+  "cena": 16
+ },
+ {
+  "i": 128,
+  "voz": "MÃE",
+  "texto": "Vi as duas, meu filho.",
+  "original": "Vi as duas, meu filho.",
+  "cena": 16
+ },
+ {
+  "i": 129,
+  "voz": "LÍVIA",
+  "texto": "E eu lembrei por que confio em você.",
+  "original": "E eu lembrei por que confio em você.",
+  "cena": 16
+ },
+ {
+  "i": 130,
+  "voz": "NARRADOR",
+  "texto": "Se essa história te prendeu, se inscreve no canal e comenta qual lembrança você jamais venderia.",
+  "original": "Se essa história te prendeu, se inscreve no canal e comenta qual lembrança você jamais venderia.",
+  "cena": 16
+ },
+ {
+  "i": 131,
+  "voz": "NARRADOR",
+  "texto": "Você gastaria tudo e perderia as lembranças, ou guardaria um real e perderia a casa?",
+  "original": "Você gastaria tudo e perderia as lembranças, ou guardaria R$ 1 e perderia a casa?",
+  "cena": 16
+ }
+]
