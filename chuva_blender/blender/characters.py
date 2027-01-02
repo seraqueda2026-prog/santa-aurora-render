@@ -224,14 +224,29 @@ def hair(who, L, hd):
         out.append(box(tuple(c), (0.09, 0.032, 0.032), 'clip', '#ff7aa8', r=(0, 0.7, -0.55), bevel=0.014))
         out.append(sphere((c[0] + 0.034, c[1] - 0.024, c[2] + 0.01), 0.03, 'clip', '#ffe9b0'))
     elif st == 'bun':
-        out.append(cap(hd, 1.05, lambda az: smooth_thr(az, [(0, 0.72), (0.12, 0.62), (0.34, 0.36), (0.48, 0.14), (0.62, 0.1), (0.72, -0.3), (1.0, -0.6)]), 'hair', col))
-        for s in (-1, 1):     # hair combed from a middle part back into the bun
-            for k, (a, b) in enumerate([(0.86, 0.5), (0.95, 0.15), (0.94, -0.25)]):
-                out.append(lock_on(hd, [(s * 0.04, a, b + 0.15), (s * 0.6, a - 0.2, b), (s * 0.8, 0.35 - k * 0.05, b - 0.55)], 0.022, 0.012, 'hair', col, 1.055))
-        top = Vector((0, ry * 1.2, -hd.rz * 0.2))
-        out.append(sphere(tuple(top), (rx * 0.62, ry * 0.5, rx * 0.56), 'hair', col))
-        out.append(torus((top[0], top[1] - ry * 0.06, top[2]), rx * 0.27, 0.016, 'hair', col, rot=(1.5, 0, 0)))
-        out.append(torus((top[0], top[1] - ry * 0.2, top[2]), rx * 0.2, 0.014, 'band', '#6a4a7a', rot=(1.45, 0, 0)))
+        # full grey hair: a thick cap over the ears, a centre parting with a swept mass on each side, a plump bun
+        line = lambda az: smooth_thr(az, [(0, 0.72), (0.1, 0.63), (0.22, 0.46), (0.34, 0.2), (0.45, -0.07), (0.56, -0.14), (0.72, -0.38), (1.0, -0.62)])
+        col = '#9c93a4'      # a cool grey: it still reads grey, not tan, under the warm room lights
+        masses = [cap(hd, 1.07, line, 'hair', col, thick=0.026)]
+        for s_ in (-1, 1):
+            dirs = ((s_ * 0.1, 0.84, 0.53), (s_ * 0.55, 0.64, 0.56), (s_ * 0.86, 0.3, 0.43), (s_ * 0.97, -0.02, 0.24), (s_ * 0.96, -0.2, 0.0))
+            masses.append(ribbon([tuple(hd.point(Vector(d).normalized(), 1.075)) for d in dirs], [0.016, 0.066, 0.072, 0.046, 0.01], 0.028, 'hair', col))
+        out.append(melt(masses, voxel=0.007, smooth=6, keep=0.25))
+        def line_(dirs, w_, colr, grow):
+            o = ribbon([tuple(hd.point(Vector(d).normalized(), grow)) for d in dirs], w_, 0.0045, 'groove', colr)
+            o['fx'] = True
+            out.append(o)
+        line_(((0, 0.75, 0.66), (0, 0.9, 0.44), (0, 0.99, 0.14), (0, 0.98, -0.12)), [0.003, 0.009, 0.009, 0.005], '#43384a', 1.135)   # parting
+        for s_ in (-1, 1):       # two strands on each side, following the hair back to the bun
+            line_(((s_ * 0.14, 0.93, 0.34), (s_ * 0.6, 0.76, 0.22), (s_ * 0.88, 0.46, 0.05), (s_ * 0.94, 0.22, -0.24)), [0.001, 0.0055, 0.0055, 0.001], '#675d70', 1.14)
+        for s_ in (-1, 1):       # the drawn hairline: two dark arcs falling from the parting to the temples
+            line_([tuple(hairdir(s_ * a_ * math.pi, line(a_ * math.pi) + 0.012)) for a_ in (0.0, 0.07, 0.15, 0.23, 0.31, 0.38)], [0.004, 0.0075, 0.0075, 0.0065, 0.005, 0.001], '#43384a', 1.09)
+        top = Vector((0, ry * 1.23, -hd.rz * 0.16))
+        out.append(sphere(tuple(top), (rx * 0.7, ry * 0.5, rx * 0.62), 'hair', col))
+        out.append(torus((top[0], top[1] - ry * 0.13, top[2]), rx * 0.25, 0.018, 'hair', col, rot=(1.5, 0, 0)))
+        o = ribbon([(-rx * 0.24, ry * 1.25, hd.rz * 0.15), (0, ry * 1.38, hd.rz * 0.15), (rx * 0.22, ry * 1.28, hd.rz * 0.14)], [0.001, 0.005, 0.001], 0.004, 'groove', '#766c78')
+        o['fx'] = True
+        out.append(o)
     elif st in ('wave', 'bob'):
         line = lambda az: smooth_thr(az, [(0, 0.6 if st == 'wave' else 0.5), (0.2, 0.56 if st == 'wave' else 0.48), (0.34, 0.3), (0.46, -0.1), (0.62, -0.42), (1.0, -0.55)])
         masses = [cap(hd, 1.07, line, 'hair', col, thick=0.03)]
@@ -242,6 +257,7 @@ def hair(who, L, hd):
                 masses.append(sphere(p, (rx * 0.4, rx * 0.36, rx * 0.34), 'hair', col, u=14, v=10))
             for s_ in (-1, 1):
                 masses.append(ribbon([(s_ * rx * 0.75, ry * 0.65, hd.rz * 0.35), (s_ * rx * 1.04, ry * 0.05, hd.rz * 0.25), (s_ * rx * 1.0, -ry * 0.5, hd.rz * 0.2)], [0.04, 0.06, 0.045], 0.026, 'hair', col))
+                masses.append(ribbon([(s_ * rx * 0.98, -ry * 0.12, hd.rz * 0.18), (s_ * rx * 1.14, -ry * 0.55, hd.rz * 0.16), (s_ * rx * 1.45, -ry * 0.6, hd.rz * 0.12)], [0.055, 0.05, 0.006], 0.03, 'hair', col))
         else:                # a sleek bob: one smooth sheet to the chin, turned in at the ends
             bm = bmesh.new()
             grid = []
@@ -280,11 +296,13 @@ def hat(who, L, hd):
     if not kind:
         return None
     col, band = L['hatCol'], L.get('hatBand') or '#241726'
+    if kind != 'gorro':    # a top-lit crown reads lighter than the flat drawn cap: start deeper
+        col = '#' + ''.join(f'{int(int(col[i:i + 2], 16) * 0.65):02x}' for i in (1, 3, 5))
     rx, ry = hd.rx, hd.ry
     out = []
     if kind == 'gorro':   # night cap: a soft cone flopping to one side, with a pompom
-        out.append(torus((0, ry * 0.72, 0), rx * 0.74, 0.032, 'band', band, rot=(math.pi / 2, 0, 0), scale=(1, 1, 0.95)))
-        out.append(lathe([(rx * 0.76, 0), (rx * 0.62, 0.07), (rx * 0.36, 0.13)], 'hat', col, p=(0, ry * 0.72, 0), sz=0.9))
+        out.append(torus((0, ry * 0.6, 0), rx * 0.92, 0.036, 'band', band, rot=(math.pi / 2, 0, 0), scale=(1, 1, 0.95)))
+        out.append(lathe([(rx * 0.94, 0), (rx * 0.82, 0.08), (rx * 0.44, 0.165)], 'hat', col, p=(0, ry * 0.6, 0), sz=0.92))
         out.append(strand([(0, ry * 1.12, 0), (rx * 0.35, ry * 1.45, -0.02), (rx * 0.88, ry * 1.38, -0.02), (rx * 1.16, ry * 0.9, 0)], 0.085, 0.022, 'hat', col))
         out.append(sphere((rx * 1.19, ry * 0.76, 0), 0.085, 'band', band))
     else:                 # cap with a visor
@@ -292,7 +310,10 @@ def hat(who, L, hd):
         out.append(torus((0, ry * 0.69, -0.012), rx * 0.88, 0.018, 'band', band if L.get('hatBand') else col, rot=(math.pi / 2, 0, 0)))
         out.append(box((0, ry * 0.7, hd.rz * 0.93), (rx * 1.15, 0.026, 0.13), 'hat', col, r=(0.2, 0, 0), bevel=0.012))
         out.append(sphere((0, ry * 0.68 + 0.152, -0.012), 0.035, 'band', col))
-    return join(out)
+    o = join(out)
+    if kind != 'gorro':
+        xform(o, (0, -ry * 0.1, 0), (0, 0, 0), (1.1, 1.08, 1.08))
+    return o
 
 
 def head(who, L, hd):
@@ -552,11 +573,13 @@ def limbs(who, L):
         return tube([(0, 0, 0), (0, -length / 2, 0), (0, -length, 0)], r0, slot, color, seg=16, r1=r1, steps=3)
 
     # arms
-    if sleeve or of in ('suit', 'overalls', 'vest', 'plaid'):
+    long = who.startswith('cida')
+    if sleeve or long or of in ('suit', 'overalls', 'vest', 'plaid'):
         sc = sleeve or (L['second'] if of in ('overalls', 'vest') else L['main'])
+        cc = L['second'] if long else L['accent'] if of == 'jacket' else '#f4f0e6'
         parts['upperArm'] = seg_(UA, 0.044, 0.036, 'sleeve', sc)
         cuff = [seg_(FA * 0.82, 0.037, 0.031, 'sleeve', sc), seg_(FA, 0.018, 0.017, 'skin', skin),
-                torus((0, -FA * 0.82, 0), 0.027, 0.011, 'cuff', L['accent'] if of == 'jacket' else '#f4f0e6', rot=(math.pi / 2, 0, 0), seg=24, seg2=8)]
+                torus((0, -FA * 0.82, 0), 0.027, 0.011, 'cuff', cc, rot=(math.pi / 2, 0, 0), seg=24, seg2=8)]
         parts['foreArm'] = join(cuff)
     else:
         up = [seg_(UA, 0.027, 0.022, 'skin', skin), tube([(0, 0.01, 0), (0, -UA * 0.55, 0)], 0.042, 'sleeve', L['main'], seg=16, r1=0.038, steps=3),

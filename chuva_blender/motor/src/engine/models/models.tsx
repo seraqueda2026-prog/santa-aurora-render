@@ -45,8 +45,8 @@ export const partsOf = (name: string) => { const m = LIB.get(name); if (!m) thro
 
 const FACE_WHITE = new THREE.Color('#fbf7f7');
 const mats = new Map<string, THREE.Material>();
-export function slotMat(slot: string, color: string, gloss = 0): THREE.Material {
-  const k = `${slot.startsWith('lit') ? 'lit' : slot === 'face' || slot === 'hair' || slot === 'shine' || slot === 'groove' || slot === 'skin' ? slot : 't'}|${color}|${gloss}`;
+export function slotMat(slot: string, color: string, gloss = 0, chr = false): THREE.Material {
+  const k = `${slot.startsWith('lit') ? 'lit' : slot === 'face' || slot === 'hair' || slot === 'shine' || slot === 'groove' || slot === 'skin' ? slot : 't'}|${color}|${gloss}|${chr}`;
   let m = mats.get(k);
   if (!m) {
     if (slot.startsWith('lit')) m = new THREE.MeshBasicMaterial({color, vertexColors: false});
@@ -56,6 +56,8 @@ export function slotMat(slot: string, color: string, gloss = 0): THREE.Material 
       const t = lookToon({color, vertexColors: true, side: THREE.DoubleSide}, gloss);
       if (slot === 'hair' || slot === 'shine' || slot === 'groove') t.color.set(color).multiplyScalar(slot === 'shine' ? 1.05 : 0.8); // as deep as in the drawn version
       if (slot === 'skin') t.color.set(color).offsetHSL(0, -0.08, -0.03);
+      // characters keep their drawn colours in warm and blue rooms alike: mostly self-lit, with a soft modelled shading
+      if (chr) { t.emissive.copy(t.color).multiplyScalar(0.58); t.color.multiplyScalar(0.3); t.toneMapped = false; }
       m = t;
     }
     mats.set(k, m);
@@ -81,9 +83,10 @@ type PartProps = {model: string; part: string; c?: Record<string, string>; ink?:
 export const Part3: React.FC<PartProps> = ({model, part, c, ink = 0, cast = true, receive = false, gloss = 0, p, r, s, clean}) => {
   const prims = partsOf(model).get(part);
   if (!prims) return null;
+  const chr = model.startsWith('char_');
   return (<group position={p} rotation={r} scale={s}>
     {prims.map((q, i) => <React.Fragment key={i}>
-      <mesh geometry={q.g} material={slotMat(q.slot, c?.[q.slot] ?? q.color, gloss)} castShadow={cast && !q.slot.startsWith('lit')} receiveShadow={receive} layers={clean ? NOINK : 0} />
+      <mesh geometry={q.g} material={slotMat(q.slot, c?.[q.slot] ?? q.color, gloss, chr)} castShadow={cast && !q.slot.startsWith('lit')} receiveShadow={receive} layers={clean ? NOINK : 0} />
       {ink > 0 && <mesh geometry={q.g} material={hullMat(ink)} layers={NOINK} />}
     </React.Fragment>)}
   </group>);
